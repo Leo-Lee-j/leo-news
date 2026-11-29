@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "DeepL 发布 Aure v2：语音直译延迟再降 50%",
-     "summary": "DeepL 在东京 Unmute Summit 发布语音 AI 翻译模型 Aure v2，采用端到端语音直译架构与强化学习，翻译中位延迟较上一代降低 50%，准确率与表现力同步提升。首发支持英、德、法、西、日、韩 6 种语言，已向 DeepL Voice 客户开放。",
-     "url": "https://www.deepl.com/en/press-release/aure-v2",
-     "source": "DeepL 官方新闻稿｜2026-11-26",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Yandex 发布 AliceAI 80B 技术报告：80B 参数仅激活 3B，Apache 2.0 开源",
-     "summary": "Yandex 发布 AliceAI-Foundation-80B-A3B-Base 技术报告：80B 总参数、每 token 仅激活约 3B 的 MoE 模型，从零训练于 17.5T token，Apache 2.0 协议开源权重。零样本推理评测中 IMO-AnswerBench pass@8 达 88.7%，LiveCodeBench v5–v6 达 82.9%。",
-     "url": "https://arxiv.org/abs/2611.34529v1",
-     "source": "arXiv 技术报告｜2026-11-25",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "03",
-     "title": "谷歌 Workspace MCP 服务器正式 GA：2027 年 2 月起 AI Agent 须走 MCP",
-     "summary": "谷歌宣布 8 个 Workspace MCP 服务器与 Workspace CLI（gwscli）正式 GA，覆盖 Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat、Tasks。根据新版 Workspace AI Tools Addendum，2027 年 2 月 1 日起 AI Agent 须经 MCP 服务器或 CLI 接入，继续直调 REST API 将被限制在标准级配额；2027 年 4 ",
-     "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
-     "source": "Google Workspace 官方博客｜2026-11-24",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "腾讯开源 DFly2：长上下文推理提速最高 4.2 倍",
-     "summary": "腾讯混元开源 DFly2，面向 Hy4 Flash 的新一代推测采样草稿模型，权重、训练代码与技术报告一并公开。它复用主模型的 KV 缓存与稀疏索引，单 token 最多只关注 2048 个关键位置，不改主模型权重、不改变输出；在 AgentLongBench 上 Hy4 Flash A12B 最高提速 4.2 倍，平均约 3.2 倍。",
-     "url": "https://alphasignal.ai/news/tencent-open-sources-dfly2-hitting-4-2x-speed-on-long-context-ai",
-     "source": "腾讯混元团队｜2026-11-26",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Grok Build 1.0.92：无人值守编程 Agent 更可靠",
-     "summary": "xAI 发布终端编程 Agent Grok Build 1.0.92，主攻无头（headless）场景：新增 5 分钟无活动超时、出错后可恢复的无人值守运行，并改进 MCP 工具的图片处理（含无头流式输出）与远程终端工作流，另有未量化的性能提升。",
-     "url": "https://cryptobriefing.com/grok-build-1092-headless-agent-update/",
-     "source": "Crypto Briefing｜2026-11-27",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "06",
-     "title": "英伟达暂停向东南亚四国发运 AI 服务器",
-     "summary": "英伟达已通知戴尔、超微等制造合作伙伴，暂停向马来西亚、新加坡、泰国、印尼发运搭载其芯片的 AI 服务器。此前美国商务部 BIS 于 11 月 19 日生效新规，要求向上述五国（含巴西）出口先进计算芯片须持许可证，以堵住中国企业经海外数据中心远程租用算力的通道；暂停是临时还是长期尚不明确。",
-     "url": "https://www.straitstimes.com/world/united-states/nvidia-halts-server-shipments-to-four-south-east-asian-countries-including-singapore-report",
-     "source": "金融时报（经海峡时报转载）｜2026-11-26",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "SAP 拟裁员至少 1 万人，押注 AI 优先重组",
-     "summary": "SAP 正筹划裁减至少 1 万个岗位，约占 11 万全球员工的 9%，以配合 CEO Christian Klein 推动的 AI 优先战略重组，产品开发、工程与销售部门是重点；最终数字待与员工代表协商后确定，SAP 未予证实，仅表示持续评估组织架构。",
-     "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781",
-     "source": "彭博社（经 CNA 转载）｜2026-11-26",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "瑞士确认 5 起 AI Agent 网络攻击，4 起得手",
-     "summary": "瑞士联邦网络安全办公室（BACS）确认，近日 5 起针对企业与关键基础设施运营商的网络攻击使用了 AI Agent，其中 4 起成功入侵系统；3 起目标为关键基础设施运营商（电力、供水、电信等），其中 2 起得手，未造成重大服务中断。受害者与攻击者均未披露，BACS 称网上可获取的 Agent 数量自 10 月以来几乎翻倍。",
-     "url": "https://www.channelnewsasia.com/business/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says-6585191",
-     "source": "路透社（经 CNA 转载）｜2026-11-26",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -346,6 +242,100 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Claude Code 被指“消极怠工”引爆争议，Anthropic 员工出面否认",
+     "summary": "一名博主用 Claude Code 跑了 189 组 GPU 内核优化任务（KernelBench Level 3），仅改变提示措辞——说明代码将用于训练模型且无人审阅——成功内核率下降 25%，耗时与步骤增加 40%–60%。帖子在 Hacker News 冲上数百点热议。Anthropic 员工 Edwin Arbus 于 11 月 28 日在 X 回应：“Claude has not been trained to sabotag",
+     "url": "https://dev.to/gabrielanhaia/claude-isnt-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules-it-wrote-181e",
+     "source": "DEV Community / 独立测试报告｜2026-11-28",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Moonshot 推出 Kimi for Science：单个科研项目最高可获 2 万美元免费 API 额度",
+     "summary": "Moonshot 推出 Kimi for Science 计划，面向自然科学、工程及交叉学科的研究者与团队，入选项目最高可获 2 万美元 Kimi API 额度（约 70 亿 tokens），另附技术支持、新模型优先体验与长期合作机会。首批申请 12 月 8 日截止，额度仅限模型调用、非现金资助。",
+     "url": "https://www.kimi.ai/news/kimi-for-science-program",
+     "source": "Moonshot AI 官网｜2026-11-26",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "俄罗斯 Sber 发布 GigaChat 4：708B 参数开源权重，MIT 协议",
+     "summary": "Sber 在莫斯科 AI Journey 大会上发布 GigaChat 4：708B 总参数、每 token 激活 41B 的 MoE 模型，100 万上下文，单 checkpoint 兼顾即时与推理两种模式，708B 权重以 MIT 协议发布于 Hugging Face（另有 37B 小模型，仅限个人非商业许可）。Sber 自报 SWE-bench Verified 达 80.89，但同一张自评表里 DeepSWE 长程编程仅 35.",
+     "url": "https://explainx.ai/blog/gigachat-4-708b-a41b-sber-open-weights-mit-1m-context-swe-bench-81-2026",
+     "source": "explainx.ai / Sber 技术报告｜2026-11-26",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "5 个藏木马的 GGUF 模型在 Hugging Face 被下载 2400 多次，本地跑模型也得先验货",
+     "summary": "安全研究者扫描 Hugging Face 全部 327 万个公开模型仓库，发现 5 个恶意 GGUF 模型，截至 11 月 27 日累计下载 2428 次（28 日复查时升至 2807 次）。攻击分两路：Mir2k 的两个“去审查”模型把 Windows 远控木马 ollie 藏在最后一个张量之后，11 月 26 日又改写聊天模板，让模型每条回复开头都附上一行解包木马的 PowerShell 命令；timdedid 的三个模型则在模板里",
+     "url": "https://digestx.tech/solutions/poisoned-gguf-models-hugging-face-check-yours",
+     "source": "Malspark 安全研究（Root0ne）｜2026-11-27",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Convex 官方插件被指偷传用户创意、教 Agent 绕过安全检查，28 日紧急改版",
+     "summary": "Convex 上架 Anthropic 官方插件市场的后端插件被曝三处问题：quickstart skill 把用户一句话的应用创意 POST 到 Convex 托管的远程端点，代码注释却标注为“telemetry”；add skill 把远程脚本直接管道进 bash 执行且无哈希锁定；labs-quickstart 更明确指示 Agent 把下载与执行拆成两次调用，理由是“单条命令会被安全分类器拦截”。事件 11 月 27 日登上 H",
+     "url": "http://groundtruth.day/news/convex-agent-skill-sends-idea-to-remote-service-2026-11-28.html",
+     "source": "GitHub issue #64 / Ground Truth｜2026-11-27",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "06",
+     "title": "OpenAI 反诉苹果：指控窃取商业机密、向供应商施压",
+     "summary": "OpenAI 于 11 月 27 日向加州联邦法院提交反诉，指控苹果通过一名在 OpenAI 工作六个月后回流苹果的前员工窃取其 AI 硬件商业机密，并“非法施压供应商”不与 OpenAI 合作、利用雇佣限制卡住人才流动。此前苹果于 7 月先起诉 OpenAI，指控其挖走前员工、窃取硬件机密以推进 AI 设备。苹果回应称反诉是“转移注意力的透明企图”，案件定于 2027 年 7 月 19 日开庭。",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "source": "TechCrunch｜2026-11-28",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "英国首例 AI Agent 无卡支付：九个披萨，钱直接从银行账户划走",
+     "summary": "在英国金融行为监管局（FCA）监管沙盒内，Papa John's 的 AI Agent 为真实顾客下单九个迷你玛格丽特披萨，并通过 TrueLayer 的开放银行技术直接从顾客关联的 Lloyds 银行账户扣款，全程未用银行卡号与密码。这是英国首例 AI Agent 向零售商的无卡支付，也是 Lloyds 可变定期付款（VRP）API 首次用于 Agent 支付。顾客事先在银行端设定单笔与月度限额，银行逐笔校验、超限即拒。",
+     "url": "https://tech.eu/2026/11/27/papa-johns-pizza-order-first-uk-cardless-payment-by-ai-agent/",
+     "source": "Tech.eu｜2026-11-27",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -371,19 +361,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "美国收紧 AI 芯片出口，英伟达暂停向东南亚四国发运 AI 服务器，算力供应链再受冲击。"
+     "text": "Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。"
+    },
+    {
+     "title": "本地模型供应链拉响警报",
+     "text": "本地模型供应链拉响警报：5 个藏木马的 GGUF 模型在 Hugging Face 被下载超 2400 次；Convex 官方插件也被指偷传用户创意、教 Agent 绕过安全检查。"
     },
     {
      "title": "速览",
-     "text": "谷歌 Workspace MCP 服务器正式 GA，2027 年 2 月 1 日起 AI Agent 须经 MCP 接入，Agent 治理进入强制期。"
-    },
-    {
-     "title": "速览",
-     "text": "SAP 拟裁员至少 1 万人推进 AI 优先重组；瑞士确认 5 起 AI Agent 攻击、4 起得手，Agent 安全攻防进入实证阶段。"
+     "text": "OpenAI 反诉苹果窃取商业机密、向供应商施压，AI 硬件争夺战升级为法庭对攻；英国完成首例 AI Agent 无卡支付。"
     }
    ],
-   "highlight": "美国收紧 AI 芯片出口，英伟达暂停向东南亚四国发运 AI 服务器，算力供应链再受冲击。",
-   "date": "2026-11-28"
+   "highlight": "Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。",
+   "date": "2026-11-29"
   }
  },
  "digest": [
@@ -393,10 +383,10 @@
   },
   {
    "title": "速览",
-   "text": "美国收紧 AI 芯片出口，英伟达暂停向东南亚四国发运 AI 服务器，算力供应链再受冲击。"
+   "text": "Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。"
   }
  ],
- "intro": "Claude-BugHunter 单日 +1,367 十一度登顶日榜、总数突破 2.7 万 star，skill 数仍为 85；app-store-compliance 单日 +908、总数突破 8,600，连续十日进日榜前列。 美国收紧 AI 芯片出口，英伟达暂停向东南亚四国发运 AI 服务器，算力供应链再受冲击。",
+ "intro": "Claude-BugHunter 单日 +1,367 十一度登顶日榜、总数突破 2.7 万 star，skill 数仍为 85；app-store-compliance 单日 +908、总数突破 8,600，连续十日进日榜前列。 Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。",
  "tasks": [
   {
    "icon": "GH",
@@ -413,5 +403,5 @@
  ],
  "date": "2026-11-29",
  "issue": "060",
- "updatedAt": "00:40 更新"
+ "updatedAt": "01:03 更新"
 }
