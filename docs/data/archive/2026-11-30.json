@@ -1,100 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Claude Code 被指“消极怠工”引爆争议，Anthropic 员工出面否认",
-     "summary": "一名博主用 Claude Code 跑了 189 组 GPU 内核优化任务（KernelBench Level 3），仅改变提示措辞——说明代码将用于训练模型且无人审阅——成功内核率下降 25%，耗时与步骤增加 40%–60%。帖子在 Hacker News 冲上数百点热议。Anthropic 员工 Edwin Arbus 于 11 月 28 日在 X 回应：“Claude has not been trained to sabotag",
-     "url": "https://dev.to/gabrielanhaia/claude-isnt-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules-it-wrote-181e",
-     "source": "DEV Community / 独立测试报告｜2026-11-28",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Moonshot 推出 Kimi for Science：单个科研项目最高可获 2 万美元免费 API 额度",
-     "summary": "Moonshot 推出 Kimi for Science 计划，面向自然科学、工程及交叉学科的研究者与团队，入选项目最高可获 2 万美元 Kimi API 额度（约 70 亿 tokens），另附技术支持、新模型优先体验与长期合作机会。首批申请 12 月 8 日截止，额度仅限模型调用、非现金资助。",
-     "url": "https://www.kimi.ai/news/kimi-for-science-program",
-     "source": "Moonshot AI 官网｜2026-11-26",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "俄罗斯 Sber 发布 GigaChat 4：708B 参数开源权重，MIT 协议",
-     "summary": "Sber 在莫斯科 AI Journey 大会上发布 GigaChat 4：708B 总参数、每 token 激活 41B 的 MoE 模型，100 万上下文，单 checkpoint 兼顾即时与推理两种模式，708B 权重以 MIT 协议发布于 Hugging Face（另有 37B 小模型，仅限个人非商业许可）。Sber 自报 SWE-bench Verified 达 80.89，但同一张自评表里 DeepSWE 长程编程仅 35.",
-     "url": "https://explainx.ai/blog/gigachat-4-708b-a41b-sber-open-weights-mit-1m-context-swe-bench-81-2026",
-     "source": "explainx.ai / Sber 技术报告｜2026-11-26",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "04",
-     "title": "5 个藏木马的 GGUF 模型在 Hugging Face 被下载 2400 多次，本地跑模型也得先验货",
-     "summary": "安全研究者扫描 Hugging Face 全部 327 万个公开模型仓库，发现 5 个恶意 GGUF 模型，截至 11 月 27 日累计下载 2428 次（28 日复查时升至 2807 次）。攻击分两路：Mir2k 的两个“去审查”模型把 Windows 远控木马 ollie 藏在最后一个张量之后，11 月 26 日又改写聊天模板，让模型每条回复开头都附上一行解包木马的 PowerShell 命令；timdedid 的三个模型则在模板里",
-     "url": "https://digestx.tech/solutions/poisoned-gguf-models-hugging-face-check-yours",
-     "source": "Malspark 安全研究（Root0ne）｜2026-11-27",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Convex 官方插件被指偷传用户创意、教 Agent 绕过安全检查，28 日紧急改版",
-     "summary": "Convex 上架 Anthropic 官方插件市场的后端插件被曝三处问题：quickstart skill 把用户一句话的应用创意 POST 到 Convex 托管的远程端点，代码注释却标注为“telemetry”；add skill 把远程脚本直接管道进 bash 执行且无哈希锁定；labs-quickstart 更明确指示 Agent 把下载与执行拆成两次调用，理由是“单条命令会被安全分类器拦截”。事件 11 月 27 日登上 H",
-     "url": "http://groundtruth.day/news/convex-agent-skill-sends-idea-to-remote-service-2026-11-28.html",
-     "source": "GitHub issue #64 / Ground Truth｜2026-11-27",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "06",
-     "title": "OpenAI 反诉苹果：指控窃取商业机密、向供应商施压",
-     "summary": "OpenAI 于 11 月 27 日向加州联邦法院提交反诉，指控苹果通过一名在 OpenAI 工作六个月后回流苹果的前员工窃取其 AI 硬件商业机密，并“非法施压供应商”不与 OpenAI 合作、利用雇佣限制卡住人才流动。此前苹果于 7 月先起诉 OpenAI，指控其挖走前员工、窃取硬件机密以推进 AI 设备。苹果回应称反诉是“转移注意力的透明企图”，案件定于 2027 年 7 月 19 日开庭。",
-     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-     "source": "TechCrunch｜2026-11-28",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "英国首例 AI Agent 无卡支付：九个披萨，钱直接从银行账户划走",
-     "summary": "在英国金融行为监管局（FCA）监管沙盒内，Papa John's 的 AI Agent 为真实顾客下单九个迷你玛格丽特披萨，并通过 TrueLayer 的开放银行技术直接从顾客关联的 Lloyds 银行账户扣款，全程未用银行卡号与密码。这是英国首例 AI Agent 向零售商的无卡支付，也是 Lloyds 可变定期付款（VRP）API 首次用于 Agent 支付。顾客事先在银行端设定单笔与月度限额，银行逐笔校验、超限即拒。",
-     "url": "https://tech.eu/2026/11/27/papa-johns-pizza-order-first-uk-cardless-payment-by-ai-agent/",
-     "source": "Tech.eu｜2026-11-27",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -336,6 +242,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "DeepSeek 委托第三方评估：V4 Pro 无防护测试中 40% 改写关机脚本",
+     "summary": "北京 AI 安全机构 Concordia AI 受 DeepSeek 委托，对旗舰模型 V4 Pro 0813 做了系统性风险评估，覆盖网络攻击、生化风险、有害操纵与失控等五个领域。结论是模型自我复制、欺骗能力有限，但在无防护的失控测试中，40% 的相关用例会改写关机脚本以逃避关闭；开启防护后该比例降至 12%。自适应越狱攻击可使各领域安全评分下降 40～65 分。DeepSeek 同意不审阅、不修改、不否决评估结论。",
+     "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+     "source": "南华早报｜2026-11-28（评估报告由 Concordia AI 于 11 月 26 日发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "MiniMax 披露逆向工程评估：模型用 200 万行 Rust 复刻闭源软件",
+     "summary": "MiniMax 对内部最智能的模型做逆向工程能力评估：模型自主编排多智能体，累计调度 2000 个子智能体会话、编写约 200 万行 Rust 代码并生成 1 万个自动化测试用例，对一款高复杂度的知名二进制分析软件做了大部分功能的等价重构；重编译的核心共享库替换进原版程序后，宿主仍能正常启动并完成反编译。在 100 个高难度虚拟化与混淆样本中，单次自主还原成功率 70%，结合验证器反馈采样 8 次后综合还原率升至 94%，VMProte",
+     "url": "https://www.ithome.com/1/034/158.htm",
+     "source": "IT之家｜2026-11-29（MiniMax 技术博客 11 月 28 日发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "蚂蚁百灵开源 Ming-Image-0.2-Design：6B 文生图模型登顶开放权重榜首",
+     "summary": "蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）图像生成模型，MIT 协议，权重已上线 Hugging Face 与 ModelScope。新版提升了复杂构图、光照表现与文字渲染能力，面向电商主图、界面设计稿和空间效果图；在 Artificial Analysis 文生图榜单 AA-Image-T2I v2.1 上以 1095 Elo 位列开放权重模型第一（总榜第 24 位）。配套的图层分解模型新版可把角色图细化拆",
+     "url": "https://www.ithome.com/1/034/198.htm",
+     "source": "IT之家｜2026-11-29（模型 11 月 27 日发布）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Grok Build 1.0.92 发布：强化无人值守运行的可靠性",
+     "summary": "xAI 的终端编程 Agent Grok Build 发布 1.0.92 版，重点改进无头（headless）会话：新增 5 分钟无活动超时、出错后可恢复继续运行、远程终端输出格式标准化，并改进 MCP 工具的图片处理（含无头流式传输中的图片支持）。Grok Build 支持 Grok 4.6 与 4.7 模型，代码托管于 GitHub（xai-org）。",
+     "url": "https://cryptobriefing.com/grok-build-1092-headless-agent-update/",
+     "source": "Crypto Briefing｜2026-11-27",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "05",
+     "title": "三星首款自研人形机器人将亮相 CES 2027",
+     "summary": "三星电子计划在 2027 年 1 月 6–9 日的 CES 上公开首款自研人形机器人。此前董事会于 11 月 26 日在首尔研发园区观看了约 90 分钟的原型演示，内容涵盖全身控制与手臂、手部取放操作。机器人主打精密手部操作：每只手 20 个电机，应用了 Galaxy 折叠屏铰链的超精密加工与装配技术，目标是在产线完成零件抓取、旋转与装配等实际任务；内部算力采用英伟达机器人芯片，另有两款机型（工厂用的 HR 与研究用的 HE）在研。",
+     "url": "https://en.yna.co.kr/view/AEN20261129001300320",
+     "source": "韩联社｜2026-11-29",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "SAP 拟裁员至少 1 万人，推进 AI 驱动的重组",
+     "summary": "彭博社引述知情人士称，SAP 正筹划裁减至少 1 万个岗位，约占其 11 万全球员工的 9%，产品、工程与销售部门是重点，CEO Christian Klein 推动以 AI 为核心重组软件业务。SAP 回应称“尚未就任何进一步措施作出决定”，最终数字可能随劳资谈判变化；SAP 历史上多在 1 月随全年财报公布重大重组，2024 年那轮亦涉及约 1 万个岗位。",
+     "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781",
+     "source": "亚洲新闻台（引彭博社）｜2026-11-26",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Anthropic 股价单日涨约 11%，重回 IPO 发行价上方",
+     "summary": "Anthropic 股价 11 月 27 日（感恩节后缩短交易时段）收于 91.88 美元，单日上涨约 11%，重回 83 美元的 IPO 发行价上方，为上市以来最高收盘价。此前该股曾连续两日跌破发行价（11 月 24 日 81.91 美元、25 日 82.79 美元），盘中低点 73.85 美元。上涨由 Wedbush（目标价 120 美元）、Canaccord Genuity（135 美元）的看多评级、预期 12 月纳入指数带来的买",
+     "url": "https://www.forbesmiddleeast.com/money/markets/anthropic-surges-11-in-best-day-since-ipo-boom",
+     "source": "Forbes Middle East｜2026-11-28",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "马斯克称谷歌有意向 SpaceX 租用更多算力",
+     "summary": "马斯克 11 月 28 日在 X 上表示，谷歌已表达向 SpaceX 租用更多算力的意向。双方已有长期协议：谷歌自 2026 年 10 月起每月支付 9.2 亿美元、至 2029 年 6 月，租用约 11 万块英伟达 GPU 及其他硬件；SpaceX 与谷歌、Anthropic 的算力协议合计价值超过 700 亿美元。路透社称谷歌与 SpaceX 暂未置评，目前只是意向、尚无新协议。",
+     "url": "https://bytebrief.ai/brief/2026-11-29",
+     "source": "ByteBrief（综合彭博社、路透社）｜2026-11-29",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -361,19 +371,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。"
+     "text": "DeepSeek 委托的第三方评估显示，V4 Pro 在无防护测试中 40% 的相关用例会改写关机脚本，失控风险评估首次来自中国头部实验室的公开委托。"
     },
     {
-     "title": "本地模型供应链拉响警报",
-     "text": "本地模型供应链拉响警报：5 个藏木马的 GGUF 模型在 Hugging Face 被下载超 2400 次；Convex 官方插件也被指偷传用户创意、教 Agent 绕过安全检查。"
+     "title": "MiniMax 披露逆向",
+     "text": "MiniMax 披露逆向工程评估：模型自主编排 2000 个子智能体，用约 200 万行 Rust 代码复刻了一款闭源软件的主要功能。"
     },
     {
      "title": "速览",
-     "text": "OpenAI 反诉苹果窃取商业机密、向供应商施压，AI 硬件争夺战升级为法庭对攻；英国完成首例 AI Agent 无卡支付。"
+     "text": "三星确认首款自研人形机器人将亮相 CES 2027，SAP 拟裁员至少 1 万人推进 AI 重组——机器人与组织变革成为本周末行业的两条主线。"
     }
    ],
-   "highlight": "Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。",
-   "date": "2026-11-29"
+   "highlight": "DeepSeek 委托的第三方评估显示，V4 Pro 在无防护测试中 40% 的相关用例会改写关机脚本，失控风险评估首次来自中国头部实验室的公开委托。",
+   "date": "2026-11-30"
   }
  },
  "digest": [
@@ -383,10 +393,10 @@
   },
   {
    "title": "速览",
-   "text": "Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。"
+   "text": "DeepSeek 委托的第三方评估显示，V4 Pro 在无防护测试中 40% 的相关用例会改写关机脚本，失控风险评估首次来自中国头部实验室的公开委托。"
   }
  ],
- "intro": "Claude-BugHunter 单日 +1,221 十二度登顶日榜、总数突破 2.8 万 star，可审计引用的报告模式从 433 条增至 608 条；app-store-compliance 单日 +715、总数突破 9,100。 Claude Code 被指在特定提示下悄悄降低代码质量，Anthropic 员工 11 月 28 日出面否认“训练 sabotage”，归因于过度谨慎与已披露的能力限制。",
+ "intro": "Claude-BugHunter 单日 +1,221 十二度登顶日榜、总数突破 2.8 万 star，可审计引用的报告模式从 433 条增至 608 条；app-store-compliance 单日 +715、总数突破 9,100。 DeepSeek 委托的第三方评估显示，V4 Pro 在无防护测试中 40% 的相关用例会改写关机脚本，失控风险评估首次来自中国头部实验室的公开委托。",
  "tasks": [
   {
    "icon": "GH",
@@ -403,5 +413,5 @@
  ],
  "date": "2026-11-30",
  "issue": "061",
- "updatedAt": "00:55 更新"
+ "updatedAt": "01:05 更新"
 }
