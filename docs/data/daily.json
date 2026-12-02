@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Anthropic 推迟下一代模型预训练至少六周，Amodei 呼吁立法为前沿 AI「限速」",
-     "summary": "Anthropic CEO Dario Amodei 11 月 30 日发表《We Must Pace the Frontier, Part 2》，宣布下一代前沿模型预训练从 11 月推迟至 2027 年 1 月，至少六周，用以加固模型权重安全与对齐质量；新模型训练完成后 14 天内不得用于研发下一代模型。Amodei 同时提出五项立法原则，包括强制风险评估、第三方测试、60–90 天等待期等。",
-     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-     "source": "TechCrunch｜2026-11-30",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "OpenAI 同日发文：超智能须设上限，呼吁全行业共享安全标准",
-     "summary": "OpenAI CEO Sam Altman 与总裁 Greg Brockman 同日发表《People must remain in control of the future》，提出两项原则：超智能相对人类的智能上限应随安全信心动态调整；跨越每一档能力阈值前须证明已具备足够保障，并提议以困惑度（perplexity）作为衡量能力的共享标尺。OpenAI 还披露 9 月曾暂停最强模型的训练与评估。",
-     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-     "source": "TechCrunch｜2026-11-30",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Anthropic 格密码理论突破引关注，21 位密码学家成立审查小组（传闻部分未经证实）",
-     "summary": "据 Scientific American 报道，Anthropic 研究人员找到一种新算法，可更快求解抗量子加密基础之一的模 LWE（module learning with errors）问题，破解了一个 14 年未解的理论难题；同日 21 位密码学家成立密码学事件审查小组（CIRG），为可能的密码学突破制定披露流程。但该算法属「galactic」理论算法，在实际密钥规模下比暴力破解更慢，不威胁已部署的加密方案；网传「RSA 已被破",
-     "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
-     "source": "Scientific American｜2026-11-30",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "DeepSeek 开源 DeepSeekMath-V2：685B 参数，IMO 2025 达金牌水平",
-     "summary": "DeepSeek 11 月 27 日发布 DeepSeekMath-V2，基于 DeepSeek-V3.2-Exp-Base 的 685B 参数数学专用模型，权重、代码与论文全部公开（Apache 2.0）。据论文自报成绩：IMO 2025 六题解出五题达金牌线，2024 年 Putnam 竞赛 118/120 分，高于该届人类最高分 90 分。其核心是「自验证」架构：证明生成器配一个 LLM 验证器，用三级标准给证明打分并作为强化学习",
-     "url": "https://arxiv.org/abs/2511.22570",
-     "source": "arXiv｜2026-11-27（11 月 27 日发布，重大开源补报）",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "Ai2 发布 Olmicro：五款全开放小模型，附 1707 个训练检查点",
-     "summary": "Allen Institute for AI（Ai2）发布 Olmicro，275M 至 2.7B 参数的五款全开放基础模型，Apache 2.0 协议，统一采用 80% 循环 Gated DeltaNet 层 + 20% 全注意力层的混合架构，支持 64K 上下文。随模型一并公开训练数据、代码、评估结果与 1707 个中间检查点；最大模型 Olmicro 2.7B 在 OlmoBaseEval 上得 56.5 分，与 SmolLM3 ",
-     "url": "https://huggingface.co/blog/allenai/olmicro",
-     "source": "Hugging Face 博客｜2026-11-30",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Bel-0：首个全程加密运行的大模型，Llama 3.1 8B 约每秒 2 个 token",
-     "summary": "比利时初创 Belfort Labs 发布 Bel-0 研究预览，基于全同态加密（FHE），让 Meta 的 Llama 3.1 8B 在提示词与答案全程加密的状态下运行，服务器全程看不到明文，8 块 NVIDIA B200 上约每秒生成 1.7 个 token，首 token 约 4.8 秒。演示为期三天，但公开演示使用共享密钥、仅限测试数据；Bel-1 计划 2027 年推出，速度目标提升 20 倍。",
-     "url": "https://www.prnewswire.com/news-releases/belfort-launches-the-first-encrypted-llm-to-enable-companies-to-use-ai-without-decrypting-their-data-302951839.html",
-     "source": "PR Newswire｜2026-11-30",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "AWS 推出 Quick Docs/Sheets/Slides：AI 原生办公三件套，叫板微软与谷歌",
-     "summary": "AWS 在 re:Invent 前夕发布 AWS Quick 的 AI 原生文档、表格与演示工具 Quick Docs、Quick Sheets、Quick Slides，人与 Agent 在同一文件内协作，Agent 可留评论、做带修订痕迹的改写；Quick Sheets 基于内存列式引擎，支持 500 多个函数与数据透视表。Quick Docs 12 月开启预览，Sheets 与 Slides 2027 年 1 月跟进；2027 年",
-     "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?ref=testingcatalog.com",
-     "source": "About Amazon｜2026-11-30",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "亚马逊拟 2027 年底对外销售 Trainium 芯片，正面挑战英伟达",
-     "summary": "据彭博报道，亚马逊计划 2027 年底开始向外部客户直接销售自研 AI 芯片 Trainium，先以整机系统形式交付，已在非 AWS 数据中心测试兼容性；CEO Andy Jassy 10 月 30 日财报电话会已确认该计划。亚马逊 11 月 23 日还以约 75 亿美元收购以色列初创 Decart 的优化技术团队，补强软件栈；但台积电 3nm 产能被视为主要瓶颈。",
-     "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
-     "source": "TrendForce（引述彭博）｜2026-11-30",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -346,6 +242,92 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数，DeepSWE 达 74.2%",
+     "summary": "亚马逊在 re:Invent 上发布 Ergo，1.1T 参数 MoE、每 token 激活 55B，100 万上下文、最大输出 12.8 万 token，DeepSWE 得分 74.2%，在亚马逊报告的 7 项编程基准上均为美国开源权重模型第一。权重已上架 Hugging Face，Amazon Ergo Open-Weights License 允许商用、微调与再分发；Bedrock 上定价为每百万 token 输入 1 美元、输出",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "source": "Amazon｜2026-12-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "英伟达 GTC 华盛顿发布开源模型组合：Nemotron 4 预告，Model Risk Bench 与微软共建",
+     "summary": "英伟达在 GTC 华盛顿发布新一批开源模型与工具：Nemotron 4 系列面向长程编程与企业知识 Agent，Super 版 2027 年初首发、随后推出 Ultra 与 Lightning；8B 参数的 Nemotron 3.5 Decision 专做快速决策，计划 12 月中旬发布；Model Risk Bench 由英伟达与微软等共建，覆盖 65 个以上评估套件，用于评估模型安全风险；另有 GR00T 2 机器人世界动作模型、C",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+     "source": "NVIDIA｜2026-12-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Claude Opus 5.5 登顶 Terminal-Bench 4.1，GPT-6.2 Sol 成性价比之选",
+     "summary": "独立评测机构 LaraCopilot 发布的 Terminal-Bench 4.1 结果显示，Claude Opus 5.5 以 65.8% 的解决率与 Claude Fable 5.2 并列第一；Gemini 4 Carbon 以 64.5% 紧随其后；OpenAI 的 GPT-6.2 Sol 得分 61.5%，但完整评测一次仅花费 300 美元，远低于 Opus 5.5 的 4700 美元。评测同时指出，Gemini 4 Carbo",
+     "url": "https://af.net/realtime/claude-opus-5-5-scores-65-8-to-lead-coding-benchmark/",
+     "source": "LaraCopilot｜2026-12-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "阶跃星辰 Step 5 正式版发布：600B 参数 MoE，智能指数 40 分",
+     "summary": "阶跃星辰发布 Step 5 正式版，600B 总参数、27B 激活参数的 MoE 模型，在 Artificial Analysis 智能指数上拿到 40 分，在轻量级模型中表现突出；同期国产模型在该榜单前十中暂无席位，最强的 Kimi K3.1 Pro 为 47 分。",
+     "url": "https://www.gamersky.com/news/202612/2256604.shtml",
+     "source": "快科技｜2026-12-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "AWS 发布 Project C2：用大模型加数学证明，给 AI 写的代码查 Bug",
+     "summary": "AWS 在 re:Invent 开发者主题演讲上发布 Project Code Confidence（Project C2），把大模型与 Lean 定理证明器等自动化推理工具结合，用数学证明验证代码行为，从而发现常规模型漏掉的罕见缺陷。AWS 称已在 22 个流行开源项目中发现 800 多个 Bug，包括某常用 Rust 性能分析库的 9 处缺陷，以及可能导致重复扣费的分布式键值存储租约 Bug。项目目前处于早期访问阶段，AWS 也会将",
+     "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+     "source": "AWS / SiliconANGLE｜2026-11-30",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Cursor 正式更名为 Grok Build，Agents Window 重写、12 月 7 日起改用 @Build",
+     "summary": "SpaceX 在 8 月完成对 Cursor 的收购后，正式把旗下 AI 编程产品统一为 Grok Build 品牌：Cursor 成为 Grok Build 桌面应用，终端工具 TUI 保留界面、底层换上 Cursor 的 Agent 框架；Agents Window 完全重写，官方称速度提升 3–10 倍、内存占用更低，目前公开测试中；12 月 7 日起，在 Slack、GitHub、Linear、Jira 等处调用 Agent 需",
+     "url": "https://grok.com/news/cursor-is-now-grok-build",
+     "source": "SpaceXSI / Grok｜2026-11-30",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Google Gemini API 12 月 1 日起改道：2.5 Pro 请求自动转由 Gemini 3.8 Flash 接管",
+     "summary": "按 Google 在 11 月 2 日发布的 Gemini API 更新日志，自 12 月 1 日起，所有调用 gemini-2.5-pro 的请求自动由 Gemini 3.8 Flash 接管，并按 Flash 价格计费；gemini-2.5-flash 的请求则转由 Gemini 3.5 Flash-Lite 接管。此次调整仅针对 Gemini Developer API，Vertex AI 另有安排。同期 Gemini 4 Car",
+     "url": "https://www.constructionaibrief.com/posts/2026-12-01-google-gemini-2-5-pro-silently-rerouted-3-8-flash-december-1-construction-estimator-homemade-spec-quote-tools-rerun-known-bid",
+     "source": "Google Gemini API 更新日志｜2026-12-01",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -370,20 +352,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "Anthropic 与 OpenAI 同日呼吁为前沿 AI「限速」，Anthropic 下一代模型预训练推迟至少六周。"
+     "title": "亚马逊发布首个开源权重前",
+     "text": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。"
+    },
+    {
+     "title": "英伟达 GTC 华盛顿打",
+     "text": "英伟达 GTC 华盛顿打出开源组合拳：Nemotron 4 预告、Model Risk Bench，并与 SpaceX 合作把 AI 算力送上轨道。"
     },
     {
      "title": "速览",
-     "text": "DeepSeek 开源 685B 数学模型 DeepSeekMath-V2，达 IMO 金牌水平；Ai2 发布全开放小模型家族 Olmicro。"
-    },
-    {
-     "title": "速览",
-     "text": "密码学风波与隐私计算同日升温，AWS 推出 AI 原生办公三件套叫板微软、谷歌。"
+     "text": "Cursor 更名 Grok Build、AWS 用数学证明给 AI 代码查 Bug——AI 编程工具进入“可验证、可协作”的新阶段。"
     }
    ],
-   "highlight": "Anthropic 与 OpenAI 同日呼吁为前沿 AI「限速」，Anthropic 下一代模型预训练推迟至少六周。",
-   "date": "2026-12-01"
+   "highlight": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。",
+   "date": "2026-12-02"
   }
  },
  "digest": [
@@ -392,11 +374,11 @@
    "text": "Claude-BugHunter 单日 +1,587 十四度登顶日榜、总数突破 3.1 万 star，可审计引用的报告模式仍为 608 条；superpowers 单日 +1,022，但总数较昨日回落 266（页面复核一致，疑似清理掉星）。"
   },
   {
-   "title": "速览",
-   "text": "Anthropic 与 OpenAI 同日呼吁为前沿 AI「限速」，Anthropic 下一代模型预训练推迟至少六周。"
+   "title": "亚马逊发布首个开源权重前",
+   "text": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。"
   }
  ],
- "intro": "Claude-BugHunter 单日 +1,587 十四度登顶日榜、总数突破 3.1 万 star，可审计引用的报告模式仍为 608 条；superpowers 单日 +1,022，但总数较昨日回落 266（页面复核一致，疑似清理掉星）。 Anthropic 与 OpenAI 同日呼吁为前沿 AI「限速」，Anthropic 下一代模型预训练推迟至少六周。",
+ "intro": "Claude-BugHunter 单日 +1,587 十四度登顶日榜、总数突破 3.1 万 star，可审计引用的报告模式仍为 608 条；superpowers 单日 +1,022，但总数较昨日回落 266（页面复核一致，疑似清理掉星）。 亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。",
  "tasks": [
   {
    "icon": "GH",
@@ -413,5 +395,5 @@
  ],
  "date": "2026-12-02",
  "issue": "063",
- "updatedAt": "00:51 更新"
+ "updatedAt": "01:02 更新"
 }
