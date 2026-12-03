@@ -251,40 +251,30 @@
    "items": [
     {
      "rank": "01",
-     "title": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数，DeepSWE 达 74.2%",
-     "summary": "亚马逊在 re:Invent 上发布 Ergo，1.1T 参数 MoE、每 token 激活 55B，100 万上下文、最大输出 12.8 万 token，DeepSWE 得分 74.2%，在亚马逊报告的 7 项编程基准上均为美国开源权重模型第一。权重已上架 Hugging Face，Amazon Ergo Open-Weights License 允许商用、微调与再分发；Bedrock 上定价为每百万 token 输入 1 美元、输出",
-     "url": "https://www.aboutamazon.com/amazon-ergo",
-     "source": "Amazon｜2026-12-01",
+     "title": "OpenAI 发布 GPT-6.2 Cyber，联手 AWS 上线 Bedrock",
+     "summary": "OpenAI 在 AWS re:Invent 上发布网络安全专用模型 GPT-6.2 Cyber，称其网络安全能力与 token 使用效率均有提升，符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前体验。同时，前代 GPT-6 Cyber 已通过 Daybreak 计划正式登陆 Bedrock，OpenAI 另出资最高 2500 万美元 AWS 额度（每家关键服务客户 5 万美元，有效期至 2",
+     "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+     "source": "OpenAI / AWS re:Invent｜2026-12-01",
      "tags": [
       "AI 大模型"
      ]
     },
     {
      "rank": "02",
-     "title": "英伟达 GTC 华盛顿发布开源模型组合：Nemotron 4 预告，Model Risk Bench 与微软共建",
-     "summary": "英伟达在 GTC 华盛顿发布新一批开源模型与工具：Nemotron 4 系列面向长程编程与企业知识 Agent，Super 版 2027 年初首发、随后推出 Ultra 与 Lightning；8B 参数的 Nemotron 3.5 Decision 专做快速决策，计划 12 月中旬发布；Model Risk Bench 由英伟达与微软等共建，覆盖 65 个以上评估套件，用于评估模型安全风险；另有 GR00T 2 机器人世界动作模型、C",
-     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
-     "source": "NVIDIA｜2026-12-01",
+     "title": "Google 发布 Gemini 4 Live 与 Live Translate，首音频仅 0.39 秒",
+     "summary": "Google 推出两个实时音频模型：Gemini 4 Live 首音频延迟降至 0.39 秒，较 Gemini 3.8 Live 快 3 倍以上，并支持可调思考级别、主动视频（可主动对镜头前变化发声）和 2000 多个预设音色；Live Translate 支持 70 多种语言的实时口译，初始翻译等待时间从 3 秒以上降至 1.83 秒，并加入自动回声消除。两款模型已在 Gemini 应用、Google 翻译与 Meet 上线，12 月",
+     "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+     "source": "Google DeepMind｜2026-12-02",
      "tags": [
       "AI 大模型"
      ]
     },
     {
      "rank": "03",
-     "title": "Claude Opus 5.5 登顶 Terminal-Bench 4.1，GPT-6.2 Sol 成性价比之选",
-     "summary": "独立评测机构 LaraCopilot 发布的 Terminal-Bench 4.1 结果显示，Claude Opus 5.5 以 65.8% 的解决率与 Claude Fable 5.2 并列第一；Gemini 4 Carbon 以 64.5% 紧随其后；OpenAI 的 GPT-6.2 Sol 得分 61.5%，但完整评测一次仅花费 300 美元，远低于 Opus 5.5 的 4700 美元。评测同时指出，Gemini 4 Carbo",
-     "url": "https://af.net/realtime/claude-opus-5-5-scores-65-8-to-lead-coding-benchmark/",
-     "source": "LaraCopilot｜2026-12-01",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "阶跃星辰 Step 5 正式版发布：600B 参数 MoE，智能指数 40 分",
-     "summary": "阶跃星辰发布 Step 5 正式版，600B 总参数、27B 激活参数的 MoE 模型，在 Artificial Analysis 智能指数上拿到 40 分，在轻量级模型中表现突出；同期国产模型在该榜单前十中暂无席位，最强的 Kimi K3.1 Pro 为 47 分。",
-     "url": "https://www.gamersky.com/news/202612/2256604.shtml",
-     "source": "快科技｜2026-12-01",
+     "title": "AWS 与 Anthropic 合作：Claude 首次进驻企业本地数据中心",
+     "summary": "AWS 与 Anthropic 在 re:Invent 上宣布，企业客户可通过 AWS AI Factories 服务在自有数据中心内运行 Claude 模型，依托 AWS 新硬件 Nitro v7 实现“零运维方访问”，推理过程连 AWS 与模型厂商也无法读取。同时推出的 Claude Managed Agents for Amazon Bedrock 进入公开预览，由 AWS 托管运行长流程多步骤 Agent，工具与代码保留在客户自",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "source": "TechCrunch｜2026-12-02",
      "tags": [
       "AI 大模型"
      ]
@@ -298,33 +288,71 @@
    "description": "模型部署 · AI 编程 · Agent",
    "items": [
     {
+     "rank": "04",
+     "title": "NVIDIA 推出首个决策专用小模型 Nemotron 3.5 Decision，12 月中发布",
+     "summary": "NVIDIA 在 GTC 华盛顿站发布 Nemotron 3.5 Decision：一个仅 8B 参数、专为 Agent 决策设计的开源权重模型，用于从既定选项中做选择（如判断某次操作是否合规、该交给大模型还是人工），企业可用自有业务数据继续训练，计划 12 月中发布。同时预告下一代开源权重旗舰 Nemotron 4 Super 将于 2027 年初发布，在编码、数学与多语言基准上吞吐最高提升 5 倍，并推出表格数据预测模型 Kumo ",
+     "url": "https://gigazine.net/gsc_news/en/20261202-nvidia-nemotron-4-super",
+     "source": "NVIDIA GTC Washington / GIGAZINE｜2026-12-01",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
      "rank": "05",
-     "title": "AWS 发布 Project C2：用大模型加数学证明，给 AI 写的代码查 Bug",
-     "summary": "AWS 在 re:Invent 开发者主题演讲上发布 Project Code Confidence（Project C2），把大模型与 Lean 定理证明器等自动化推理工具结合，用数学证明验证代码行为，从而发现常规模型漏掉的罕见缺陷。AWS 称已在 22 个流行开源项目中发现 800 多个 Bug，包括某常用 Rust 性能分析库的 9 处缺陷，以及可能导致重复扣费的分布式键值存储租约 Bug。项目目前处于早期访问阶段，AWS 也会将",
-     "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
-     "source": "AWS / SiliconANGLE｜2026-11-30",
+     "title": "Grok Build 接入 OpenAI GPT-6.2 Astra 与 Sol，终端编程 Agent 可跨厂商选模型",
+     "summary": "xAI 旗下终端编程 Agent 工具 Grok Build 新增对 OpenAI GPT-6.2 Astra 与 GPT-6.2 Sol 的支持，开发者在终端内用 `/model` 命令即可在 OpenAI、Anthropic、Google 与 Grok 的模型间切换。OpenAI 模型使用需 Premium、Teams 或 Enterprise 订阅，Grok 4.7 仍是平台默认旗舰模型。",
+     "url": "https://cryptobriefing.com/grok-build-adds-openai-gpt-6-models/",
+     "source": "Crypto Briefing｜2026-12-02",
      "tags": [
       "开发工具"
      ]
     },
     {
      "rank": "06",
-     "title": "Cursor 正式更名为 Grok Build，Agents Window 重写、12 月 7 日起改用 @Build",
-     "summary": "SpaceX 在 8 月完成对 Cursor 的收购后，正式把旗下 AI 编程产品统一为 Grok Build 品牌：Cursor 成为 Grok Build 桌面应用，终端工具 TUI 保留界面、底层换上 Cursor 的 Agent 框架；Agents Window 完全重写，官方称速度提升 3–10 倍、内存占用更低，目前公开测试中；12 月 7 日起，在 Slack、GitHub、Linear、Jira 等处调用 Agent 需",
-     "url": "https://grok.com/news/cursor-is-now-grok-build",
-     "source": "SpaceXSI / Grok｜2026-11-30",
+     "title": "Claude Projects 进入 Team 与 Enterprise 公测，12 月 9 日起默认开启",
+     "summary": "Anthropic 将重新设计的 Claude Projects 推向 Team 与 Enterprise 计划公测：一个项目由一个“协调器”对话统筹，把大任务拆成多个并行线程在云端执行，合上笔记本也能继续跑。12 月 9 日起，符合条件的 Team 组织将默认开启，企业版则需管理员手动开启。Anthropic 提醒，项目消耗套餐额度的速度比单次对话更快，需提前设置支出上限。",
+     "url": "http://i10x.ai/news/claude-projects-team-enterprise-beta-default-on-december-9-what-admins-check",
+     "source": "Anthropic / i10X｜2026-11-30",
      "tags": [
       "开发工具"
      ]
     },
     {
      "rank": "07",
-     "title": "Google Gemini API 12 月 1 日起改道：2.5 Pro 请求自动转由 Gemini 3.8 Flash 接管",
-     "summary": "按 Google 在 11 月 2 日发布的 Gemini API 更新日志，自 12 月 1 日起，所有调用 gemini-2.5-pro 的请求自动由 Gemini 3.8 Flash 接管，并按 Flash 价格计费；gemini-2.5-flash 的请求则转由 Gemini 3.5 Flash-Lite 接管。此次调整仅针对 Gemini Developer API，Vertex AI 另有安排。同期 Gemini 4 Car",
-     "url": "https://www.constructionaibrief.com/posts/2026-12-01-google-gemini-2-5-pro-silently-rerouted-3-8-flash-december-1-construction-estimator-homemade-spec-quote-tools-rerun-known-bid",
-     "source": "Google Gemini API 更新日志｜2026-12-01",
+     "title": "DeepMind 开源 CellGemma：预测细胞对药物反应的生物基础模型",
+     "summary": "DeepMind 发布开源基础模型 CellGemma，可预测人类细胞在小分子药物、细胞因子、CRISPR 编辑等干预后的基因表达变化，帮助研究者先在计算机上筛选数千种药物与基因靶点。模型基于 Gemma 4 E4B 架构（约 8B 参数），在 5.64 亿个细胞状态上训练，单块现代工作站 GPU 即可运行大规模虚拟筛选；权重以 Apache 2.0 协议在 Hugging Face 开放（google/cellgemma-e4b），同",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+     "source": "Google DeepMind 官方博客｜2026-12-01",
      "tags": [
       "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "NVIDIA 与 SpaceX 合作轨道超算 Kyber Galaxy，计划 2027 年发射",
+     "summary": "NVIDIA 在 GTC 华盛顿站前宣布与 SpaceX 合作的太空计算平台 Kyber Galaxy：把 Vera Rubin NVL72 超算机架小型化后送入轨道，计划 2027 年发射。同日 NVIDIA 还宣布与 Micron、德州仪器等合作伙伴在美国投资 5000 亿美元建设先进计算基础设施。",
+     "url": "https://www.thedailystar.net/news/technology/news/nvidia-unveils-supercomputer-space-huang-faces-congress-4337676",
+     "source": "The Daily Star｜2026-12-01",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "NSA 敦促立即加速迁移后量子密码，AI 新发现已影响现行加密系统",
+     "summary": "美国国家安全局发布公告，敦促国家安全系统（NSS）的所有者、运营方与供应商立即加速向后量子密码（PQC）迁移，优先实施 CNSA 2.0 套件、清查量子脆弱的加密依赖并制定现代化计划。公告称，前沿 AI 公司已向美国政府负责任地披露了影响部分现行加密系统的最新发现；同日白宫国家网络主任办公室、NSA 与 CISA 的联合声明评估称，这些发现目前不构成“即时且广泛的威胁”，但仍要求加快升级。英国 NCSC 同日呼应，最高优先级迁移工作须在",
+     "url": "https://www.nsa.gov/DesktopModules/ArticleCS/Print.aspx?PortalId=75&ModuleId=12594&Article=4662430",
+     "source": "NSA 官网｜2026-12-02",
+     "tags": [
+      "行业动态"
      ]
     }
    ]
@@ -352,20 +380,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "亚马逊发布首个开源权重前",
-     "text": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。"
-    },
-    {
-     "title": "英伟达 GTC 华盛顿打",
-     "text": "英伟达 GTC 华盛顿打出开源组合拳：Nemotron 4 预告、Model Risk Bench，并与 SpaceX 合作把 AI 算力送上轨道。"
+     "title": "速览",
+     "text": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。"
     },
     {
      "title": "速览",
-     "text": "Cursor 更名 Grok Build、AWS 用数学证明给 AI 代码查 Bug——AI 编程工具进入“可验证、可协作”的新阶段。"
+     "text": "Google 发布 Gemini 4 Live 与 Live Translate，首音频延迟降至 0.39 秒；AWS 让 Claude 首次进驻企业本地数据中心。"
+    },
+    {
+     "title": "NSA 敦促立即加速迁移",
+     "text": "NSA 敦促立即加速迁移后量子密码：AI 前沿公司向政府披露的新发现已影响部分现行加密系统。"
     }
    ],
-   "highlight": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。",
-   "date": "2026-12-02"
+   "highlight": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。",
+   "date": "2026-12-03"
   }
  },
  "digest": [
@@ -374,11 +402,11 @@
    "text": "Claude-BugHunter 单日 +1,587 十四度登顶日榜、总数突破 3.1 万 star，可审计引用的报告模式仍为 608 条；superpowers 单日 +1,022，但总数较昨日回落 266（页面复核一致，疑似清理掉星）。"
   },
   {
-   "title": "亚马逊发布首个开源权重前",
-   "text": "亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。"
+   "title": "速览",
+   "text": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。"
   }
  ],
- "intro": "Claude-BugHunter 单日 +1,587 十四度登顶日榜、总数突破 3.1 万 star，可审计引用的报告模式仍为 608 条；superpowers 单日 +1,022，但总数较昨日回落 266（页面复核一致，疑似清理掉星）。 亚马逊发布首个开源权重前沿模型 Ergo：1.1T 参数、DeepSWE 74.2%，美国厂商正式入场万亿参数开源赛道。",
+ "intro": "Claude-BugHunter 单日 +1,587 十四度登顶日榜、总数突破 3.1 万 star，可审计引用的报告模式仍为 608 条；superpowers 单日 +1,022，但总数较昨日回落 266（页面复核一致，疑似清理掉星）。 OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。",
  "tasks": [
   {
    "icon": "GH",
@@ -393,7 +421,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-02",
- "issue": "063",
- "updatedAt": "01:02 更新"
+ "date": "2026-12-03",
+ "issue": "064",
+ "updatedAt": "01:01 更新"
 }
