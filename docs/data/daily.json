@@ -1,120 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "OpenAI 发布 GPT-6.2 Cyber，联手 AWS 上线 Bedrock",
-     "summary": "OpenAI 在 AWS re:Invent 上发布网络安全专用模型 GPT-6.2 Cyber，称其网络安全能力与 token 使用效率均有提升，符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前体验。同时，前代 GPT-6 Cyber 已通过 Daybreak 计划正式登陆 Bedrock，OpenAI 另出资最高 2500 万美元 AWS 额度（每家关键服务客户 5 万美元，有效期至 2",
-     "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
-     "source": "OpenAI / AWS re:Invent｜2026-12-01",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Google 发布 Gemini 4 Live 与 Live Translate，首音频仅 0.39 秒",
-     "summary": "Google 推出两个实时音频模型：Gemini 4 Live 首音频延迟降至 0.39 秒，较 Gemini 3.8 Live 快 3 倍以上，并支持可调思考级别、主动视频（可主动对镜头前变化发声）和 2000 多个预设音色；Live Translate 支持 70 多种语言的实时口译，初始翻译等待时间从 3 秒以上降至 1.83 秒，并加入自动回声消除。两款模型已在 Gemini 应用、Google 翻译与 Meet 上线，12 月",
-     "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-     "source": "Google DeepMind｜2026-12-02",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "AWS 与 Anthropic 合作：Claude 首次进驻企业本地数据中心",
-     "summary": "AWS 与 Anthropic 在 re:Invent 上宣布，企业客户可通过 AWS AI Factories 服务在自有数据中心内运行 Claude 模型，依托 AWS 新硬件 Nitro v7 实现“零运维方访问”，推理过程连 AWS 与模型厂商也无法读取。同时推出的 Claude Managed Agents for Amazon Bedrock 进入公开预览，由 AWS 托管运行长流程多步骤 Agent，工具与代码保留在客户自",
-     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-     "source": "TechCrunch｜2026-12-02",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "04",
-     "title": "NVIDIA 推出首个决策专用小模型 Nemotron 3.5 Decision，12 月中发布",
-     "summary": "NVIDIA 在 GTC 华盛顿站发布 Nemotron 3.5 Decision：一个仅 8B 参数、专为 Agent 决策设计的开源权重模型，用于从既定选项中做选择（如判断某次操作是否合规、该交给大模型还是人工），企业可用自有业务数据继续训练，计划 12 月中发布。同时预告下一代开源权重旗舰 Nemotron 4 Super 将于 2027 年初发布，在编码、数学与多语言基准上吞吐最高提升 5 倍，并推出表格数据预测模型 Kumo ",
-     "url": "https://gigazine.net/gsc_news/en/20261202-nvidia-nemotron-4-super",
-     "source": "NVIDIA GTC Washington / GIGAZINE｜2026-12-01",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Grok Build 接入 OpenAI GPT-6.2 Astra 与 Sol，终端编程 Agent 可跨厂商选模型",
-     "summary": "xAI 旗下终端编程 Agent 工具 Grok Build 新增对 OpenAI GPT-6.2 Astra 与 GPT-6.2 Sol 的支持，开发者在终端内用 `/model` 命令即可在 OpenAI、Anthropic、Google 与 Grok 的模型间切换。OpenAI 模型使用需 Premium、Teams 或 Enterprise 订阅，Grok 4.7 仍是平台默认旗舰模型。",
-     "url": "https://cryptobriefing.com/grok-build-adds-openai-gpt-6-models/",
-     "source": "Crypto Briefing｜2026-12-02",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Claude Projects 进入 Team 与 Enterprise 公测，12 月 9 日起默认开启",
-     "summary": "Anthropic 将重新设计的 Claude Projects 推向 Team 与 Enterprise 计划公测：一个项目由一个“协调器”对话统筹，把大任务拆成多个并行线程在云端执行，合上笔记本也能继续跑。12 月 9 日起，符合条件的 Team 组织将默认开启，企业版则需管理员手动开启。Anthropic 提醒，项目消耗套餐额度的速度比单次对话更快，需提前设置支出上限。",
-     "url": "http://i10x.ai/news/claude-projects-team-enterprise-beta-default-on-december-9-what-admins-check",
-     "source": "Anthropic / i10X｜2026-11-30",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "DeepMind 开源 CellGemma：预测细胞对药物反应的生物基础模型",
-     "summary": "DeepMind 发布开源基础模型 CellGemma，可预测人类细胞在小分子药物、细胞因子、CRISPR 编辑等干预后的基因表达变化，帮助研究者先在计算机上筛选数千种药物与基因靶点。模型基于 Gemma 4 E4B 架构（约 8B 参数），在 5.64 亿个细胞状态上训练，单块现代工作站 GPU 即可运行大规模虚拟筛选；权重以 Apache 2.0 协议在 Hugging Face 开放（google/cellgemma-e4b），同",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-     "source": "Google DeepMind 官方博客｜2026-12-01",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "08",
-     "title": "NVIDIA 与 SpaceX 合作轨道超算 Kyber Galaxy，计划 2027 年发射",
-     "summary": "NVIDIA 在 GTC 华盛顿站前宣布与 SpaceX 合作的太空计算平台 Kyber Galaxy：把 Vera Rubin NVL72 超算机架小型化后送入轨道，计划 2027 年发射。同日 NVIDIA 还宣布与 Micron、德州仪器等合作伙伴在美国投资 5000 亿美元建设先进计算基础设施。",
-     "url": "https://www.thedailystar.net/news/technology/news/nvidia-unveils-supercomputer-space-huang-faces-congress-4337676",
-     "source": "The Daily Star｜2026-12-01",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "NSA 敦促立即加速迁移后量子密码，AI 新发现已影响现行加密系统",
-     "summary": "美国国家安全局发布公告，敦促国家安全系统（NSS）的所有者、运营方与供应商立即加速向后量子密码（PQC）迁移，优先实施 CNSA 2.0 套件、清查量子脆弱的加密依赖并制定现代化计划。公告称，前沿 AI 公司已向美国政府负责任地披露了影响部分现行加密系统的最新发现；同日白宫国家网络主任办公室、NSA 与 CISA 的联合声明评估称，这些发现目前不构成“即时且广泛的威胁”，但仍要求加快升级。英国 NCSC 同日呼应，最高优先级迁移工作须在",
-     "url": "https://www.nsa.gov/DesktopModules/ArticleCS/Print.aspx?PortalId=75&ModuleId=12594&Article=4662430",
-     "source": "NSA 官网｜2026-12-02",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -356,6 +242,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE，100 万上下文，输入价 $0.80/百万 tokens",
+     "summary": "M4 为原生多模态 MoE，总参数 2.74T、每 token 激活 66B，上下文 100 万 tokens；已通过 MiniMax API、M Plan 与 MiniMax Code 上线，输入 $0.80/百万 tokens、输出 $3.10/百万 tokens；权重尚未开放，承诺安全评估完成后数周内发布；为异构算力设计，单颗华为 Ascend 950DT 推理达 1589 tokens/秒。",
+     "url": "https://cryptobriefing.com/minimax-m4-ai-model-benchmarks-launch/",
+     "source": "MiniMax 官方博客 / Crypto Briefing｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Ai2 发布开源模型 Molmo 3：4B/8B 两档，3D 视觉基准超越闭源旗舰",
+     "summary": "Molmo 3 为 4B 与 8B 两档视觉语言模型，Apache 2.0 协议开放权重、训练数据与代码；统一 3D 场景几何、空间定位与原生分割能力；Depth-Eval 17 个数据集上 8B 得分 83.0，超过 Gemini 4 Argon 的 62.0。",
+     "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
+     "source": "Allen Institute for AI / Unite.AI｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "欧盟 OpenEuroLLM 发布 Prelude 9B：10T tokens 训练，训练日志一并公开",
+     "summary": "Prelude 9B 为 9B 稠密模型，Qwen3 架构、36 层，上下文由 4K 扩展至 256K，约 10T tokens 训练，1024 块 GPU 在 CINECA Leonardo 超算上完成，覆盖 35 种语言；Apache 2.0 协议，连训练日志一并公开。",
+     "url": "https://thecontext.dev/en/briefing/2026-12-04/",
+     "source": "OpenEuroLLM 联盟 / The Context｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Black Forest Labs 发布 FLUX 3.1 Image：1MP 图像 3 秒生成，$0.015/张起",
+     "summary": "文生图与编辑模型，1MP 图像约 3 秒生成，原生最高 16MP（4K）15 秒内完成；快速模式 $0.015/张、质量模式 $0.030/张，12 月 3–17 日半价；第三方 Elo 排名较 FLUX 3 上升 14 位，超过 Nano Banana 2.1（厂商自述，待独立验证）。",
+     "url": "https://docs.bfl.ml/release-notes",
+     "source": "Black Forest Labs 官方发布说明｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌发布 MedGemma 2：开放医疗模型，新增原生临床工具调用",
+     "summary": "基于 Gemma 4 的开放医疗模型，26B MoE（每 token 激活 4B）与 E4B（端侧离线）两档；原生工具调用可查询 FHIR 病历、计算临床评分、引用医学文献；MedAgentBench 上相对准确率较 Gemma 4 提升 6%（26B）/ 9%（E4B）；可通过 Hugging Face、Google Cloud、vLLM、Ollama 与 llama.cpp 获取。",
+     "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+     "source": "Google Research / Healthcare Dive｜2026-12-03",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Mistral 发布 Crashtral：首个物理基础模型，汽车碰撞仿真从数小时缩至数秒",
+     "summary": "Mistral Crash Dynamics（Crashtral）为 1.5B 参数物理基础模型，基于 Armadillo 多尺度 Transformer；以 4 万次整车碰撞仿真（8 款车型）预训练，正面碰撞形变预测从数小时缩至数秒，毫米级精度；现为合作伙伴早期预览，权重 2027 年 1 月在 Hugging Face 开源。",
+     "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/",
+     "source": "Mistral AI / 路透社｜2026-12-03",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Claude Code 连发四版：2.1.335 带来远程 MCP 一键接入",
+     "summary": "11 月 25 日至 12 月 3 日连发四版（2.1.332–2.1.335）；2.1.335 新增 `claude mcp add --web`（终端直连远程 MCP 服务器）、6 个斜杠命令的参数补全、`/access` 查看验证计划、Interrupt 钩子事件；macOS 电脑操作的安全规则同步收紧。",
+     "url": "https://pandromeda.com/software/claude-code-21335-whats-new-this-week-explained",
+     "source": "Anthropic / Pandromeda｜2026-12-03",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "01",
+     "title": "九大科技巨头联合声明：响应 NSA 敦促，加速迁移至后量子加密标准",
+     "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI、甲骨文九家公司联合声明，\"强烈支持\"美国政府关于迁移至 NIST 后量子加密（PQC）标准的指引，\"尽快加速迁移\"；此前一天 NSA 敦促立即加速，称前沿 AI 实验室披露的新发现已影响部分现行加密系统；Cloudflare 同步宣布 Project Quantum Leap，承诺 2027 年全产品后量子化；Tailscale v1.106 已",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography?ref=metacurity.com",
+     "source": "Anthropic 官网联合声明 / Al Jazeera｜2026-12-02（12 月 3 日广泛报道）",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Perplexity 披露自主 AI 黑客攻击：一个指令衍生 277 个任务，目标直指云凭证",
+     "summary": "开源 Agent 框架 Cairn 驱动的自主攻击者在 10 月下旬至 11 月初持续约两周探测 Perplexity 基础设施，目标是窃取可调用 Bedrock 前沿模型的云凭证；峰值 11 月 2 日 13 分钟内约 4.8 万次请求；一个指令自行衍生出 276 个子任务、14 个并行；Perplexity 称全部拦截成功，无内部服务、客户数据或平台凭证泄露；同一攻击者还在另外两家公司得手（OAuth 凭证、暴露的管理 API）。",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+     "source": "Perplexity 官方报告 / The Hacker News｜2026-12-02 披露",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -380,20 +380,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。"
+     "title": "MiniMax 发布旗舰",
+     "text": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。"
     },
     {
      "title": "速览",
-     "text": "Google 发布 Gemini 4 Live 与 Live Translate，首音频延迟降至 0.39 秒；AWS 让 Claude 首次进驻企业本地数据中心。"
+     "text": "亚马逊、Anthropic、苹果等九家科技巨头罕见联合声明，响应 NSA 敦促加速迁移至后量子加密标准；Cloudflare 承诺 2027 年全面完成。"
     },
     {
-     "title": "NSA 敦促立即加速迁移",
-     "text": "NSA 敦促立即加速迁移后量子密码：AI 前沿公司向政府披露的新发现已影响部分现行加密系统。"
+     "title": "开源模型集中发布",
+     "text": "开源模型集中发布：Ai2 Molmo 3 攻克 3D 视觉、欧盟 Prelude 9B 全程透明、谷歌 MedGemma 2 面向医疗开发者。"
     }
    ],
-   "highlight": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。",
-   "date": "2026-12-03"
+   "highlight": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。",
+   "date": "2026-12-04"
   }
  },
  "digest": [
@@ -402,11 +402,11 @@
    "text": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。"
   },
   {
-   "title": "速览",
-   "text": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。"
+   "title": "MiniMax 发布旗舰",
+   "text": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。"
   }
  ],
- "intro": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。 OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。",
+ "intro": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。 MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。",
  "tasks": [
   {
    "icon": "GH",
@@ -423,5 +423,5 @@
  ],
  "date": "2026-12-04",
  "issue": "065",
- "updatedAt": "00:55 更新"
+ "updatedAt": "01:02 更新"
 }
