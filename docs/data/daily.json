@@ -123,7 +123,7 @@
     {
      "rank": "01",
      "title": "elementalsouls/Claude-BugHunter",
-     "summary": "解决了\"agent 会写代码、却不会找漏洞\"的问题；单日 +1,595 十五度登顶日榜、总数突破 3.3 万 star，85 个漏洞挖掘 skill + Burp MCP 集成的红队工具箱，可审计引用从 608 增至 633 条；适合做安全测试与漏洞挖掘的开发者与安全研究者，值得在授权范围内装上试一圈。",
+     "summary": "解决了\"agent 会写代码、却不会找漏洞\"的问题；单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，85 个漏洞挖掘 skill + Burp MCP 集成的红队工具箱，可审计引用仍为 633 条；适合做安全测试与漏洞挖掘的开发者与安全研究者，值得在授权范围内装上试一圈。",
      "url": "https://github.com/elementalsouls/Claude-BugHunter",
      "tags": [
       "强烈推荐"
@@ -132,15 +132,6 @@
     },
     {
      "rank": "02",
-     "title": "obra/superpowers",
-     "summary": "给 coding agent 的完整软件开发方法论：一套可组合的 skill 加上初始指令，让 agent 先问清需求、写出可读的规格再动手写代码。 可组合的 skill 集合覆盖开发全流程、先出规格再写代码的工作流、兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等十余种 agent。",
-     "url": "https://github.com/obra/superpowers",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "03",
      "title": "firecrawl/firecrawl",
      "summary": "给 agent 用的网页数据基础设施：搜索、抓取、抽取结构化数据，再接 550 多个数据源，让 agent 能读懂整个互联网。 网页搜索、抓取与结构化抽取、550+ 数据源接入、TypeScript 实现、配套云端托管服务。",
      "url": "https://github.com/firecrawl/firecrawl",
@@ -149,7 +140,25 @@
      ]
     },
     {
+     "rank": "03",
+     "title": "obra/superpowers",
+     "summary": "给 coding agent 的完整软件开发方法论：一套可组合的 skill 加上初始指令，让 agent 先问清需求、写出可读的规格再动手写代码。 可组合的 skill 集合覆盖开发全流程、先出规格再写代码的工作流、兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等十余种 agent。",
+     "url": "https://github.com/obra/superpowers",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
      "rank": "04",
+     "title": "XiaoYouChR/Ghost-Downloader-3",
+     "summary": "\"下载器的集大成者\"：一个开源下载工具，把多类下载场景收进一个客户端里。 多协议与多站点下载支持、Python 实现、桌面客户端。",
+     "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "05",
      "title": "cathrynlavery/diagram-design",
      "summary": "让 agent 画\"设计师看了不皱眉\"的图：一个 agent skill，把图表画成单个自包含的 HTML + SVG 文件，按你的品牌风格来。 52 种图表类型、输出单个自包含 HTML + SVG 文件、按品牌风格出图、明确拒绝\"Mermaid 味\"的粗糙默认样式、适配 Claude Code、Codex、Copilot、Cursor 等 agent。",
      "url": "https://github.com/cathrynlavery/diagram-design",
@@ -158,21 +167,12 @@
      ]
     },
     {
-     "rank": "05",
+     "rank": "06",
      "title": "zhouxiaoka/autoclip",
      "summary": "开源 AI 视频剪辑桌面工具：贴一个链接，一键把播客、访谈、课程等长视频剪成短视频，顺带生成字幕、封面和发布文案。 长视频自动剪成短视频、自动生成字幕、封面与发布文案、适配抖音、小红书、TikTok、Reels、YouTube Shorts、B 站、本地剪辑与渲染、附带编辑器可手动调整、内置 MCP 供 agent 调用。",
      "url": "https://github.com/zhouxiaoka/autoclip",
      "tags": [
       "值得关注"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "XiaoYouChR/Ghost-Downloader-3",
-     "summary": "\"下载器的集大成者\"：一个开源下载工具，把多类下载场景收进一个客户端里。 多协议与多站点下载支持、Python 实现、桌面客户端。",
-     "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-     "tags": [
-      "了解即可"
      ]
     },
     {
@@ -204,9 +204,9 @@
     },
     {
      "rank": "10",
-     "title": "toeverything/AFFiNE",
-     "summary": "开源协作工作区：文档、白板与知识库合一，主打本地优先、数据自主的 Notion 替代品。 文档、白板、知识库一体化、本地优先存储、可自托管、TypeScript 实现、支持多人协作。",
-     "url": "https://github.com/toeverything/AFFiNE",
+     "title": "google-labs-code/stitch-skills",
+     "summary": "Google Labs 的 Stitch MCP 配套 agent skill 库：让 agent 直接调用 Stitch 的界面生成能力，设计稿与代码之间少一层翻译。 Stitch MCP 的 agent skill 库、TypeScript 实现、配套云端服务。",
+     "url": "https://github.com/google-labs-code/stitch-skills",
      "tags": [
       "值得关注"
      ]
@@ -222,43 +222,43 @@
     {
      "rank": "01",
      "title": "mvanhorn/last30days-skill",
-     "summary": "较昨日（+4,939）有所回落但仍守住周榜第一，总数较昨日 +659、逼近 8 万 star：\"让 agent 按真实人气与下注给信息打分\"的调研思路热度未熄。",
+     "summary": "较昨日（+4,684）略有回落但仍守住周榜第一，总数较昨日 +632、突破 8 万 star：\"让 agent 按真实人气与下注给信息打分\"的调研思路热度未熄。",
      "url": "https://github.com/mvanhorn/last30days-skill",
-     "stars": "79.6k",
-     "trend": "+4,684",
+     "stars": "80.2k",
+     "trend": "+4,623",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "02",
-     "title": "n8n-io/nod",
-     "summary": "较昨日（+2,504）继续加速，总数较昨日 +280、突破 6,200 star，仓库昨日仍在更新：n8n 的个人 agent 新样本周增加速。",
-     "url": "https://github.com/n8n-io/nod",
-     "stars": "6.3k",
-     "trend": "+2,709",
+     "title": "google-labs-code/stitch-skills",
+     "summary": "较昨日（+2,668）回升，总数较昨日 +405、突破 1.6 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "stars": "16.1k",
+     "trend": "+2,852",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "03",
-     "title": "kajisho5/ffmpeg-skill",
-     "summary": "较昨日（+2,804）略有回落，总数较昨日 +342、突破 1.3 万 star，仓库昨日仍在更新：本地视频编辑 skill 热度未熄。",
-     "url": "https://github.com/kajisho5/ffmpeg-skill",
-     "stars": "13.7k",
-     "trend": "+2,675",
+     "title": "n8n-io/nod",
+     "summary": "较昨日（+2,709）略有回落，总数较昨日 +294、逼近 6,600 star，仓库昨日仍在更新：n8n 的个人 agent 新样本周增维持高位。",
+     "url": "https://github.com/n8n-io/nod",
+     "stars": "6.6k",
+     "trend": "+2,652",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "04",
-     "title": "google-labs-code/stitch-skills",
-     "summary": "较昨日（+2,622）回升，总数较昨日 +446、突破 1.5 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
-     "url": "https://github.com/google-labs-code/stitch-skills",
-     "stars": "15.7k",
-     "trend": "+2,668",
+     "title": "kajisho5/ffmpeg-skill",
+     "summary": "较昨日（+2,675）略有回落，总数较昨日 +292、突破 1.4 万 star，仓库今日仍在更新：本地视频编辑 skill 热度未熄。",
+     "url": "https://github.com/kajisho5/ffmpeg-skill",
+     "stars": "14.0k",
+     "trend": "+2,577",
      "tags": [
       "高增长"
      ]
@@ -266,10 +266,10 @@
     {
      "rank": "05",
      "title": "obsidianmd/obsidian-skills",
-     "summary": "较昨日（+1,935）回升，总数较昨日 +249，仓库最近更新 2026-11-26：Obsidian 官方 skill 周增回升，agent 与笔记结合的官方样本。",
+     "summary": "较昨日（+2,082）回升，总数较昨日 +233，仓库最近更新 2026-11-26：Obsidian 官方 skill 周增回升，agent 与笔记结合的官方样本。",
      "url": "https://github.com/obsidianmd/obsidian-skills",
-     "stars": "55.9k",
-     "trend": "+2,082",
+     "stars": "56.1k",
+     "trend": "+2,175",
      "tags": [
       "高增长"
      ]
@@ -277,10 +277,10 @@
     {
      "rank": "06",
      "title": "alibaba/open-code-review",
-     "summary": "较昨日（+1,761）回落，总数较昨日 +196，仓库昨日仍在更新：大厂代码评审能力开源的样本周增维持高位。",
+     "summary": "较昨日（+1,678）回落，总数较昨日 +153，仓库昨日仍在更新：大厂代码评审能力开源的样本周增维持高位。",
      "url": "https://github.com/alibaba/open-code-review",
-     "stars": "57.9k",
-     "trend": "+1,678",
+     "stars": "58.1k",
+     "trend": "+1,511",
      "tags": [
       "高增长"
      ]
@@ -288,10 +288,10 @@
     {
      "rank": "07",
      "title": "meta/astryx",
-     "summary": "较昨日（+1,529）回落，总数较昨日 +177，仓库今日仍在更新：Meta 的 agent-ready 设计系统退居周榜第七。",
+     "summary": "较昨日（+1,429）略有回落，总数较昨日 +252、逼近 3.5 万 star，仓库今日仍在更新：Meta 的 agent-ready 设计系统退居周榜第七。",
      "url": "https://github.com/meta/astryx",
-     "stars": "34.5k",
-     "trend": "+1,429",
+     "stars": "34.7k",
+     "trend": "+1,409",
      "tags": [
       "高增长"
      ]
@@ -299,10 +299,10 @@
     {
      "rank": "08",
      "title": "GoogleChrome/modern-web-guidance-src",
-     "summary": "较昨日（+1,487）回落，总数较昨日 +169，仓库今日仍在更新：Chrome 官方 skill 退居周榜第八。",
+     "summary": "较昨日（+1,420）回落，总数较昨日 +98、突破 1.2 万 star，仓库昨日仍在更新：Chrome 官方 skill 退居周榜第八。",
      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-     "stars": "12.4k",
-     "trend": "+1,420",
+     "stars": "12.5k",
+     "trend": "+1,319",
      "tags": [
       "高增长"
      ]
@@ -310,10 +310,10 @@
     {
      "rank": "09",
      "title": "backnotprop/plannotator",
-     "summary": "较昨日（+1,222）略有回落，总数较昨日 +146、突破 1.6 万 star，仓库今日仍在更新：\"人在回路\"工作台方向热度未熄。",
+     "summary": "较昨日（+1,177）略有回落，总数较昨日 +146、突破 1.6 万 star，仓库昨日仍在更新：\"人在回路\"工作台方向热度未熄。",
      "url": "https://github.com/backnotprop/plannotator",
-     "stars": "16.2k",
-     "trend": "+1,177",
+     "stars": "16.4k",
+     "trend": "+1,153",
      "tags": [
       "高增长"
      ]
@@ -321,10 +321,10 @@
     {
      "rank": "10",
      "title": "tradermonty/claude-trading-skills",
-     "summary": "较昨日（+1,116）回落，总数较昨日 +130，仓库昨日仍在更新：面向股票投资者的 Claude Code skill 组合热度未熄。",
+     "summary": "较昨日（+1,076）回升，总数较昨日 +139、逼近 9,600 star，仓库昨日仍在更新：面向股票投资者的 Claude Code skill 组合热度未熄。",
      "url": "https://github.com/tradermonty/claude-trading-skills",
-     "stars": "9.5k",
-     "trend": "+1,076",
+     "stars": "9.6k",
+     "trend": "+1,089",
      "tags": [
       "高增长"
      ]
@@ -339,9 +339,18 @@
    "items": [
     {
      "rank": "01",
-     "title": "QuixiAI/nvdriver",
-     "summary": "用 Rust 干净重写的 NVIDIA GPU 内核驱动：开源替代英伟达闭源驱动，让你重新拿回自己显卡的完整控制权。 `#![no_std]` Rust 编写的 Linux 内核驱动（nvidia_rs.ko）、开箱兼容未经修改的英伟达用户态（CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi、NVENC/NVDEC）与原厂配套模块、解除闭源驱动的人为软件锁（",
-     "url": "https://github.com/QuixiAI/nvdriver",
+     "title": "wrong-nebula/forma",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，1.7 MB 的小二进制就能做网格建模、布尔运算和出图预览。 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.7 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Forma-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置零 GPU 工作室渲染器、CLI、WASM",
+     "url": "https://github.com/wrong-nebula/forma",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "gary23w/f-ck_data_brokers",
+     "summary": "帮你把个人信息从数据经纪商手里要回来：一键按 CCPA / GDPR 发退订函的开源脚本，作者本人就是靠替人删数据谋生的。 按 CCPA / GDPR 向数据经纪商批量发送退订与删除请求、Python 实现、MIT 协议、配套测试流程。",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
      "tags": [
       "值得关注"
      ]
@@ -354,19 +363,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "Claude-BugHunter 单日 +1,595 十五度登顶日榜、总数突破 3.3 万 star，可审计引用的报告模式从 608 增至 633 条；superpowers 单日 +973、总数突破 33.1 万。"
-    },
-    {
-     "title": "周榜",
-     "text": "周榜：last30days-skill 周增 +4,684 继续守住第一、总数逼近 8 万 star，n8n 的个人 agent nod 周增 +2,709、总数突破 6,200。"
+     "text": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。"
     },
     {
      "title": "新面孔",
-     "text": "新面孔：Rust 编写的 NVIDIA GPU 开源内核驱动 nvdriver 首次杀入新项目榜前 20（5,660 star，创建仅 6 天）；GTA VI 移植项目 mandy 与 Switch 2 重编译项目 NX2navi 同批入榜，均属游戏移植灰色地带，仅作观察记录。"
+     "text": "新面孔：纯 Rust 重写无头 Blender 的 forma 创建仅 2 天即达 5,090 star，杀入新项目榜前 20；数据经纪商退订脚本 f-ck_data_brokers 同批入榜（4,373 star）；自主渗透测试系统 artex-global 周增 +658 首次杀入周榜。"
+    },
+    {
+     "title": "下架",
+     "text": "下架：GTA VI 移植项目 mandy 与主机游戏兼容层 xcl 今日双双返回 451，疑似因版权原因被下架；两个仓库即日起停止跟踪。"
     }
    ],
-   "highlight": "Claude-BugHunter 单日 +1,595 十五度登顶日榜、总数突破 3.3 万 star，可审计引用的报告模式从 608 增至 633 条；superpowers 单日 +973、总数突破 33.1 万。",
-   "date": "2026-12-03"
+   "highlight": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。",
+   "date": "2026-12-04"
   },
   "tech-news": {
    "digest": [
@@ -390,14 +399,14 @@
  "digest": [
   {
    "title": "速览",
-   "text": "Claude-BugHunter 单日 +1,595 十五度登顶日榜、总数突破 3.3 万 star，可审计引用的报告模式从 608 增至 633 条；superpowers 单日 +973、总数突破 33.1 万。"
+   "text": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。"
   },
   {
    "title": "速览",
    "text": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。"
   }
  ],
- "intro": "Claude-BugHunter 单日 +1,595 十五度登顶日榜、总数突破 3.3 万 star，可审计引用的报告模式从 608 增至 633 条；superpowers 单日 +973、总数突破 33.1 万。 OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。",
+ "intro": "Claude-BugHunter 单日 +1,422 十六度登顶日榜、总数突破 3.4 万 star，可审计引用的报告模式仍为 633 条；last30days-skill 周增 +4,623 继续守住第一、总数突破 8 万 star，CLI-Anything 单日 +585、总数突破 7 万。 OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并与 AWS 合作将其引入 Bedrock，另有 2500 万美元算力额度补贴。",
  "tasks": [
   {
    "icon": "GH",
@@ -412,7 +421,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-03",
- "issue": "064",
- "updatedAt": "01:07 更新"
+ "date": "2026-12-04",
+ "issue": "065",
+ "updatedAt": "00:55 更新"
 }
