@@ -1,0 +1,436 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE，100 万上下文，输入价 $0.80/百万 tokens",
+     "summary": "M4 为原生多模态 MoE，总参数 2.74T、每 token 激活 66B，上下文 100 万 tokens；已通过 MiniMax API、M Plan 与 MiniMax Code 上线，输入 $0.80/百万 tokens、输出 $3.10/百万 tokens；权重尚未开放，承诺安全评估完成后数周内发布；为异构算力设计，单颗华为 Ascend 950DT 推理达 1589 tokens/秒。",
+     "url": "https://cryptobriefing.com/minimax-m4-ai-model-benchmarks-launch/",
+     "source": "MiniMax 官方博客 / Crypto Briefing｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Ai2 发布开源模型 Molmo 3：4B/8B 两档，3D 视觉基准超越闭源旗舰",
+     "summary": "Molmo 3 为 4B 与 8B 两档视觉语言模型，Apache 2.0 协议开放权重、训练数据与代码；统一 3D 场景几何、空间定位与原生分割能力；Depth-Eval 17 个数据集上 8B 得分 83.0，超过 Gemini 4 Argon 的 62.0。",
+     "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
+     "source": "Allen Institute for AI / Unite.AI｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "欧盟 OpenEuroLLM 发布 Prelude 9B：10T tokens 训练，训练日志一并公开",
+     "summary": "Prelude 9B 为 9B 稠密模型，Qwen3 架构、36 层，上下文由 4K 扩展至 256K，约 10T tokens 训练，1024 块 GPU 在 CINECA Leonardo 超算上完成，覆盖 35 种语言；Apache 2.0 协议，连训练日志一并公开。",
+     "url": "https://thecontext.dev/en/briefing/2026-12-04/",
+     "source": "OpenEuroLLM 联盟 / The Context｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Black Forest Labs 发布 FLUX 3.1 Image：1MP 图像 3 秒生成，$0.015/张起",
+     "summary": "文生图与编辑模型，1MP 图像约 3 秒生成，原生最高 16MP（4K）15 秒内完成；快速模式 $0.015/张、质量模式 $0.030/张，12 月 3–17 日半价；第三方 Elo 排名较 FLUX 3 上升 14 位，超过 Nano Banana 2.1（厂商自述，待独立验证）。",
+     "url": "https://docs.bfl.ml/release-notes",
+     "source": "Black Forest Labs 官方发布说明｜2026-12-03",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌发布 MedGemma 2：开放医疗模型，新增原生临床工具调用",
+     "summary": "基于 Gemma 4 的开放医疗模型，26B MoE（每 token 激活 4B）与 E4B（端侧离线）两档；原生工具调用可查询 FHIR 病历、计算临床评分、引用医学文献；MedAgentBench 上相对准确率较 Gemma 4 提升 6%（26B）/ 9%（E4B）；可通过 Hugging Face、Google Cloud、vLLM、Ollama 与 llama.cpp 获取。",
+     "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+     "source": "Google Research / Healthcare Dive｜2026-12-03",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Mistral 发布 Crashtral：首个物理基础模型，汽车碰撞仿真从数小时缩至数秒",
+     "summary": "Mistral Crash Dynamics（Crashtral）为 1.5B 参数物理基础模型，基于 Armadillo 多尺度 Transformer；以 4 万次整车碰撞仿真（8 款车型）预训练，正面碰撞形变预测从数小时缩至数秒，毫米级精度；现为合作伙伴早期预览，权重 2027 年 1 月在 Hugging Face 开源。",
+     "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/",
+     "source": "Mistral AI / 路透社｜2026-12-03",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Claude Code 连发四版：2.1.335 带来远程 MCP 一键接入",
+     "summary": "11 月 25 日至 12 月 3 日连发四版（2.1.332–2.1.335）；2.1.335 新增 `claude mcp add --web`（终端直连远程 MCP 服务器）、6 个斜杠命令的参数补全、`/access` 查看验证计划、Interrupt 钩子事件；macOS 电脑操作的安全规则同步收紧。",
+     "url": "https://pandromeda.com/software/claude-code-21335-whats-new-this-week-explained",
+     "source": "Anthropic / Pandromeda｜2026-12-03",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "01",
+     "title": "九大科技巨头联合声明：响应 NSA 敦促，加速迁移至后量子加密标准",
+     "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI、甲骨文九家公司联合声明，\"强烈支持\"美国政府关于迁移至 NIST 后量子加密（PQC）标准的指引，\"尽快加速迁移\"；此前一天 NSA 敦促立即加速，称前沿 AI 实验室披露的新发现已影响部分现行加密系统；Cloudflare 同步宣布 Project Quantum Leap，承诺 2027 年全产品后量子化；Tailscale v1.106 已",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography?ref=metacurity.com",
+     "source": "Anthropic 官网联合声明 / Al Jazeera｜2026-12-02（12 月 3 日广泛报道）",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Perplexity 披露自主 AI 黑客攻击：一个指令衍生 277 个任务，目标直指云凭证",
+     "summary": "开源 Agent 框架 Cairn 驱动的自主攻击者在 10 月下旬至 11 月初持续约两周探测 Perplexity 基础设施，目标是窃取可调用 Bedrock 前沿模型的云凭证；峰值 11 月 2 日 13 分钟内约 4.8 万次请求；一个指令自行衍生出 276 个子任务、14 个并行；Perplexity 称全部拦截成功，无内部服务、客户数据或平台凭证泄露；同一攻击者还在另外两家公司得手（OAuth 凭证、暴露的管理 API）。",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+     "source": "Perplexity 官方报告 / The Hacker News｜2026-12-02 披露",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "解决了\"agent 只能在自己电脑上跑、派活还得守着终端\"的问题；单周 +14,211 空降周榜第一、总数 15.6 万 star，自带订阅跑 bot 舰队、Slack 与手机上随手派活；适合想把 agent 派到 Slack / GitHub 里干活的开发者与团队，值得装上试一圈。",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "elementalsouls/Claude-BugHunter",
+     "summary": "给 Claude Code 配的漏洞挖掘与红队 skill 工具箱：85 个 skill、16 条斜杠命令，覆盖 24 类漏洞的 681 个已披露报告模式。 85 个漏洞挖掘 skill 与 16 条斜杠命令、681 个已披露报告模式（633 个逐条引用、可审计）、Burp MCP 集成、配套实战演练场（DVWA、OWASP Juice Shop、Hacker101 等）。",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "mattpocock/skills",
+     "summary": "一位资深工程师的 agent skill 合集：直接从他的 `.agents` 目录里拿出来、给\"真正的工程师\"用的 skill。 多个开箱即用的开发 skill、Shell 实现、覆盖日常开发流程。",
+     "url": "https://github.com/mattpocock/skills",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "pingdotgg/t3code",
+     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "andrewyng/openworker",
+     "summary": "吴恩达团队的 AI 桌面助手：一个日常工作的桌面应用，加一套能自己搭 agentic 应用的 Harness SDK。 OpenWorker 桌面应用（调研、写作、审代码、跨工具办事）、OpenWorker Harness SDK（自己搭 agentic 桌面与 Web 应用）、自带云端或本地模型、agent 权限与审批控制。",
+     "url": "https://github.com/andrewyng/openworker",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "obra/superpowers",
+     "summary": "给 coding agent 的完整软件开发方法论：一套可组合的 skill 加上初始指令，让 agent 先问清需求、写出可读的规格再动手写代码。 可组合的 skill 集合覆盖开发全流程、先出规格再写代码的工作流、兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等十余种 agent。",
+     "url": "https://github.com/obra/superpowers",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "janestreet/agent_skills",
+     "summary": "Jane Street 开源的 agent skill 合集：华尔街顶级量化公司的 agent 实践。 多个开发与研究场景的 agent skill、配套说明文档。",
+     "url": "https://github.com/janestreet/agent_skills",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "cathrynlavery/diagram-design",
+     "summary": "让 agent 画\"设计师看了不皱眉\"的图：一个 agent skill，把图表画成单个自包含的 HTML + SVG 文件，按你的品牌风格来。 52 种图表类型、输出单个自包含 HTML + SVG 文件、按品牌风格出图、明确拒绝\"Mermaid 味\"的粗糙默认样式、适配 Claude Code、Codex、Copilot、Cursor 等 agent。",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "zhouxiaoka/autoclip",
+     "summary": "开源 AI 视频剪辑桌面工具：贴一个链接，一键把播客、访谈、课程等长视频剪成短视频，顺带生成字幕、封面和发布文案。 长视频自动剪成短视频、自动生成字幕、封面与发布文案、适配抖音、小红书、TikTok、Reels、YouTube Shorts、B 站、本地剪辑与渲染、附带编辑器可手动调整、内置 MCP 供 agent 调用。",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "mvanhorn/last30days-skill",
+     "summary": "跨平台主题调研的 agent skill：让 agent 去 Reddit、X、YouTube、HN、Polymarket 上搜\"人怎么说\"，而不是只读编辑写好的文章。 跨平台调研 skill（Reddit、X、YouTube、HN、Polymarket 等）、按点赞、点踩与真金白银下注给信息打分、v4 流水线、多语言 README。",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "首次跟踪即空降周榜第一，总数 15.6 万 star、仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "156.5k",
+     "trend": "+14,211",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "elementalsouls/Claude-BugHunter",
+     "summary": "较昨日（周增未知）首次拿到周榜口径，总数较昨日 +840、突破 3.5 万 star，仓库昨日仍在更新：安全 skill 方向继续领跑。",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "stars": "35.3k",
+     "trend": "+9,864",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "obra/superpowers",
+     "summary": "总数较昨日 +580、突破 33.2 万 star：agent 开发方法论方向的大体量样本周增维持高位。",
+     "url": "https://github.com/obra/superpowers",
+     "stars": "332.8k",
+     "trend": "+6,175",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "cathrynlavery/diagram-design",
+     "summary": "总数较昨日 +604、逼近 7.9 万 star，仓库最近更新 2026-12-01：agent 出图方向热度未熄。",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "stars": "79.2k",
+     "trend": "+4,880",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "zhouxiaoka/autoclip",
+     "summary": "总数较昨日 +512、突破 2.2 万 star，仓库昨日仍在更新：AI 剪辑方向热度未熄。",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "stars": "22.1k",
+     "trend": "+4,676",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "mvanhorn/last30days-skill",
+     "summary": "较昨日（+4,623）略有回落，总数较昨日 +459、突破 8 万 star，仓库昨日仍在更新：agent 调研方向的代表性 skill 热度未熄。",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "stars": "80.7k",
+     "trend": "+4,550",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "HKUDS/CLI-Anything",
+     "summary": "总数较昨日 +431、突破 7 万 star，仓库最近更新 2026-11-20：\"让所有软件都 agent 原生\"的方向周增维持高位。",
+     "url": "https://github.com/HKUDS/CLI-Anything",
+     "stars": "71.0k",
+     "trend": "+4,236",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "首次跟踪即进周榜第八，总数 13.3 万 star：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面，仓库最近更新 2026-12-02。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "stars": "133.4k",
+     "trend": "+3,289",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "toeverything/AFFiNE",
+     "summary": "总数较昨日 +250、突破 8.2 万 star，仓库昨日仍在更新：老牌开源协作套件周增回升。",
+     "url": "https://github.com/toeverything/AFFiNE",
+     "stars": "82.4k",
+     "trend": "+3,257",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "google-labs-code/stitch-skills",
+     "summary": "较昨日（+2,852）回升，总数较昨日 +350、突破 1.6 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "stars": "16.5k",
+     "trend": "+2,963",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "wrong-nebula/forma",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，1.2 MB 的小二进制就能做网格建模、布尔运算和出图预览。 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.2 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Forma-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置零 GPU 工作室渲染器、CLI、WASM",
+     "url": "https://github.com/wrong-nebula/forma",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "WhiteBr1ck/agy-powertools",
+     "summary": "Google Antigravity 2.0 的原生界面增强插件：汉化、紧凑排版、上下文与用量统计、会话分支、多账号切换一股脑补齐。 界面汉化（13 种界面语言）、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板、多账号切换、免 TUN 代理、多设备同步、SSH 与 WSL2 支持。",
+     "url": "https://github.com/WhiteBr1ck/agy-powertools",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "krisgfx9/Wireless-Device-Battery-Monitor",
+     "summary": "Windows 任务栏上的无线设备电量表：鼠标、耳机、键盘、手柄还剩多少电，扫一眼就知道。 在 Windows 10/11 任务栏显示无线鼠标、耳机、键盘、手柄的电量、轻量常驻、C++ 实现、支持多款主流设备。",
+     "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "Orca 单周 +14,",
+     "text": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。"
+    },
+    {
+     "title": "新面孔",
+     "text": "新面孔：纯 Rust 重写无头 Blender 的 forma 创建 3 天即达 7,733 star、单日净增 2,643；Antigravity 增强插件 agy-powertools 与 Windows 无线设备电量工具 BatteryHub 同批杀入新项目榜前 20。"
+    },
+    {
+     "title": "速览",
+     "text": "p-e-w/heretic 周增 +2,050 但仓库已归档（去审查方向的无训练模型修改工具），按规则不做推荐、即日起停止跟踪；nvdriver 已迁移至自有组织 nvdriver/nvdriver。"
+    }
+   ],
+   "highlight": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。",
+   "date": "2026-12-05"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "MiniMax 发布旗舰",
+     "text": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。"
+    },
+    {
+     "title": "速览",
+     "text": "亚马逊、Anthropic、苹果等九家科技巨头罕见联合声明，响应 NSA 敦促加速迁移至后量子加密标准；Cloudflare 承诺 2027 年全面完成。"
+    },
+    {
+     "title": "开源模型集中发布",
+     "text": "开源模型集中发布：Ai2 Molmo 3 攻克 3D 视觉、欧盟 Prelude 9B 全程透明、谷歌 MedGemma 2 面向医疗开发者。"
+    }
+   ],
+   "highlight": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。",
+   "date": "2026-12-04"
+  }
+ },
+ "digest": [
+  {
+   "title": "Orca 单周 +14,",
+   "text": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。"
+  },
+  {
+   "title": "MiniMax 发布旗舰",
+   "text": "MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。"
+  }
+ ],
+ "intro": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。 MiniMax 发布旗舰模型 M4：2.74T 参数 MoE、100 万上下文，输入价仅 $0.80/百万 tokens，权重承诺数周内开源。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-05",
+ "issue": "066",
+ "updatedAt": "00:44 更新"
+}
