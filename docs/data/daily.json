@@ -1,90 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "阿里开源 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可",
-     "summary": "Qwen 团队 12 月 4 日在 Hugging Face 发布 Qwen4 系列首个开放权重模型：约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B 的 PLE 参数；原生支持文本、图像、视频输入，原生上下文 1,048,576 token，采用 Apache-2.0 许可。架构为 Gated DeltaNet 线性注意力与 Qwen 稀疏注意力混合，vLLM、SGLang、llama.cpp、MLX 上线当",
-     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/?amp=1",
-     "source": "MarkTechPost｜2026-12-04",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "亚马逊发布 Chronos-3：用自然语言引导时间序列预测",
-     "summary": "Amazon Science 12 月 4 日发布 Chronos-3，首次允许用文字描述事件（如节假日、门店开业）来引导预测，模型用冻结文本编码器把描述转成预测输入。亚马逊称在真实与模拟场景构成的 fev-text 基准上，文字上下文让平均预测误差降低约 30%；Large 版在三项预测基准上排名第一，Base 版在 90% 的基准任务上优于上一代 Chronos-2。",
-     "url": "https://www.aiaffairs.com/technology/amazon-chronos-3-written-instructions-forecasts/",
-     "source": "AI Affairs（Amazon Science）｜2026-12-04",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "03",
-     "title": "Intuit 与 OpenAI 开源 NightFalcon：跨服务追踪安全漏洞的 AI 审计工具",
-     "summary": "Intuit 与 OpenAI 联合开源 NightFalcon（Apache-2.0），一个面向多服务、多仓库业务流程的安全审计工具：先建代码图理清服务、数据与业务流，再由多个专用 Agent 分工找漏洞、互相质疑、给出证据与修复建议，支持 Codex、Claude Code 与 Cursor 三种客户端，强制走九阶段审查流程。Intuit 称内部使用中 87% 的结案发现被确认为真实漏洞并已修复，其余判定为良性；最常见的三类是授权缺",
-     "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
-     "source": "Intuit 官方博客｜2026-12-03",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "04",
-     "title": "OpenAI 收入停滞在 500 亿美元年化水平，总裁发备忘录改以「时间折现收入」为北极星",
-     "summary": "据 WSJ 援引知情人士报道，OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，比内部四季度目标低近 20%，主因是 GPT-6.2 推出反响平淡；消息传出后，甲骨文等 AI 基建股 12 月 4 日明显下跌。同日彭博披露，OpenAI 总裁 Greg Brockman 周四向员工发备忘录：IPO 前不再以用户数量为最重要指标，改以「时间折现收入」为北极星，项目立项前先评估收入影响，多数项目以约六个月为周期",
-     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-     "source": "TechCrunch（援引 WSJ）｜2026-12-04",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Jeff Dean 的 Discovery Loop 完成 12 亿美元种子轮，创纪录押注「AI 自动化科研」",
-     "summary": "前谷歌首席科学家 Jeff Dean 12 月 2 日宣布，其 8 月创立的 AI 研究公司 Discovery Loop 完成 12 亿美元种子轮融资，由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 与 Alphabet 跟投，另有 200 多位个人投资者参与。公司目标是让 AI Agent 自动完成「提出假设—做实验—读",
-     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-     "source": "TechCrunch｜2026-12-02",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Claude 登陆 Apple Watch：全套餐可用，语音对话 + 工具审批",
-     "summary": "Anthropic 12 月 1 日上线 Apple Watch 版 Claude，免费版在内的全部套餐可用，需 watchOS 26 及以上并搭配最新版 iPhone 端 Claude 应用，主打语音对话与工具审批。同期 Anthropic 在 API 侧退役 Claude Sonnet 4.5，建议迁移至 Sonnet 5.5。",
-     "url": "https://www.cadb.info/reports/claude-ai-daily-2026-12-02.html",
-     "source": "Claude AI Daily Brief｜2026-12-02",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -335,6 +251,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "OpenAI 声称证伪光滑四维庞加莱猜想，数学界尚未核实",
+     "summary": "OpenAI 于 12 月 4 日在公开的 openai/math 仓库新增 6 篇手稿，声称构造出「 exotic 四维球面」，从而证伪光滑四维庞加莱猜想——这一悬置 60 多年的拓扑学难题。主论文长 177 页，另附一份 Lean 形式化证明。",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0",
+     "source": "Nature｜2026-12-04",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 公开 Claude 预训练损失曲线，反驳「用损失值给前沿 AI 限速」",
+     "summary": "Anthropic 联合创始人兼首席科学家 Jared Kaplan 发文，首次公开 Claude 1 至今的预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 上月提出的「以预训练损失作为行业共同限速指标」方案。Kaplan 指出三大缺陷：损失看不见强化学习带来的能力跃升、容易被「做差」而不削弱模型、只限预训练会把实验室推向更危险的 RL 路线。",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "source": "Anthropic 官网｜2026-12-04",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "DeepSeek 发布系统性风险管理政策：最强模型可能不再开源",
+     "summary": "DeepSeek 于 12 月 3 日发布《AI 系统性风险管理政策摘要》，把模型按网络攻击、生化风险、有害操纵、失控四类风险分为 L1–L3 三档：达到前沿闭源模型水平的 L3 模型，除非内部「红线分析」确认留有安全余量，否则不公开权重；L2 及以上版本还须经 7 人以上 AI 技术伦理委员会批准。",
+     "url": "https://www.moneycontrol.com/technology/deepseek-may-restrict-free-downloads-of-advanced-ai-models-over-safety-concerns-what-we-know-article-14095782.html",
+     "source": "Moneycontrol（引述 SCMP / Reuters）｜2026-12-04",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "SGLang 1.0.0 正式发布：1.x 时代的稳定性契约",
+     "summary": "开源推理框架 SGLang 发布 1.0.0，汇总 0.5 系列全部能力，共 1,835 个 PR、418 位贡献者。主线不是新功能而是收紧契约：0.5 时期弃用的启动参数、选项值与环境变量全部移除，无法兑现的配置改为直接报错而非静默忽略；管理接口（权重更新、LoRA 加载、性能分析等）须用 `--admin-api-key` 才能调用；Rust 路由器 sgl-router 0.1.0 取代旧的 sgl-model-gateway。",
+     "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+     "source": "LMSYS 官网｜2026-12-04",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "TypeScript 7.1 进入 RC：编译器 API 回归，实验性 Wasm 构建可跑浏览器",
+     "summary": "TypeScript 7.1 发布候选版（npm 上为 7.1.1-rc），已功能冻结，稳定版预计两周内发布。核心变化是重新设计的模块化编译器 API 回归、内容映射器（content mappers）机制、新增 `--disableDynamicImportExtensionRewriting` 标志，以及实验性的 WebAssembly 包 `@typescript/typescript-wasip1-wasm`，可把 tsc 跑在",
+     "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+     "source": "Microsoft TypeScript 官方博客｜2026-12-04",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "06",
+     "title": "英伟达错过 10-Q 截止并披露内控「重大缺陷」，股价单日跌近 8%",
+     "summary": "英伟达 12 月 4 日向 SEC 提交延期申报通知，称无法按期提交截至 10 月 25 日季度的 10-Q 季报，并披露内部控制存在「重大缺陷」：高管层「未能营造适当的控制环境」，高级管理人员未按利益冲突政策申报个人关系，员工举报热线的相关处理结果也未上报。公司称此前管理层关于内控有效的结论及审计机构普华永道的意见「不应再被依赖」，但已发布财务报表本身没有错报，预计在 12 月 9 日的宽限期内补交。",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "source": "TechCrunch / WSJ｜2026-12-04",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "台积电亚利桑那追加 1000 亿美元投资，随后澄清总额仍为 2650 亿美元",
+     "summary": "台积电董事长魏哲家 12 月 4 日在凤凰城第五期工厂动工仪式上宣布再向美国投资 1000 亿美元，特朗普总统到场并称总额将达 3650 亿美元；台积电随后向媒体澄清，这 1000 亿美元是 7 月财报电话会已披露的数字，公司在美官方投资总额仍为 2650 亿美元。亚利桑那园区最终将包括 12 座晶圆厂与先进封装设施及一座研发中心，园区 2026 年已为苹果生产超 1 亿颗芯片。",
+     "url": "https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976",
+     "source": "Channel News Asia（引述 Reuters）｜2026-12-04",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Chrome 宣布 2027 年 3 月 15 日起不再信任 P-256 证书颁发机构密钥",
+     "summary": "Chrome 安全团队 12 月 3 日宣布，自 2027 年 3 月 15 日起，Chrome 将不再信任使用 ECDSA P-256（secp256r1）密钥的证书颁发机构（CA）密钥，命中站点的访客将看到整页警告。规则针对证书链中的 CA 密钥（根或中间证书），而非网站自身的 P-256 叶证书；约 27.5% 的 11 月新签发 TLS 证书受影响，谷歌自家 Trust Services 的 WE1 中间证书约占受影响证书的 6",
+     "url": "http://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+     "source": "The Hacker News｜2026-12-05",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -359,20 +379,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "阿里开源 Qwen4 系",
-     "text": "阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。"
+     "title": "速览",
+     "text": "英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。"
     },
     {
-     "title": "OpenAI 收入增长停",
-     "text": "OpenAI 收入增长停滞：11 月底年化收入约 500 亿美元，基本与两个月前持平、低于内部目标近 20%，总裁 Brockman 随即发备忘录，把「时间折现收入」定为 IPO 前的北极星指标。"
+     "title": "速览",
+     "text": "OpenAI 声称其未公开模型证伪了光滑四维庞加莱猜想，但论文未经同行评审，Lean 证明尚未经外部核查。"
     },
     {
-     "title": "Intuit 与 Ope",
-     "text": "Intuit 与 OpenAI 开源安全审计工具 NightFalcon：用 Agent 跨服务追踪授权与业务逻辑漏洞，内部实测 87% 的结案发现被确认为真实漏洞并已修复。"
+     "title": "速览",
+     "text": "Anthropic 公开 Claude 预训练损失曲线，回击「用损失值给前沿 AI 限速」的提议；DeepSeek 则立下三级门槛，最强模型可能不再开源。**最重要的一条是英伟达的内控危机**——全球最重要 AI 芯片公司的治理风波直接冲击财报可信度与出口合规审查。"
     }
    ],
-   "highlight": "阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。",
-   "date": "2026-12-05"
+   "highlight": "英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。",
+   "date": "2026-12-06"
   }
  },
  "digest": [
@@ -381,11 +401,11 @@
    "text": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。"
   },
   {
-   "title": "阿里开源 Qwen4 系",
-   "text": "阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。"
+   "title": "速览",
+   "text": "英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。"
   }
  ],
- "intro": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。 阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。",
+ "intro": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。 英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。",
  "tasks": [
   {
    "icon": "GH",
@@ -402,5 +422,5 @@
  ],
  "date": "2026-12-06",
  "issue": "067",
- "updatedAt": "00:45 更新"
+ "updatedAt": "01:00 更新"
 }
