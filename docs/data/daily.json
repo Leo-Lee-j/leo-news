@@ -1,258 +1,6 @@
 {
  "sections": [
   {
-   "id": "github-hot",
-   "title": "GitHub 今日热门",
-   "shortTitle": "GitHub 热榜",
-   "description": "综合热度、活跃度与实用价值排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "stablyai/orca",
-     "summary": "解决了\"agent 只能在自己电脑上跑、派活还得守着终端\"的问题；单周 +14,211 空降周榜第一、总数 15.6 万 star，自带订阅跑 bot 舰队、Slack 与手机上随手派活；适合想把 agent 派到 Slack / GitHub 里干活的开发者与团队，值得装上试一圈。",
-     "url": "https://github.com/stablyai/orca",
-     "tags": [
-      "强烈推荐"
-     ],
-     "featured": true
-    },
-    {
-     "rank": "02",
-     "title": "elementalsouls/Claude-BugHunter",
-     "summary": "给 Claude Code 配的漏洞挖掘与红队 skill 工具箱：85 个 skill、16 条斜杠命令，覆盖 24 类漏洞的 681 个已披露报告模式。 85 个漏洞挖掘 skill 与 16 条斜杠命令、681 个已披露报告模式（633 个逐条引用、可审计）、Burp MCP 集成、配套实战演练场（DVWA、OWASP Juice Shop、Hacker101 等）。",
-     "url": "https://github.com/elementalsouls/Claude-BugHunter",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "mattpocock/skills",
-     "summary": "一位资深工程师的 agent skill 合集：直接从他的 `.agents` 目录里拿出来、给\"真正的工程师\"用的 skill。 多个开箱即用的开发 skill、Shell 实现、覆盖日常开发流程。",
-     "url": "https://github.com/mattpocock/skills",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "pingdotgg/t3code",
-     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
-     "url": "https://github.com/pingdotgg/t3code",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "andrewyng/openworker",
-     "summary": "吴恩达团队的 AI 桌面助手：一个日常工作的桌面应用，加一套能自己搭 agentic 应用的 Harness SDK。 OpenWorker 桌面应用（调研、写作、审代码、跨工具办事）、OpenWorker Harness SDK（自己搭 agentic 桌面与 Web 应用）、自带云端或本地模型、agent 权限与审批控制。",
-     "url": "https://github.com/andrewyng/openworker",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "obra/superpowers",
-     "summary": "给 coding agent 的完整软件开发方法论：一套可组合的 skill 加上初始指令，让 agent 先问清需求、写出可读的规格再动手写代码。 可组合的 skill 集合覆盖开发全流程、先出规格再写代码的工作流、兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等十余种 agent。",
-     "url": "https://github.com/obra/superpowers",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "janestreet/agent_skills",
-     "summary": "Jane Street 开源的 agent skill 合集：华尔街顶级量化公司的 agent 实践。 多个开发与研究场景的 agent skill、配套说明文档。",
-     "url": "https://github.com/janestreet/agent_skills",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "cathrynlavery/diagram-design",
-     "summary": "让 agent 画\"设计师看了不皱眉\"的图：一个 agent skill，把图表画成单个自包含的 HTML + SVG 文件，按你的品牌风格来。 52 种图表类型、输出单个自包含 HTML + SVG 文件、按品牌风格出图、明确拒绝\"Mermaid 味\"的粗糙默认样式、适配 Claude Code、Codex、Copilot、Cursor 等 agent。",
-     "url": "https://github.com/cathrynlavery/diagram-design",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "zhouxiaoka/autoclip",
-     "summary": "开源 AI 视频剪辑桌面工具：贴一个链接，一键把播客、访谈、课程等长视频剪成短视频，顺带生成字幕、封面和发布文案。 长视频自动剪成短视频、自动生成字幕、封面与发布文案、适配抖音、小红书、TikTok、Reels、YouTube Shorts、B 站、本地剪辑与渲染、附带编辑器可手动调整、内置 MCP 供 agent 调用。",
-     "url": "https://github.com/zhouxiaoka/autoclip",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "mvanhorn/last30days-skill",
-     "summary": "跨平台主题调研的 agent skill：让 agent 去 Reddit、X、YouTube、HN、Polymarket 上搜\"人怎么说\"，而不是只读编辑写好的文章。 跨平台调研 skill（Reddit、X、YouTube、HN、Polymarket 等）、按点赞、点踩与真金白银下注给信息打分、v4 流水线、多语言 README。",
-     "url": "https://github.com/mvanhorn/last30days-skill",
-     "tags": [
-      "值得关注"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-rising",
-   "title": "Star 增长最快",
-   "shortTitle": "增长最快",
-   "description": "按实际 Star 增量排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "stablyai/orca",
-     "summary": "首次跟踪即空降周榜第一，总数 15.6 万 star、仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
-     "url": "https://github.com/stablyai/orca",
-     "stars": "156.5k",
-     "trend": "+14,211",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "elementalsouls/Claude-BugHunter",
-     "summary": "较昨日（周增未知）首次拿到周榜口径，总数较昨日 +840、突破 3.5 万 star，仓库昨日仍在更新：安全 skill 方向继续领跑。",
-     "url": "https://github.com/elementalsouls/Claude-BugHunter",
-     "stars": "35.3k",
-     "trend": "+9,864",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "obra/superpowers",
-     "summary": "总数较昨日 +580、突破 33.2 万 star：agent 开发方法论方向的大体量样本周增维持高位。",
-     "url": "https://github.com/obra/superpowers",
-     "stars": "332.8k",
-     "trend": "+6,175",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "cathrynlavery/diagram-design",
-     "summary": "总数较昨日 +604、逼近 7.9 万 star，仓库最近更新 2026-12-01：agent 出图方向热度未熄。",
-     "url": "https://github.com/cathrynlavery/diagram-design",
-     "stars": "79.2k",
-     "trend": "+4,880",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "zhouxiaoka/autoclip",
-     "summary": "总数较昨日 +512、突破 2.2 万 star，仓库昨日仍在更新：AI 剪辑方向热度未熄。",
-     "url": "https://github.com/zhouxiaoka/autoclip",
-     "stars": "22.1k",
-     "trend": "+4,676",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "mvanhorn/last30days-skill",
-     "summary": "较昨日（+4,623）略有回落，总数较昨日 +459、突破 8 万 star，仓库昨日仍在更新：agent 调研方向的代表性 skill 热度未熄。",
-     "url": "https://github.com/mvanhorn/last30days-skill",
-     "stars": "80.7k",
-     "trend": "+4,550",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "HKUDS/CLI-Anything",
-     "summary": "总数较昨日 +431、突破 7 万 star，仓库最近更新 2026-11-20：\"让所有软件都 agent 原生\"的方向周增维持高位。",
-     "url": "https://github.com/HKUDS/CLI-Anything",
-     "stars": "71.0k",
-     "trend": "+4,236",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "VoltAgent/awesome-design-md",
-     "summary": "首次跟踪即进周榜第八，总数 13.3 万 star：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面，仓库最近更新 2026-12-02。",
-     "url": "https://github.com/VoltAgent/awesome-design-md",
-     "stars": "133.4k",
-     "trend": "+3,289",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "toeverything/AFFiNE",
-     "summary": "总数较昨日 +250、突破 8.2 万 star，仓库昨日仍在更新：老牌开源协作套件周增回升。",
-     "url": "https://github.com/toeverything/AFFiNE",
-     "stars": "82.4k",
-     "trend": "+3,257",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "google-labs-code/stitch-skills",
-     "summary": "较昨日（+2,852）回升，总数较昨日 +350、突破 1.6 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
-     "url": "https://github.com/google-labs-code/stitch-skills",
-     "stars": "16.5k",
-     "trend": "+2,963",
-     "tags": [
-      "高增长"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-new",
-   "title": "值得关注的新项目",
-   "shortTitle": "新项目",
-   "description": "近期创建、增长迅速的有潜力项目",
-   "items": [
-    {
-     "rank": "01",
-     "title": "wrong-nebula/forma",
-     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，1.2 MB 的小二进制就能做网格建模、布尔运算和出图预览。 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.2 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Forma-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置零 GPU 工作室渲染器、CLI、WASM",
-     "url": "https://github.com/wrong-nebula/forma",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "WhiteBr1ck/agy-powertools",
-     "summary": "Google Antigravity 2.0 的原生界面增强插件：汉化、紧凑排版、上下文与用量统计、会话分支、多账号切换一股脑补齐。 界面汉化（13 种界面语言）、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板、多账号切换、免 TUN 代理、多设备同步、SSH 与 WSL2 支持。",
-     "url": "https://github.com/WhiteBr1ck/agy-powertools",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "krisgfx9/Wireless-Device-Battery-Monitor",
-     "summary": "Windows 任务栏上的无线设备电量表：鼠标、耳机、键盘、手柄还剩多少电，扫一眼就知道。 在 Windows 10/11 任务栏显示无线鼠标、耳机、键盘、手柄的电量、轻量常驻、C++ 实现、支持多款主流设备。",
-     "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-     "tags": [
-      "了解即可"
-     ]
-    }
-   ]
-  },
-  {
    "id": "tech-ai",
    "title": "AI 与大模型",
    "shortTitle": "AI 大模型",
@@ -335,26 +83,278 @@
      ]
     }
    ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "wrong-nebula/forma",
+     "summary": "解决了\"agent 想建 3D 模型、却得拖一个 953 MB 的 Blender\"的问题；单日再 +2,040、总数逼近 1 万 star，连续两日单日净增破两千，纯 Rust 小二进制 + MCP 供 agent 调用；适合想让 agent 做 3D 建模的开发者与研究者，值得打开看看。",
+     "url": "https://github.com/wrong-nebula/forma",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "stablyai/orca",
+     "summary": "自带订阅跑一支 agent bot 舰队的桌面应用：接自己的 Claude Code、Codex 或 Grok，在 Slack、Linear、GitHub 里派活，回来收一条测过 PR。 Orca Bots（在 Slack、Linear、GitHub 里派任务、回来收已测试的 PR）、Chat 与终端双形态且上下文互通、多 agent 编排（大任务拆给多个 worker agent）、Remote",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "各大品牌设计系统的 DESIGN.md 合集：丢一个进项目，就能让 coding agent 按品牌规范出界面。 134 个品牌设计系统的 DESIGN.md 分析合集、覆盖主流品牌的设计规范、丢进项目即可让 agent 按规范生成界面、配套官方 MCP 服务器。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "thesysdev/openui",
+     "summary": "生成式 UI 的开放标准：让 agent 按你的描述直接生成可用的界面，而不是只给一段代码片段。 生成式 UI 开放标准、全栈框架、配套云端服务与 Discord 社区、MIT 协议。",
+     "url": "https://github.com/thesysdev/openui",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "mattpocock/skills",
+     "summary": "一位资深工程师的 agent skill 合集：直接从他的 `.agents` 目录里拿出来、给\"真正的工程师\"用的 skill。 多个开箱即用的开发 skill、Shell 实现、覆盖日常开发流程。",
+     "url": "https://github.com/mattpocock/skills",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "pingdotgg/t3code",
+     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Niko1221/Strata",
+     "summary": "在自己的电脑上跑大模型：一键安装，聊天、写代码、处理图片都在本地完成，支持 Intel、AMD、NVIDIA 与 Apple 全平台硬件。 本地大模型聊天、写代码与图片处理、一键安装（Windows / Linux / Mac）、Strata 推理引擎、支持 Qwen 等多家模型、MIT 协议。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "unslothai/unsloth",
+     "summary": "在本地跑和训大模型的图形界面：支持 GGUF、MLX 等多种格式，Qwen、DeepSeek、Gemma 等模型开箱即用。 本地运行与微调 LLM 及扩散模型的 UI、支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等、配套微调与推理流程。",
+     "url": "https://github.com/unslothai/unsloth",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "ccch1mneyyy/dsh-Go",
+     "summary": "把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 手机本机运行 DeepSeek Harness、遥控电脑上的 agent、Go 实现。",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "Infisical/infisical",
+     "summary": "开源的密钥与访问管理平台：管密钥、证书、访问权限，现在连 AI Agent 的访问也一起管。 密钥、证书与访问管理、AI Agent 访问控制、配套云端服务、可自托管。",
+     "url": "https://github.com/Infisical/infisical",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "周增较昨日的 +14,211 继续扩大，总数较昨日 +1,802、逼近 15.9 万 star，仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "158.3k",
+     "trend": "+14,537",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "obra/superpowers",
+     "summary": "总数较昨日 +494、突破 33.3 万 star，仓库最近更新 2026-11-28：agent 开发方法论方向的大体量样本周增维持高位。",
+     "url": "https://github.com/obra/superpowers",
+     "stars": "333.3k",
+     "trend": "+5,922",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "cathrynlavery/diagram-design",
+     "summary": "总数较昨日 +377、逼近 8 万 star，仓库昨日仍在更新：agent 出图方向热度未熄。",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "stars": "79.6k",
+     "trend": "+4,816",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "较昨日（+3,289）大幅回升，总数较昨日 +1,373、逼近 13.5 万 star，登顶今日日榜：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "stars": "134.8k",
+     "trend": "+4,625",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "zhouxiaoka/autoclip",
+     "summary": "总数较昨日 +268、突破 2.2 万 star，仓库昨日仍在更新：AI 剪辑方向热度未熄。",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "stars": "22.4k",
+     "trend": "+4,478",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "mvanhorn/last30days-skill",
+     "summary": "较昨日（+4,550）略有回落，总数较昨日 +384、突破 8.1 万 star，仓库昨日仍在更新：agent 调研方向的代表性 skill 热度未熄。",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "stars": "81.1k",
+     "trend": "+4,425",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "mjmirza/app-store-compliance",
+     "summary": "较昨日（周增未知）首次拿到周榜口径，总数较昨日 +96、突破 1.1 万 star，仓库昨日仍在更新：应用商店合规方向的新样本周增杀入前列。",
+     "url": "https://github.com/mjmirza/app-store-compliance",
+     "stars": "11.2k",
+     "trend": "+3,008",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "google-labs-code/stitch-skills",
+     "summary": "较昨日（+2,963）略有回落，总数较昨日 +241、突破 1.6 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "stars": "16.7k",
+     "trend": "+2,930",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "thesysdev/openui",
+     "summary": "较昨日（周增未知）首次拿到周榜口径，总数较昨日 +1,031、突破 1.8 万 star，仓库昨日仍在更新：生成式 UI 方向单日加速明显。",
+     "url": "https://github.com/thesysdev/openui",
+     "stars": "18.2k",
+     "trend": "+2,111",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "cursor/plugins",
+     "summary": "总数较昨日 +247、突破 2.1 万 star，仓库昨日仍在更新：Cursor 官方插件方向周增维持高位。",
+     "url": "https://github.com/cursor/plugins",
+     "stars": "21.9k",
+     "trend": "+1,728",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Niko1221/Strata",
+     "summary": "在自己的电脑上跑大模型：一键安装，聊天、写代码、处理图片都在本地完成，支持 Intel、AMD、NVIDIA 与 Apple 全平台硬件。 本地大模型聊天、写代码与图片处理、一键安装（Windows / Linux / Mac）、Strata 推理引擎、支持 Qwen 等多家模型、MIT 协议。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "ArnasDon/wacrm",
+     "summary": "自托管的 WhatsApp 客服 CRM 模板：共享收件箱、联系人、销售管道、群发与无代码自动化，fork 下来、换上自己的品牌、自己托管。 WhatsApp 共享收件箱、联系人管理、销售管道、群发、无代码自动化、基于官方 WhatsApp Business API、Next.js 16 实现、MIT 协议。",
+     "url": "https://github.com/ArnasDon/wacrm",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "jundot/omlx",
+     "summary": "给 Mac 优化的 LLM 推理服务器：连续批处理加 SSD 缓存，坐在菜单栏里就能管。 Apple Silicon 专属 LLM 推理服务器、连续批处理与分层 KV 缓存、SSD 缓存、macOS 菜单栏管理、Apache 2.0 协议。",
+     "url": "https://github.com/jundot/omlx",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
   "github": {
    "digest": [
     {
-     "title": "Orca 单周 +14,",
-     "text": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。"
+     "title": "速览",
+     "text": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。"
     },
     {
      "title": "新面孔",
-     "text": "新面孔：纯 Rust 重写无头 Blender 的 forma 创建 3 天即达 7,733 star、单日净增 2,643；Antigravity 增强插件 agy-powertools 与 Windows 无线设备电量工具 BatteryHub 同批杀入新项目榜前 20。"
+     "text": "新面孔：本地大模型一键装 Strata（5.2 万 star，单日 +804）、Apple Silicon 推理服务器 oMLX 与 WhatsApp 自托管 CRM 模板 wacrm 首次入榜；openui 单日 +964、总数突破 1.8 万 star，生成式 UI 方向回温。"
     },
     {
-     "title": "速览",
-     "text": "p-e-w/heretic 周增 +2,050 但仓库已归档（去审查方向的无训练模型修改工具），按规则不做推荐、即日起停止跟踪；nvdriver 已迁移至自有组织 nvdriver/nvdriver。"
+     "title": "风险提示",
+     "text": "风险提示：free-claude-code（7.7 万 star）把 Claude Code 等 12 种 harness 路由到 61 家供应商的免费额度、宣称每月 13 亿+免费 token，聚合免费额度存在账号与条款风险，按规则不做推荐，仅作观察记录。"
     }
    ],
-   "highlight": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。",
-   "date": "2026-12-05"
+   "highlight": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。",
+   "date": "2026-12-06"
   },
   "tech-news": {
    "digest": [
@@ -377,15 +377,15 @@
  },
  "digest": [
   {
-   "title": "Orca 单周 +14,",
-   "text": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。"
+   "title": "速览",
+   "text": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。"
   },
   {
    "title": "阿里开源 Qwen4 系",
    "text": "阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。"
   }
  ],
- "intro": "Orca 单周 +14,211 空降周榜第一、总数 15.6 万 star：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用；Claude-BugHunter 周增 +9,864、总数突破 3.5 万 star，安全 skill 方向继续领跑。 阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。",
+ "intro": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。 阿里开源 Qwen4 系列首个开放权重模型 Qwen4-35B-A3B：原生多模态 MoE，100 万上下文，Apache 2.0 许可，单块 RTX 5090 解码可达 512 tok/s。",
  "tasks": [
   {
    "icon": "GH",
@@ -400,7 +400,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-05",
- "issue": "066",
- "updatedAt": "01:04 更新"
+ "date": "2026-12-06",
+ "issue": "067",
+ "updatedAt": "00:45 更新"
 }
