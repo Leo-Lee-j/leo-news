@@ -260,30 +260,20 @@
    "items": [
     {
      "rank": "01",
-     "title": "OpenAI 声称证伪光滑四维庞加莱猜想，数学界尚未核实",
-     "summary": "OpenAI 于 12 月 4 日在公开的 openai/math 仓库新增 6 篇手稿，声称构造出「 exotic 四维球面」，从而证伪光滑四维庞加莱猜想——这一悬置 60 多年的拓扑学难题。主论文长 177 页，另附一份 Lean 形式化证明。",
-     "url": "https://www.nature.com/articles/d41586-026-03994-0",
-     "source": "Nature｜2026-12-04",
+     "title": "Anthropic 与 OpenAI 联合声明：未公开模型发现互联网加密数学弱点，自身后量子迁移提前至 2027 上半年",
+     "summary": "两家公司在 12 月 5 日发表联合声明称，近几个月测试未公开模型时，各自独立发现了部分互联网加密底层数学中的弱点。声明强调这些弱点一直存在、不影响 NIST 后量子标准、不构成对公众的直接威胁；两家公司已向美国政府报告，并把自身系统的后量子迁移从「几年后」提前到 2027 年上半年，关键系统更早完成。",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic 官网｜2026-12-05",
      "tags": [
       "AI 大模型"
      ]
     },
     {
      "rank": "02",
-     "title": "Anthropic 公开 Claude 预训练损失曲线，反驳「用损失值给前沿 AI 限速」",
-     "summary": "Anthropic 联合创始人兼首席科学家 Jared Kaplan 发文，首次公开 Claude 1 至今的预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 上月提出的「以预训练损失作为行业共同限速指标」方案。Kaplan 指出三大缺陷：损失看不见强化学习带来的能力跃升、容易被「做差」而不削弱模型、只限预训练会把实验室推向更危险的 RL 路线。",
-     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-     "source": "Anthropic 官网｜2026-12-04",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "DeepSeek 发布系统性风险管理政策：最强模型可能不再开源",
-     "summary": "DeepSeek 于 12 月 3 日发布《AI 系统性风险管理政策摘要》，把模型按网络攻击、生化风险、有害操纵、失控四类风险分为 L1–L3 三档：达到前沿闭源模型水平的 L3 模型，除非内部「红线分析」确认留有安全余量，否则不公开权重；L2 及以上版本还须经 7 人以上 AI 技术伦理委员会批准。",
-     "url": "https://www.moneycontrol.com/technology/deepseek-may-restrict-free-downloads-of-advanced-ai-models-over-safety-concerns-what-we-know-article-14095782.html",
-     "source": "Moneycontrol（引述 SCMP / Reuters）｜2026-12-04",
+     "title": "路透：NSA 正考虑限制 AI 驱动的密码学研究，谷歌、OpenAI、Anthropic 已暂停相关工作",
+     "summary": "路透引述两名知情人士称，美国 NSA 正考虑对 AI 公司的密码学研究施加广泛限制，包括要求相关人员持有政府安全许可、限制商业用户利用 AI 寻找密码算法弱点，以及要求 NSA 对 AI 辅助破译的重大发现有优先知情权。谷歌、OpenAI 与 Anthropic 已应 NSA 要求暂停 AI 驱动的密码学研究，其中谷歌自 11 月起基本停摆，Anthropic 自 10 月起处于暂停状态。",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "source": "Reuters｜2026-12-06",
      "tags": [
       "AI 大模型"
      ]
@@ -297,21 +287,11 @@
    "description": "模型部署 · AI 编程 · Agent",
    "items": [
     {
-     "rank": "04",
-     "title": "SGLang 1.0.0 正式发布：1.x 时代的稳定性契约",
-     "summary": "开源推理框架 SGLang 发布 1.0.0，汇总 0.5 系列全部能力，共 1,835 个 PR、418 位贡献者。主线不是新功能而是收紧契约：0.5 时期弃用的启动参数、选项值与环境变量全部移除，无法兑现的配置改为直接报错而非静默忽略；管理接口（权重更新、LoRA 加载、性能分析等）须用 `--admin-api-key` 才能调用；Rust 路由器 sgl-router 0.1.0 取代旧的 sgl-model-gateway。",
-     "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
-     "source": "LMSYS 官网｜2026-12-04",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "TypeScript 7.1 进入 RC：编译器 API 回归，实验性 Wasm 构建可跑浏览器",
-     "summary": "TypeScript 7.1 发布候选版（npm 上为 7.1.1-rc），已功能冻结，稳定版预计两周内发布。核心变化是重新设计的模块化编译器 API 回归、内容映射器（content mappers）机制、新增 `--disableDynamicImportExtensionRewriting` 标志，以及实验性的 WebAssembly 包 `@typescript/typescript-wasip1-wasm`，可把 tsc 跑在",
-     "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-     "source": "Microsoft TypeScript 官方博客｜2026-12-04",
+     "rank": "03",
+     "title": "OpenSSH 三天连改加密默认：ssh-keygen 默认改 ECDSA P-384，新增 ML-DSA-87/P-384 复合签名",
+     "summary": "OpenSSH 开发树在 12 月 3 日至 5 日三天内连改三处加密默认：ssh-keygen 默认生成的密钥类型从 Ed25519 改为 ECDSA NIST P-384；默认签名算法偏好顺序改为 ML-DSA-44/Ed25519 混合签名优先、其次 P-384；12 月 5 日又合并了基于 IETF 草案的复合签名 `ssh-mldsa87-p384`（ML-DSA-87 + ECDSA P-384）及对应证书类型，但默认未启用",
+     "url": "https://linuxiac.com/openssh-adopts-new-cryptographic-defaults/",
+     "source": "Linuxiac（引述 OpenSSH 提交记录）｜2026-12-06",
      "tags": [
       "开发工具"
      ]
@@ -325,31 +305,21 @@
    "description": "公司动态 · 产品发布 · 芯片与云",
    "items": [
     {
-     "rank": "06",
-     "title": "英伟达错过 10-Q 截止并披露内控「重大缺陷」，股价单日跌近 8%",
-     "summary": "英伟达 12 月 4 日向 SEC 提交延期申报通知，称无法按期提交截至 10 月 25 日季度的 10-Q 季报，并披露内部控制存在「重大缺陷」：高管层「未能营造适当的控制环境」，高级管理人员未按利益冲突政策申报个人关系，员工举报热线的相关处理结果也未上报。公司称此前管理层关于内控有效的结论及审计机构普华永道的意见「不应再被依赖」，但已发布财务报表本身没有错报，预计在 12 月 9 日的宽限期内补交。",
-     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "source": "TechCrunch / WSJ｜2026-12-04",
+     "rank": "04",
+     "title": "英特尔超线程勘误：12–14 代酷睿等四代 CPU 标为「No Fix」，BIOS 或可缓解",
+     "summary": "英特尔在 11 月修订的处理器规范更新中记录了一项超线程勘误：开启超线程时，同一物理核心上的一个逻辑线程执行长延迟指令，可能延迟另一个逻辑线程的指令执行，导致系统软件行为异常。受影响的包括 12 代酷睿（ADL095）、13/14 代酷睿（RPL081）、酷睿 Ultra 系列 1（MTL085）及部分酷睿 Ultra 200U，英特尔均标注「No Fix」，仅称 BIOS 或可缓解。",
+     "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+     "source": "Notebookcheck（引述英特尔 11 月规范更新）｜2026-12-04",
      "tags": [
       "行业动态"
      ]
     },
     {
-     "rank": "07",
-     "title": "台积电亚利桑那追加 1000 亿美元投资，随后澄清总额仍为 2650 亿美元",
-     "summary": "台积电董事长魏哲家 12 月 4 日在凤凰城第五期工厂动工仪式上宣布再向美国投资 1000 亿美元，特朗普总统到场并称总额将达 3650 亿美元；台积电随后向媒体澄清，这 1000 亿美元是 7 月财报电话会已披露的数字，公司在美官方投资总额仍为 2650 亿美元。亚利桑那园区最终将包括 12 座晶圆厂与先进封装设施及一座研发中心，园区 2026 年已为苹果生产超 1 亿颗芯片。",
-     "url": "https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976",
-     "source": "Channel News Asia（引述 Reuters）｜2026-12-04",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "Chrome 宣布 2027 年 3 月 15 日起不再信任 P-256 证书颁发机构密钥",
-     "summary": "Chrome 安全团队 12 月 3 日宣布，自 2027 年 3 月 15 日起，Chrome 将不再信任使用 ECDSA P-256（secp256r1）密钥的证书颁发机构（CA）密钥，命中站点的访客将看到整页警告。规则针对证书链中的 CA 密钥（根或中间证书），而非网站自身的 P-256 叶证书；约 27.5% 的 11 月新签发 TLS 证书受影响，谷歌自家 Trust Services 的 WE1 中间证书约占受影响证书的 6",
-     "url": "http://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-     "source": "The Hacker News｜2026-12-05",
+     "rank": "05",
+     "title": "OpenAI CFO：ChatGPT 广告年化 30 亿美元系单日「网络星期一」数据推算",
+     "summary": "OpenAI CFO Sarah Friar 在 12 月 3 日 Axios AI+ 峰会上表示，ChatGPT 广告业务在「网络星期一」（11 月 30 日）当天年化达到了 30 亿美元的运行速率，不到一个月前刚过 20 亿美元；她本人当场提醒这是单日数据、「不想过度解读」，稳定速率「还需要一段时间」。按 30 亿美元除以 365 天推算，当日广告收入约 820 万美元。",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "TechCrunch｜2026-12-04",
      "tags": [
       "行业动态"
      ]
@@ -379,20 +349,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。"
+     "title": "Anthropic 与 ",
+     "text": "Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。"
     },
     {
      "title": "速览",
-     "text": "OpenAI 声称其未公开模型证伪了光滑四维庞加莱猜想，但论文未经同行评审，Lean 证明尚未经外部核查。"
+     "text": "路透称 NSA 正考虑限制 AI 驱动的密码学研究，谷歌、OpenAI、Anthropic 已暂停相关工作；OpenSSH 三天内连改加密默认，ssh-keygen 默认密钥类型改为 ECDSA P-384。"
     },
     {
      "title": "速览",
-     "text": "Anthropic 公开 Claude 预训练损失曲线，回击「用损失值给前沿 AI 限速」的提议；DeepSeek 则立下三级门槛，最强模型可能不再开源。**最重要的一条是英伟达的内控危机**——全球最重要 AI 芯片公司的治理风波直接冲击财报可信度与出口合规审查。"
+     "text": "英特尔确认 12–14 代酷睿等四代 CPU 存在超线程勘误且「无修复计划」；OpenAI CFO 承认广告年化 30 亿美元是单日数据推算。**最重要的一条是 Anthropic 与 OpenAI 的联合声明**——AI 已能独立发现加密数学弱点，后量子迁移的时间表正在全行业收紧。"
     }
    ],
-   "highlight": "英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。",
-   "date": "2026-12-06"
+   "highlight": "Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。",
+   "date": "2026-12-07"
   }
  },
  "digest": [
@@ -401,11 +371,11 @@
    "text": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。"
   },
   {
-   "title": "速览",
-   "text": "英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。"
+   "title": "Anthropic 与 ",
+   "text": "Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。"
   }
  ],
- "intro": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。 英伟达错过 10-Q 截止并披露内控存在「重大缺陷」，高管未按要求申报利益关系，股价单日跌近 8%。",
+ "intro": "forma 单日再 +2,040、总数 9,773，创建仅 4 天逼近 1 万 star；orca 单周 +14,537、总数 15.8 万 star，周增继续领跑，agent 编排与 skill 仍是本周最热的两条线。 Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。",
  "tasks": [
   {
    "icon": "GH",
@@ -420,7 +390,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-06",
- "issue": "067",
- "updatedAt": "01:00 更新"
+ "date": "2026-12-07",
+ "issue": "068",
+ "updatedAt": "01:01 更新"
 }
