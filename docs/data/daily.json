@@ -1,80 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Anthropic 与 OpenAI 联合声明：未公开模型发现互联网加密数学弱点，自身后量子迁移提前至 2027 上半年",
-     "summary": "两家公司在 12 月 5 日发表联合声明称，近几个月测试未公开模型时，各自独立发现了部分互联网加密底层数学中的弱点。声明强调这些弱点一直存在、不影响 NIST 后量子标准、不构成对公众的直接威胁；两家公司已向美国政府报告，并把自身系统的后量子迁移从「几年后」提前到 2027 年上半年，关键系统更早完成。",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "source": "Anthropic 官网｜2026-12-05",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "路透：NSA 正考虑限制 AI 驱动的密码学研究，谷歌、OpenAI、Anthropic 已暂停相关工作",
-     "summary": "路透引述两名知情人士称，美国 NSA 正考虑对 AI 公司的密码学研究施加广泛限制，包括要求相关人员持有政府安全许可、限制商业用户利用 AI 寻找密码算法弱点，以及要求 NSA 对 AI 辅助破译的重大发现有优先知情权。谷歌、OpenAI 与 Anthropic 已应 NSA 要求暂停 AI 驱动的密码学研究，其中谷歌自 11 月起基本停摆，Anthropic 自 10 月起处于暂停状态。",
-     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-     "source": "Reuters｜2026-12-06",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "03",
-     "title": "OpenSSH 三天连改加密默认：ssh-keygen 默认改 ECDSA P-384，新增 ML-DSA-87/P-384 复合签名",
-     "summary": "OpenSSH 开发树在 12 月 3 日至 5 日三天内连改三处加密默认：ssh-keygen 默认生成的密钥类型从 Ed25519 改为 ECDSA NIST P-384；默认签名算法偏好顺序改为 ML-DSA-44/Ed25519 混合签名优先、其次 P-384；12 月 5 日又合并了基于 IETF 草案的复合签名 `ssh-mldsa87-p384`（ML-DSA-87 + ECDSA P-384）及对应证书类型，但默认未启用",
-     "url": "https://linuxiac.com/openssh-adopts-new-cryptographic-defaults/",
-     "source": "Linuxiac（引述 OpenSSH 提交记录）｜2026-12-06",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "04",
-     "title": "英特尔超线程勘误：12–14 代酷睿等四代 CPU 标为「No Fix」，BIOS 或可缓解",
-     "summary": "英特尔在 11 月修订的处理器规范更新中记录了一项超线程勘误：开启超线程时，同一物理核心上的一个逻辑线程执行长延迟指令，可能延迟另一个逻辑线程的指令执行，导致系统软件行为异常。受影响的包括 12 代酷睿（ADL095）、13/14 代酷睿（RPL081）、酷睿 Ultra 系列 1（MTL085）及部分酷睿 Ultra 200U，英特尔均标注「No Fix」，仅称 BIOS 或可缓解。",
-     "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-     "source": "Notebookcheck（引述英特尔 11 月规范更新）｜2026-12-04",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "OpenAI CFO：ChatGPT 广告年化 30 亿美元系单日「网络星期一」数据推算",
-     "summary": "OpenAI CFO Sarah Friar 在 12 月 3 日 Axios AI+ 峰会上表示，ChatGPT 广告业务在「网络星期一」（11 月 30 日）当天年化达到了 30 亿美元的运行速率，不到一个月前刚过 20 亿美元；她本人当场提醒这是单日数据、「不想过度解读」，稳定速率「还需要一段时间」。按 30 亿美元除以 365 天推算，当日广告收入约 820 万美元。",
-     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-     "source": "TechCrunch｜2026-12-04",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -334,6 +260,90 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟",
+     "summary": "据彭博社 12 月 7 日报道，英伟达、微软、OpenAI 与 Notion 正在组建一个联盟，推动不同 AI Agent 之间交换数据、上下文与任务指令。联盟已发出公开信邀请其他公司加入，并承诺扩大对现有及新出现互操作标准的支持；未加入的开发者也可通过 API 实现兼容。",
+     "url": "https://goldsea.com/article_details/nvidia-openai-microsoft-consortium-to-make-ai-agents-interoperable",
+     "source": "彭博社、路透社｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Grok Bot 新增代打电话、Apple Health 接入与安卓默认助手",
+     "summary": "xAI 为 Grok Bot 推出一批新功能：可用用户自己的电话号码代打电话；安卓用户可将其设为默认数字助手；iOS 接入 Apple Health，可查询运动与睡眠数据并支持主屏小组件；语音速度可在 0.5x–2x 间调节，通话中可切换语言与音色；还新增交互式图片编辑与发帖前的草稿审批。",
+     "url": "https://www.etvbharat.com/en/technology/grok-bot-new-update-grok-bot-new-features-how-to-access-grok-bot-features-xai-elon-musk-x-enn26120502349",
+     "source": "ETV Bharat｜2026-12-05（xAI 官方账号 12 月 4 日发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "匿名 Lean 证明宣称攻克 60 年奇点解消猜想，尚未经证实",
+     "summary": "一个托管于 IAS 地址的匿名页面发布了约 450 万行 Lean 代码，宣称证明了正特征域上奇点解消的一般形式——这是格罗滕迪克在 20 世纪 60 年代提出的猜想。该话题在 Hacker News 获得 483 分热议。",
+     "url": "https://thecontext.dev/en/briefing/",
+     "source": "The Context（Hacker News 12 月 7 日热议）｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Grok Build 云端 Agent 默认开启多人协作",
+     "summary": "Grok Build（原 Cursor）的云端 Agent 自 12 月 7 日起默认多人协作：在 Slack、Microsoft Teams、Linear、GitHub 或 Jira 中 @Build，团队成员即可在同一线程中为运行中的 Agent 补充上下文或调整方向。共享场景下的 Agent 运行于团队所有的服务账号之下，不加载个人的密钥、文件与技能。",
+     "url": "https://buildjury.com/compare/cursor-vs-claude-code/",
+     "source": "BuildJury（对照 xAI 版本追踪）｜2026-12-07",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Claude Code 被曝默认用用户 token 起草反馈报告，引发争议",
+     "summary": "开发者 @game00dev 发帖称，Claude Code 会在用户不知情时用用户自己的 token 为 Anthropic 起草 Bug 报告。该功能名为 Claude-drafted feedback，随 v2.1.238 于 8 月下旬上线，默认开启：工具反复失败、Claude 出错或用户指出问题时，它会写一份简短报告存入本地 `~/.claude/feedback/drafts/`，并以卡片形式提示用户审阅或发送。",
+     "url": "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html",
+     "source": "Notebookcheck｜2026-12-07（Hacker News 565 分）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "01",
+     "title": "TeamViewer 曝出 CVSS 10.0 未授权远程代码执行漏洞",
+     "summary": "TeamViewer 披露，Remote、Tensor 与 ONE 客户端存在漏洞链，未经身份验证的攻击者无需用户交互即可实现远程代码执行，编号 CVE-2026-125690，CVSS 评分 10.0。漏洞由独立研究员经 Bug Bounty 于 12 月 4 日上报，官方已发布全平台修复版本（桌面端 15.84.7），并部署服务端防护：未更新客户端暂时只能接受曾成功连接过的伙伴。",
+     "url": "http://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "source": "The Hacker News｜2026-12-07",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -358,20 +368,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "Anthropic 与 ",
-     "text": "Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。"
+     "title": "速览",
+     "text": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。"
     },
     {
      "title": "速览",
-     "text": "路透称 NSA 正考虑限制 AI 驱动的密码学研究，谷歌、OpenAI、Anthropic 已暂停相关工作；OpenSSH 三天内连改加密默认，ssh-keygen 默认密钥类型改为 ECDSA P-384。"
+     "text": "TeamViewer 曝出 CVSS 10.0 未授权远程代码执行漏洞，影响全平台客户端，官方敦促立即更新。"
     },
     {
      "title": "速览",
-     "text": "英特尔确认 12–14 代酷睿等四代 CPU 存在超线程勘误且「无修复计划」；OpenAI CFO 承认广告年化 30 亿美元是单日数据推算。**最重要的一条是 Anthropic 与 OpenAI 的联合声明**——AI 已能独立发现加密数学弱点，后量子迁移的时间表正在全行业收紧。"
+     "text": "Grok Bot 新增代打电话、Apple Health 接入等功能；Grok Build 云端 Agent 默认开启多人协作。"
     }
    ],
-   "highlight": "Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。",
-   "date": "2026-12-07"
+   "highlight": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。",
+   "date": "2026-12-08"
   }
  },
  "digest": [
@@ -380,11 +390,11 @@
    "text": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。"
   },
   {
-   "title": "Anthropic 与 ",
-   "text": "Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。"
+   "title": "速览",
+   "text": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。"
   }
  ],
- "intro": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。 Anthropic 与 OpenAI 罕见发表联合声明：两家实验室的未公开模型各自发现了互联网加密底层的数学弱点，两家公司把自身后量子迁移提前至 2027 年上半年。",
+ "intro": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。 英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。",
  "tasks": [
   {
    "icon": "GH",
@@ -399,7 +409,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-07",
- "issue": "068",
- "updatedAt": "01:05 更新"
+ "date": "2026-12-08",
+ "issue": "069",
+ "updatedAt": "01:00 更新"
 }
