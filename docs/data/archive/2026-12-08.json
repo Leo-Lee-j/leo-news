@@ -1,0 +1,415 @@
+{
+ "sections": [
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "RinDig/icm-architect",
+     "summary": "解决了\"多 agent 编排越写越复杂\"的问题；单日 +2,723 登顶日榜、总数 7,316，文件夹结构本身就是 agent 架构，单个 agent 按文件读写就能完成多 agent 框架的活；适合用 coding agent 做复杂项目、想给 agent 立规矩的开发者，值得打开看看。",
+     "url": "https://github.com/RinDig/icm-architect",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "stablyai/orca",
+     "summary": "自带订阅跑一支 agent bot 舰队的桌面应用：接自己的 Claude Code、Codex 或 Grok，在 Slack、Linear、GitHub 里派活，回来收一条测过 PR。 Orca Bots（在 Slack、Linear、GitHub 里派任务、回来收已测试的 PR）、Chat 与终端双形态且上下文互通、多 agent 编排（大任务拆给多个 worker agent）、Remote",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Niko1221/Strata",
+     "summary": "在自己的电脑上跑大模型：一键安装，聊天、写代码、处理图片都在本地完成，支持 Intel、AMD、NVIDIA 与 Apple 全平台硬件。 本地大模型聊天、写代码与图片处理、一键安装（Windows / Linux / Mac）、Strata 推理引擎、支持 Qwen 等多家模型、MIT 协议。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "wrong-nebula/forma",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，一个小二进制就能做网格建模、布尔运算和出图预览。 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.7 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Forma-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置零 GPU 工作室渲染器、CLI、WASM 与 MCP",
+     "url": "https://github.com/wrong-nebula/forma",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "thesysdev/openui",
+     "summary": "生成式 UI 的开放标准：让 agent 按你的描述直接生成可用的界面，而不是只给一段代码片段。 生成式 UI 开放标准、全栈框架、配套云端服务与 Discord 社区、MIT 协议。",
+     "url": "https://github.com/thesysdev/openui",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "各大品牌设计系统的 DESIGN.md 合集：丢一个进项目，就能让 coding agent 按品牌规范出界面。 134 个品牌设计系统的 DESIGN.md 分析合集、覆盖主流品牌的设计规范、丢进项目即可让 agent 按规范生成界面、配套官方 MCP 服务器。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "pingdotgg/t3code",
+     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "kunkundi/crossdesk",
+     "summary": "轻量跨平台远程桌面：Windows、Linux、macOS 通吃，还能直接用浏览器连，不用装客户端。 轻量跨平台远程桌面（Windows / Linux / macOS）、Web 客户端（浏览器直接访问）、服务端支持 Docker 部署、LGPL v3 协议。",
+     "url": "https://github.com/kunkundi/crossdesk",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "Infisical/infisical",
+     "summary": "开源的密钥与访问管理平台：管密钥、证书、访问权限，现在连 AI Agent 的访问也一起管。 密钥、证书与访问管理、AI Agent 访问控制、配套云端服务、可自托管。",
+     "url": "https://github.com/Infisical/infisical",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "jesdga95/basalt",
+     "summary": "给 NVIDIA Blackwell 显卡优化的本地大模型推理引擎：MoE 模型塞不进显存的专家层放内存，照样跑得动。 本地 LLM 推理引擎、专为 Blackwell（sm_120）与 DGX Spark（GB10）优化、支持 Qwen、DeepSeek、Gemma、GLM 等新一代模型、MoE 专家层可放系统内存、多卡支持、兼容 OpenAI 与 Anthropic API、带 Web 界面。",
+     "url": "https://github.com/jesdga95/basalt",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "周增较昨日的 +14,537 继续扩大，总数较昨日 +1,963、突破 16 万 star，仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "160.2k",
+     "trend": "+15,240",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "elementalsouls/Claude-BugHunter",
+     "summary": "较昨日（+9,864）有所回落，总数较昨日 +337、逼近 3.6 万 star，仓库昨日仍在更新：给 Claude Code 配的漏洞挖掘与红队 skill 工具箱，安全 skill 方向的周增亚军。",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "stars": "35.9k",
+     "trend": "+7,983",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "较昨日（+4,625）继续扩大，总数较昨日 +988、逼近 13.6 万 star，仓库昨日仍在更新：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "stars": "135.8k",
+     "trend": "+5,939",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "obra/superpowers",
+     "summary": "较昨日（+5,922）略有回落，总数较昨日 +586、突破 33.3 万 star，仓库最近更新 2026-11-28：agent 开发方法论方向的大体量样本周增维持高位。",
+     "url": "https://github.com/obra/superpowers",
+     "stars": "333.9k",
+     "trend": "+5,642",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "cathrynlavery/diagram-design",
+     "summary": "较昨日（+4,816）略有回落，总数较昨日 +353、逼近 8 万 star，仓库昨日仍在更新：agent 出图方向热度未熄。",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "stars": "79.9k",
+     "trend": "+4,658",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "mvanhorn/last30days-skill",
+     "summary": "较昨日（+4,425）略有回落，总数较昨日 +385、突破 8.1 万 star，仓库昨日仍在更新：agent 调研方向的代表性 skill 热度未熄。",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "stars": "81.5k",
+     "trend": "+4,233",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "zhouxiaoka/autoclip",
+     "summary": "较昨日（+4,478）略有回落，总数较昨日 +299、突破 2.2 万 star，仓库今日仍在更新：AI 剪辑方向热度未熄。",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "stars": "22.7k",
+     "trend": "+4,162",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "thesysdev/openui",
+     "summary": "较昨日（+2,111）继续扩大，总数较昨日 +1,101、逼近 1.9 万 star，仓库今日仍在更新：生成式 UI 方向单日与单周双加速。",
+     "url": "https://github.com/thesysdev/openui",
+     "stars": "19.3k",
+     "trend": "+3,232",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "google-labs-code/stitch-skills",
+     "summary": "较昨日（+2,930）略有回落，总数较昨日 +256、逼近 1.7 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "stars": "17.0k",
+     "trend": "+2,853",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "kunkundi/crossdesk",
+     "summary": "首次拿到周榜口径，总数突破 1.2 万 star，仓库昨日仍在更新：轻量跨平台远程桌面，支持 Web 客户端。",
+     "url": "https://github.com/kunkundi/crossdesk",
+     "stars": "12.1k",
+     "trend": "+2,822",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "wrong-nebula/forma",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，一个小二进制就能做网格建模、布尔运算和出图预览。 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.7 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Forma-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置零 GPU 工作室渲染器、CLI、WASM 与 MCP",
+     "url": "https://github.com/wrong-nebula/forma",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "jesdga95/basalt",
+     "summary": "给 NVIDIA Blackwell 显卡优化的本地大模型推理引擎：MoE 模型塞不进显存的专家层放内存，照样跑得动。 本地 LLM 推理引擎、专为 Blackwell（sm_120）与 DGX Spark（GB10）优化、支持 Qwen、DeepSeek、Gemma、GLM 等新一代模型、MoE 专家层可放系统内存、多卡支持、兼容 OpenAI 与 Anthropic API、带 Web 界面。",
+     "url": "https://github.com/jesdga95/basalt",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "ersinkoc/phonebox",
+     "summary": "把吃灰的旧安卓手机变成桌面控制台：124 个小组件，放在桌上当快捷面板、触控台。 旧 Android 手机变桌面面板与触控控制台、124 个小组件、支持 Windows / Linux / macOS、支持 20 多种语言。",
+     "url": "https://github.com/ersinkoc/phonebox",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "pithings/unkernel",
+     "summary": "真正的 Linux 内核，编译成 WebAssembly：在浏览器里打开网页，不到 1 秒就启动一个带 shell 的 Linux。 Linux 7.x 编译为单个 WASM 模块（带真实 MMU）、不到 1 秒启动到 shell、直接运行未修改的 aarch64 Linux 二进制（Alpine / Debian 软件包即装即用）、浏览器里自带包管理器、持久磁盘与网络、JavaScript SD",
+     "url": "https://github.com/pithings/unkernel",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟",
+     "summary": "据彭博社 12 月 7 日报道，英伟达、微软、OpenAI 与 Notion 正在组建一个联盟，推动不同 AI Agent 之间交换数据、上下文与任务指令。联盟已发出公开信邀请其他公司加入，并承诺扩大对现有及新出现互操作标准的支持；未加入的开发者也可通过 API 实现兼容。",
+     "url": "https://goldsea.com/article_details/nvidia-openai-microsoft-consortium-to-make-ai-agents-interoperable",
+     "source": "彭博社、路透社｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Grok Bot 新增代打电话、Apple Health 接入与安卓默认助手",
+     "summary": "xAI 为 Grok Bot 推出一批新功能：可用用户自己的电话号码代打电话；安卓用户可将其设为默认数字助手；iOS 接入 Apple Health，可查询运动与睡眠数据并支持主屏小组件；语音速度可在 0.5x–2x 间调节，通话中可切换语言与音色；还新增交互式图片编辑与发帖前的草稿审批。",
+     "url": "https://www.etvbharat.com/en/technology/grok-bot-new-update-grok-bot-new-features-how-to-access-grok-bot-features-xai-elon-musk-x-enn26120502349",
+     "source": "ETV Bharat｜2026-12-05（xAI 官方账号 12 月 4 日发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "匿名 Lean 证明宣称攻克 60 年奇点解消猜想，尚未经证实",
+     "summary": "一个托管于 IAS 地址的匿名页面发布了约 450 万行 Lean 代码，宣称证明了正特征域上奇点解消的一般形式——这是格罗滕迪克在 20 世纪 60 年代提出的猜想。该话题在 Hacker News 获得 483 分热议。",
+     "url": "https://thecontext.dev/en/briefing/",
+     "source": "The Context（Hacker News 12 月 7 日热议）｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Grok Build 云端 Agent 默认开启多人协作",
+     "summary": "Grok Build（原 Cursor）的云端 Agent 自 12 月 7 日起默认多人协作：在 Slack、Microsoft Teams、Linear、GitHub 或 Jira 中 @Build，团队成员即可在同一线程中为运行中的 Agent 补充上下文或调整方向。共享场景下的 Agent 运行于团队所有的服务账号之下，不加载个人的密钥、文件与技能。",
+     "url": "https://buildjury.com/compare/cursor-vs-claude-code/",
+     "source": "BuildJury（对照 xAI 版本追踪）｜2026-12-07",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Claude Code 被曝默认用用户 token 起草反馈报告，引发争议",
+     "summary": "开发者 @game00dev 发帖称，Claude Code 会在用户不知情时用用户自己的 token 为 Anthropic 起草 Bug 报告。该功能名为 Claude-drafted feedback，随 v2.1.238 于 8 月下旬上线，默认开启：工具反复失败、Claude 出错或用户指出问题时，它会写一份简短报告存入本地 `~/.claude/feedback/drafts/`，并以卡片形式提示用户审阅或发送。",
+     "url": "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html",
+     "source": "Notebookcheck｜2026-12-07（Hacker News 565 分）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "01",
+     "title": "TeamViewer 曝出 CVSS 10.0 未授权远程代码执行漏洞",
+     "summary": "TeamViewer 披露，Remote、Tensor 与 ONE 客户端存在漏洞链，未经身份验证的攻击者无需用户交互即可实现远程代码执行，编号 CVE-2026-125690，CVSS 评分 10.0。漏洞由独立研究员经 Bug Bounty 于 12 月 4 日上报，官方已发布全平台修复版本（桌面端 15.84.7），并部署服务端防护：未更新客户端暂时只能接受曾成功连接过的伙伴。",
+     "url": "http://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "source": "The Hacker News｜2026-12-07",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "icm-architec",
+     "text": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。"
+    },
+    {
+     "title": "Strata 单日再 +",
+     "text": "Strata 单日再 +1,873、总数 5.4 万，forma 单日 +1,479、总数突破 1.1 万 star：本地大模型与 agent 3D 建模继续领跑；openui 单日 +1,056、单周 +3,232，生成式 UI 加速明显。"
+    },
+    {
+     "title": "新面孔",
+     "text": "新面孔：Blackwell 本地推理引擎 basalt、轻量远程桌面 crossdesk（单周 +2,822）与旧安卓手机变身桌面控制台 phonebox 首次入榜；Decepticon 自主红队 agent 与 Xbox 兼容层 larp 仅作观察记录。"
+    }
+   ],
+   "highlight": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。",
+   "date": "2026-12-07"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。"
+    },
+    {
+     "title": "速览",
+     "text": "TeamViewer 曝出 CVSS 10.0 未授权远程代码执行漏洞，影响全平台客户端，官方敦促立即更新。"
+    },
+    {
+     "title": "速览",
+     "text": "Grok Bot 新增代打电话、Apple Health 接入等功能；Grok Build 云端 Agent 默认开启多人协作。"
+    }
+   ],
+   "highlight": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。",
+   "date": "2026-12-08"
+  }
+ },
+ "digest": [
+  {
+   "title": "icm-architec",
+   "text": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。"
+  },
+  {
+   "title": "速览",
+   "text": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。"
+  }
+ ],
+ "intro": "icm-architect 单日 +2,723 登顶日榜、总数 7,316：用文件夹结构代替编排代码的 agent skill；orca 单周 +15,240、总数突破 16 万 star，周增继续扩大，agent 编排仍是本周最热的方向。 英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-08",
+ "issue": "069",
+ "updatedAt": "01:00 更新"
+}
