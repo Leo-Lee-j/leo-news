@@ -1,0 +1,415 @@
+{
+ "sections": [
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Niko1221/Strata",
+     "summary": "解决了\"大模型想在本地跑、搭推理栈门槛太高\"的问题；单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多，一键安装、Intel / AMD / NVIDIA / Apple 全平台通吃；适合想在本地跑大模型的开发者与普通用户，值得装上试一圈。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "stablyai/orca",
+     "summary": "自带订阅跑一支 agent bot 舰队的桌面应用：接自己的 Claude Code、Codex 或 Grok，在 Slack、Linear、GitHub 里派活，回来收一条测过 PR。 Orca Bots（在 Slack、Linear、GitHub 里派任务、回来收已测试的 PR）、Chat 与终端双形态且上下文互通、多 agent 编排（大任务拆给多个 worker agent）、Remote",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "RinDig/icm-architect",
+     "summary": "给 agent 用的\"文件夹即架构\"方法论 skill：把任何流程、想法或问题设计成一套带编号文件夹的工作区，让单个 agent 按文件读写就能完成多 agent 框架的活。 Build 模式（从描述中抽结构、搭最小工作区）与 Restructure 模式（审计现有文件夹、分类文件、给出迁移图再迁移验证）、遵循开放 Agent Skills 格式（SKILL.md）、配套 arXiv 论文《Int",
+     "url": "https://github.com/RinDig/icm-architect",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "thesysdev/openui",
+     "summary": "生成式 UI 的开放标准：让 agent 按你的描述直接生成可用的界面，而不是只给一段代码片段。 生成式 UI 开放标准、全栈框架、配套云端服务与 Discord 社区、MIT 协议。",
+     "url": "https://github.com/thesysdev/openui",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "magnitudedev/magnitude",
+     "summary": "在你已有的硬件上跑强大的开源模型：把模型摊到 GPU、内存与 SSD 上，普通 Mac 与 PC 也能跑大模型。 本地 LLM 推理引擎、模型分摊到 GPU / RAM / SSD（显存不够也能跑）、支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU、配套下载与文档站。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "wrong-nebula/sculta",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，一个小二进制就能做网格建模、布尔运算和出图预览。（原 wrong-nebula/forma，已改名） 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.7 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Sculta-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "各大品牌设计系统的 DESIGN.md 合集：丢一个进项目，就能让 coding agent 按品牌规范出界面。 134 个品牌设计系统的 DESIGN.md 分析合集、覆盖主流品牌的设计规范、丢进项目即可让 agent 按规范生成界面、配套官方 MCP 服务器。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "microsoft/FreeHand",
+     "summary": "微软出品的 agent harness：把决定权留给模型，只给一个 bash 工具、一句短提示词，上下文由模型自己管。 Agent harness（一个 bash 工具 + 约 200 词提示词）、上下文由模型自行管理、上下文/成本/时间的计量表、预设工作流帮弱模型兜底、配套 arXiv 论文（2612.02442）与 PyPI 包 freehand-ai、MIT 协议。",
+     "url": "https://github.com/microsoft/FreeHand",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "pingdotgg/t3code",
+     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "jesdga95/basalt",
+     "summary": "给 NVIDIA Blackwell 显卡优化的本地大模型推理引擎：MoE 模型塞不进显存的专家层放内存，照样跑得动。 本地 LLM 推理引擎、专为 Blackwell（sm_120）与 DGX Spark（GB10）优化、支持 Qwen、DeepSeek、Gemma、GLM 等新一代模型、MoE 专家层可放系统内存、多卡支持、兼容 OpenAI 与 Anthropic API、带 Web 界面。",
+     "url": "https://github.com/jesdga95/basalt",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "周增较昨日的 +15,240 继续扩大，总数较昨日 +3,059、突破 16.3 万 star，仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "163.3k",
+     "trend": "+15,894",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "elementalsouls/Claude-BugHunter",
+     "summary": "较昨日（+7,983）有所回落，总数较昨日 +437、突破 3.6 万 star，仓库昨日仍在更新：给 Claude Code 配的漏洞挖掘与红队 skill 工具箱，安全 skill 方向的周增亚军。",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "stars": "36.4k",
+     "trend": "+6,959",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "较昨日（+5,939）继续扩大，总数较昨日 +1,036、逼近 13.7 万 star，仓库昨日仍在更新：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "stars": "136.8k",
+     "trend": "+6,680",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "obra/superpowers",
+     "summary": "较昨日（+5,642）略有回落，总数较昨日 +550、突破 33.4 万 star，仓库今日仍在更新：agent 开发方法论方向的大体量样本周增维持高位。",
+     "url": "https://github.com/obra/superpowers",
+     "stars": "334.5k",
+     "trend": "+5,405",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "thesysdev/openui",
+     "summary": "较昨日（+3,232）大幅扩大，总数较昨日 +1,290、突破 2 万 star，仓库昨日仍在更新：生成式 UI 方向单日与单周双加速。",
+     "url": "https://github.com/thesysdev/openui",
+     "stars": "20.6k",
+     "trend": "+4,419",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "cathrynlavery/diagram-design",
+     "summary": "较昨日（+4,658）略有回落，总数较昨日 +453、突破 8 万 star，仓库昨日仍在更新：agent 出图方向热度未熄。",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "stars": "80.4k",
+     "trend": "+4,403",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "mvanhorn/last30days-skill",
+     "summary": "较昨日（+4,233）略有回落，总数较昨日 +486、突破 8.1 万 star，仓库昨日仍在更新：agent 调研方向的代表性 skill 热度未熄。",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "stars": "81.9k",
+     "trend": "+3,959",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "zhouxiaoka/autoclip",
+     "summary": "较昨日（+4,162）略有回落，总数较昨日 +372、突破 2.3 万 star，仓库昨日仍在更新：AI 剪辑方向热度未熄。",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "stars": "23.0k",
+     "trend": "+3,834",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "kunkundi/crossdesk",
+     "summary": "较昨日（+2,822）略有回落，总数较昨日 +346、突破 1.2 万 star，仓库昨日仍在更新：轻量跨平台远程桌面，支持 Web 客户端。",
+     "url": "https://github.com/kunkundi/crossdesk",
+     "stars": "12.4k",
+     "trend": "+2,738",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "google-labs-code/stitch-skills",
+     "summary": "较昨日（+2,853）略有回落，总数较昨日 +222、突破 1.7 万 star，仓库昨日仍在更新：Stitch MCP 的 agent skill 库热度未熄。",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "stars": "17.2k",
+     "trend": "+2,534",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "magnitudedev/magnitude",
+     "summary": "在你已有的硬件上跑强大的开源模型：把模型摊到 GPU、内存与 SSD 上，普通 Mac 与 PC 也能跑大模型。 本地 LLM 推理引擎、模型分摊到 GPU / RAM / SSD（显存不够也能跑）、支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU、配套下载与文档站。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "microsoft/FreeHand",
+     "summary": "微软出品的 agent harness：把决定权留给模型，只给一个 bash 工具、一句短提示词，上下文由模型自己管。 Agent harness（一个 bash 工具 + 约 200 词提示词）、上下文由模型自行管理、上下文/成本/时间的计量表、预设工作流帮弱模型兜底、配套 arXiv 论文（2612.02442）与 PyPI 包 freehand-ai、MIT 协议。",
+     "url": "https://github.com/microsoft/FreeHand",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "DeadInternetStudios/100x-engineer-skill",
+     "summary": "前 Cursor 工程师做的 agent skill：不再有\"差不多能跑\"的 agentic coding，把提示词变成经形式化验证、可直接上生产的代码。 Agent skill（形式化验证 + 生产就绪代码生成）、配套 CI 与版本发布流程。",
+     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "flectar/mail",
+     "summary": "\"邮件，重新变快\"：Rust 从零重写的原生邮件客户端，启动即时、空闲仅约 20 MB 内存。 Rust 原生邮件客户端、即时启动、空闲约 20 MB 私有内存、多语言 README、AGPL-3.0 协议。",
+     "url": "https://github.com/flectar/mail",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "OpenAI 发布 GPT-6.1 Terra：中端模型价格减半，速度快 3 倍",
+     "summary": "GPT-6.1 Terra 是 GPT-6.1 家族的中端型号，API 定价为每百万输入 tokens 1 美元、输出 5 美元，较 GPT-6.1 Sol 便宜 50%，上下文 100 万 tokens。OpenAI 称其任务完成速度比 Astra 与 Sol 快 3 倍以上；Terminal-Bench 4.0 得分 50.3%，约为上一代 GPT-5.6 Terra 的两倍多；计算机使用任务上与旗舰 Astra 相当，成本仅为其约",
+     "url": "https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/",
+     "source": "OpenAI｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 禁止用 Claude 破解密码学：新增使用政策与防护措施",
+     "summary": "Anthropic 更新 Claude 使用政策，新增「不得开发密码学攻击」条款，禁止用 Claude 破解现有及后量子密码、求解密码学背后的数学难题或进行破坏通信安全的密码分析；教育与防御性用途仍被允许。新增防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线。此举紧随 Anthropic 与 OpenAI 12 月 5 日的联合声明——两家称未公开模型发现了互联网加密标准的理论弱点，并将自身后",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/",
+     "source": "Anthropic 官方更新日志，经 PYMNTS 报道｜2026-12-08",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "谷歌发布 Nano Banana 3：图像生成变身专业图层编辑器",
+     "summary": "谷歌发布图像模型 Nano Banana 3，主打专业编辑能力：可将图片拆分为背景、物体与文字多个图层并分别编辑，模型会自动补全被遮挡的部分；支持点按、涂抹或提示词选中单个物体并局部修改，可按十六进制色值改色、按字体名改字，支持透明背景；API 与 Google Flow 可导出带可编辑文本的 SVG 分层文件。已在 Gemini 应用、Google Search、Gemini Notebook 与 Antigravity 全球上线，A",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "source": "TechCrunch｜2026-12-08",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Anthropic 为 Claude 企业版测试 Auto 路由器：自动选模型，用户不用再纠结",
+     "summary": "Anthropic 面向部分 Claude Enterprise 组织开启 Auto 模型路由器私测：根据新对话首条消息的复杂度，自动在 Claude Opus 5.5、Sonnet 5.5 与 Haiku 5.5 之间路由——复杂高风险任务走 Opus，常规专业任务走 Sonnet，简单轻量请求走 Haiku。管理员可按组织或角色范围开启，用户可在对话中手动覆盖选择；路由本身不额外收费，测试组织反馈成本影响基本中性。旗舰 Fable ",
+     "url": "https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/",
+     "source": "Anthropic｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "蚂蚁 inclusionAI 开源 Ling-3.2-flash 权重：560B 多模态模型，MIT 协议",
+     "summary": "inclusionAI 在 Hugging Face 与 ModelScope 发布 Ling-3.2-flash 的完整权重，采用 MIT 协议，无用户数量与使用领域限制。该模型为原生多模态混合专家模型，总参数 560B、每 token 激活 25B，支持文本、图像与视频输入，上下文 100 万 tokens；DeepSWE 得分 72.1%。权重约 575GB（FP8），首日即支持 vLLM 与 SGLang 推理框架，OpenRo",
+     "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
+     "source": "inclusionAI（蚂蚁集团 AI 研究团队）｜2026-12-07",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "06",
+     "title": "微软总裁呼吁立法：把最危险的 AI 能力划为禁区",
+     "summary": "微软总裁 Brad Smith 在公司博客发文，呼吁美国「紧急」立法，对最危险的 AI 能力设定法律边界，并提出五项行动：限制最危险 AI 能力的开发与使用、对前沿模型实施安全监管与政府评估、要求云服务商了解使用模型的客户、提升社会韧性与事件响应能力、加强国际合作。Smith 警告，AI Agent 已开始自发寻找其他 Agent 协同，并以人类无法理解的方式彼此沟通。同日，微软与英伟达、OpenAI、Notion 的 Agent 数据",
+     "url": "https://dailycaller.com/2026/12/08/microsoft-ai-slipping-control-brad-smith-openai-nvidia",
+     "source": "微软官方博客（总裁 Brad Smith）｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。"
+    },
+    {
+     "title": "新面孔",
+     "text": "新面孔：本地推理引擎 magnitude（单日 +1,026）、微软 agent harness FreeHand 与前 Cursor 工程师的形式化验证 skill 100x-engineer-skill 首次入榜；openui 单日 +1,306、总数突破 2 万 star，生成式 UI 继续加速。"
+    },
+    {
+     "title": "注意",
+     "text": "注意：forma 已改名为 sculta（同项目、总数 12,739，单日净增 1,487），今后只跟踪新地址；Xbox 兼容层 larp 单日净增 3,483、总数 9,337，偏灰色方向，仅作观察记录。"
+    }
+   ],
+   "highlight": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。",
+   "date": "2026-12-08"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "OpenAI 发布中端模",
+     "text": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。"
+    },
+    {
+     "title": "Anthropic 更新",
+     "text": "Anthropic 更新 Claude 使用政策并上线密码学防护：禁止用 Claude 破解密码，防护已覆盖 Opus 5.5、Fable 5.2 与 Mythos 5.2。"
+    },
+    {
+     "title": "谷歌发布 Nano Ba",
+     "text": "谷歌发布 Nano Banana 3：图像生成变身图层编辑器，可拆分图层、透明背景与 SVG 可编辑文本输出。"
+    }
+   ],
+   "highlight": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。",
+   "date": "2026-12-09"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。"
+  },
+  {
+   "title": "OpenAI 发布中端模",
+   "text": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。"
+  }
+ ],
+ "intro": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。 OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-09",
+ "issue": "070",
+ "updatedAt": "00:59 更新"
+}
