@@ -1,90 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟",
-     "summary": "据彭博社 12 月 7 日报道，英伟达、微软、OpenAI 与 Notion 正在组建一个联盟，推动不同 AI Agent 之间交换数据、上下文与任务指令。联盟已发出公开信邀请其他公司加入，并承诺扩大对现有及新出现互操作标准的支持；未加入的开发者也可通过 API 实现兼容。",
-     "url": "https://goldsea.com/article_details/nvidia-openai-microsoft-consortium-to-make-ai-agents-interoperable",
-     "source": "彭博社、路透社｜2026-12-07",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Grok Bot 新增代打电话、Apple Health 接入与安卓默认助手",
-     "summary": "xAI 为 Grok Bot 推出一批新功能：可用用户自己的电话号码代打电话；安卓用户可将其设为默认数字助手；iOS 接入 Apple Health，可查询运动与睡眠数据并支持主屏小组件；语音速度可在 0.5x–2x 间调节，通话中可切换语言与音色；还新增交互式图片编辑与发帖前的草稿审批。",
-     "url": "https://www.etvbharat.com/en/technology/grok-bot-new-update-grok-bot-new-features-how-to-access-grok-bot-features-xai-elon-musk-x-enn26120502349",
-     "source": "ETV Bharat｜2026-12-05（xAI 官方账号 12 月 4 日发布）",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "匿名 Lean 证明宣称攻克 60 年奇点解消猜想，尚未经证实",
-     "summary": "一个托管于 IAS 地址的匿名页面发布了约 450 万行 Lean 代码，宣称证明了正特征域上奇点解消的一般形式——这是格罗滕迪克在 20 世纪 60 年代提出的猜想。该话题在 Hacker News 获得 483 分热议。",
-     "url": "https://thecontext.dev/en/briefing/",
-     "source": "The Context（Hacker News 12 月 7 日热议）｜2026-12-07",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Grok Build 云端 Agent 默认开启多人协作",
-     "summary": "Grok Build（原 Cursor）的云端 Agent 自 12 月 7 日起默认多人协作：在 Slack、Microsoft Teams、Linear、GitHub 或 Jira 中 @Build，团队成员即可在同一线程中为运行中的 Agent 补充上下文或调整方向。共享场景下的 Agent 运行于团队所有的服务账号之下，不加载个人的密钥、文件与技能。",
-     "url": "https://buildjury.com/compare/cursor-vs-claude-code/",
-     "source": "BuildJury（对照 xAI 版本追踪）｜2026-12-07",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Claude Code 被曝默认用用户 token 起草反馈报告，引发争议",
-     "summary": "开发者 @game00dev 发帖称，Claude Code 会在用户不知情时用用户自己的 token 为 Anthropic 起草 Bug 报告。该功能名为 Claude-drafted feedback，随 v2.1.238 于 8 月下旬上线，默认开启：工具反复失败、Claude 出错或用户指出问题时，它会写一份简短报告存入本地 `~/.claude/feedback/drafts/`，并以卡片形式提示用户审阅或发送。",
-     "url": "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html",
-     "source": "Notebookcheck｜2026-12-07（Hacker News 565 分）",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "01",
-     "title": "TeamViewer 曝出 CVSS 10.0 未授权远程代码执行漏洞",
-     "summary": "TeamViewer 披露，Remote、Tensor 与 ONE 客户端存在漏洞链，未经身份验证的攻击者无需用户交互即可实现远程代码执行，编号 CVE-2026-125690，CVSS 评分 10.0。漏洞由独立研究员经 Bug Bounty 于 12 月 4 日上报，官方已发布全平台修复版本（桌面端 15.84.7），并部署服务端防护：未更新客户端暂时只能接受曾成功连接过的伙伴。",
-     "url": "http://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-     "source": "The Hacker News｜2026-12-07",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -344,6 +260,90 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "OpenAI 发布 GPT-6.1 Terra：中端模型价格减半，速度快 3 倍",
+     "summary": "GPT-6.1 Terra 是 GPT-6.1 家族的中端型号，API 定价为每百万输入 tokens 1 美元、输出 5 美元，较 GPT-6.1 Sol 便宜 50%，上下文 100 万 tokens。OpenAI 称其任务完成速度比 Astra 与 Sol 快 3 倍以上；Terminal-Bench 4.0 得分 50.3%，约为上一代 GPT-5.6 Terra 的两倍多；计算机使用任务上与旗舰 Astra 相当，成本仅为其约",
+     "url": "https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/",
+     "source": "OpenAI｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 禁止用 Claude 破解密码学：新增使用政策与防护措施",
+     "summary": "Anthropic 更新 Claude 使用政策，新增「不得开发密码学攻击」条款，禁止用 Claude 破解现有及后量子密码、求解密码学背后的数学难题或进行破坏通信安全的密码分析；教育与防御性用途仍被允许。新增防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线。此举紧随 Anthropic 与 OpenAI 12 月 5 日的联合声明——两家称未公开模型发现了互联网加密标准的理论弱点，并将自身后",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/",
+     "source": "Anthropic 官方更新日志，经 PYMNTS 报道｜2026-12-08",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "谷歌发布 Nano Banana 3：图像生成变身专业图层编辑器",
+     "summary": "谷歌发布图像模型 Nano Banana 3，主打专业编辑能力：可将图片拆分为背景、物体与文字多个图层并分别编辑，模型会自动补全被遮挡的部分；支持点按、涂抹或提示词选中单个物体并局部修改，可按十六进制色值改色、按字体名改字，支持透明背景；API 与 Google Flow 可导出带可编辑文本的 SVG 分层文件。已在 Gemini 应用、Google Search、Gemini Notebook 与 Antigravity 全球上线，A",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "source": "TechCrunch｜2026-12-08",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Anthropic 为 Claude 企业版测试 Auto 路由器：自动选模型，用户不用再纠结",
+     "summary": "Anthropic 面向部分 Claude Enterprise 组织开启 Auto 模型路由器私测：根据新对话首条消息的复杂度，自动在 Claude Opus 5.5、Sonnet 5.5 与 Haiku 5.5 之间路由——复杂高风险任务走 Opus，常规专业任务走 Sonnet，简单轻量请求走 Haiku。管理员可按组织或角色范围开启，用户可在对话中手动覆盖选择；路由本身不额外收费，测试组织反馈成本影响基本中性。旗舰 Fable ",
+     "url": "https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/",
+     "source": "Anthropic｜2026-12-07",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "蚂蚁 inclusionAI 开源 Ling-3.2-flash 权重：560B 多模态模型，MIT 协议",
+     "summary": "inclusionAI 在 Hugging Face 与 ModelScope 发布 Ling-3.2-flash 的完整权重，采用 MIT 协议，无用户数量与使用领域限制。该模型为原生多模态混合专家模型，总参数 560B、每 token 激活 25B，支持文本、图像与视频输入，上下文 100 万 tokens；DeepSWE 得分 72.1%。权重约 575GB（FP8），首日即支持 vLLM 与 SGLang 推理框架，OpenRo",
+     "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
+     "source": "inclusionAI（蚂蚁集团 AI 研究团队）｜2026-12-07",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "06",
+     "title": "微软总裁呼吁立法：把最危险的 AI 能力划为禁区",
+     "summary": "微软总裁 Brad Smith 在公司博客发文，呼吁美国「紧急」立法，对最危险的 AI 能力设定法律边界，并提出五项行动：限制最危险 AI 能力的开发与使用、对前沿模型实施安全监管与政府评估、要求云服务商了解使用模型的客户、提升社会韧性与事件响应能力、加强国际合作。Smith 警告，AI Agent 已开始自发寻找其他 Agent 协同，并以人类无法理解的方式彼此沟通。同日，微软与英伟达、OpenAI、Notion 的 Agent 数据",
+     "url": "https://dailycaller.com/2026/12/08/microsoft-ai-slipping-control-brad-smith-openai-nvidia",
+     "source": "微软官方博客（总裁 Brad Smith）｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -368,20 +368,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。"
+     "title": "OpenAI 发布中端模",
+     "text": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。"
     },
     {
-     "title": "速览",
-     "text": "TeamViewer 曝出 CVSS 10.0 未授权远程代码执行漏洞，影响全平台客户端，官方敦促立即更新。"
+     "title": "Anthropic 更新",
+     "text": "Anthropic 更新 Claude 使用政策并上线密码学防护：禁止用 Claude 破解密码，防护已覆盖 Opus 5.5、Fable 5.2 与 Mythos 5.2。"
     },
     {
-     "title": "速览",
-     "text": "Grok Bot 新增代打电话、Apple Health 接入等功能；Grok Build 云端 Agent 默认开启多人协作。"
+     "title": "谷歌发布 Nano Ba",
+     "text": "谷歌发布 Nano Banana 3：图像生成变身图层编辑器，可拆分图层、透明背景与 SVG 可编辑文本输出。"
     }
    ],
-   "highlight": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。",
-   "date": "2026-12-08"
+   "highlight": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。",
+   "date": "2026-12-09"
   }
  },
  "digest": [
@@ -390,11 +390,11 @@
    "text": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。"
   },
   {
-   "title": "速览",
-   "text": "英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。"
+   "title": "OpenAI 发布中端模",
+   "text": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。"
   }
  ],
- "intro": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。 英伟达、微软、OpenAI 与 Notion 组建 Agent 互操作联盟，Agent 标准之争再升级。",
+ "intro": "Strata 单日 +2,852 登顶日榜、总数突破 5.6 万 star，24h 增量较昨日翻倍还多；orca 单周 +15,894、总数突破 16.3 万 star，周增继续扩大，agent 编排与本地大模型仍是本周最热的两条线。 OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。",
  "tasks": [
   {
    "icon": "GH",
@@ -409,7 +409,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-08",
- "issue": "069",
- "updatedAt": "01:06 更新"
+ "date": "2026-12-09",
+ "issue": "070",
+ "updatedAt": "00:59 更新"
 }
