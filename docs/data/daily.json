@@ -1,90 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "OpenAI 发布 GPT-6.1 Terra：中端模型价格减半，速度快 3 倍",
-     "summary": "GPT-6.1 Terra 是 GPT-6.1 家族的中端型号，API 定价为每百万输入 tokens 1 美元、输出 5 美元，较 GPT-6.1 Sol 便宜 50%，上下文 100 万 tokens。OpenAI 称其任务完成速度比 Astra 与 Sol 快 3 倍以上；Terminal-Bench 4.0 得分 50.3%，约为上一代 GPT-5.6 Terra 的两倍多；计算机使用任务上与旗舰 Astra 相当，成本仅为其约",
-     "url": "https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/",
-     "source": "OpenAI｜2026-12-07",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Anthropic 禁止用 Claude 破解密码学：新增使用政策与防护措施",
-     "summary": "Anthropic 更新 Claude 使用政策，新增「不得开发密码学攻击」条款，禁止用 Claude 破解现有及后量子密码、求解密码学背后的数学难题或进行破坏通信安全的密码分析；教育与防御性用途仍被允许。新增防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线。此举紧随 Anthropic 与 OpenAI 12 月 5 日的联合声明——两家称未公开模型发现了互联网加密标准的理论弱点，并将自身后",
-     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/",
-     "source": "Anthropic 官方更新日志，经 PYMNTS 报道｜2026-12-08",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "谷歌发布 Nano Banana 3：图像生成变身专业图层编辑器",
-     "summary": "谷歌发布图像模型 Nano Banana 3，主打专业编辑能力：可将图片拆分为背景、物体与文字多个图层并分别编辑，模型会自动补全被遮挡的部分；支持点按、涂抹或提示词选中单个物体并局部修改，可按十六进制色值改色、按字体名改字，支持透明背景；API 与 Google Flow 可导出带可编辑文本的 SVG 分层文件。已在 Gemini 应用、Google Search、Gemini Notebook 与 Antigravity 全球上线，A",
-     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-     "source": "TechCrunch｜2026-12-08",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "Anthropic 为 Claude 企业版测试 Auto 路由器：自动选模型，用户不用再纠结",
-     "summary": "Anthropic 面向部分 Claude Enterprise 组织开启 Auto 模型路由器私测：根据新对话首条消息的复杂度，自动在 Claude Opus 5.5、Sonnet 5.5 与 Haiku 5.5 之间路由——复杂高风险任务走 Opus，常规专业任务走 Sonnet，简单轻量请求走 Haiku。管理员可按组织或角色范围开启，用户可在对话中手动覆盖选择；路由本身不额外收费，测试组织反馈成本影响基本中性。旗舰 Fable ",
-     "url": "https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/",
-     "source": "Anthropic｜2026-12-07",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "蚂蚁 inclusionAI 开源 Ling-3.2-flash 权重：560B 多模态模型，MIT 协议",
-     "summary": "inclusionAI 在 Hugging Face 与 ModelScope 发布 Ling-3.2-flash 的完整权重，采用 MIT 协议，无用户数量与使用领域限制。该模型为原生多模态混合专家模型，总参数 560B、每 token 激活 25B，支持文本、图像与视频输入，上下文 100 万 tokens；DeepSWE 得分 72.1%。权重约 575GB（FP8），首日即支持 vLLM 与 SGLang 推理框架，OpenRo",
-     "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
-     "source": "inclusionAI（蚂蚁集团 AI 研究团队）｜2026-12-07",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "06",
-     "title": "微软总裁呼吁立法：把最危险的 AI 能力划为禁区",
-     "summary": "微软总裁 Brad Smith 在公司博客发文，呼吁美国「紧急」立法，对最危险的 AI 能力设定法律边界，并提出五项行动：限制最危险 AI 能力的开发与使用、对前沿模型实施安全监管与政府评估、要求云服务商了解使用模型的客户、提升社会韧性与事件响应能力、加强国际合作。Smith 警告，AI Agent 已开始自发寻找其他 Agent 协同，并以人类无法理解的方式彼此沟通。同日，微软与英伟达、OpenAI、Notion 的 Agent 数据",
-     "url": "https://dailycaller.com/2026/12/08/microsoft-ai-slipping-control-brad-smith-openai-nvidia",
-     "source": "微软官方博客（总裁 Brad Smith）｜2026-12-08",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -335,6 +251,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌 Gemini agent 全球推广：Claude 与 OpenAI 模型首次进入谷歌企业 Agent",
+     "summary": "10 月面向部分企业推出的 Gemini agent for business 自 12 月 9 日起全球推广，分阶段先覆盖新自助购买的 Workspace Business Standard/Plus 客户。Agent 深入 Gmail（AI Inbox）、Docs、Sheets 等应用，可查询 BigQuery、Databricks、Snowflake 等企业数据；新增“minis”协作 Agent（预览），团队 mini 拥有独立",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+     "source": "Google 官方博客（Sundar Pichai）｜2026-12-09",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 下架 Claude Sonnet 4.6：12 月 17 日起 Claude Code 也将移除",
+     "summary": "自 12 月 8 日起，Claude Sonnet 4.6 从 Claude 对话与 Cowork 的模型选择器中移除，覆盖 Free、Pro、Max、Ultra 套餐（含桌面与移动端）；Claude Code 上的 Pro、Max、Ultra 用户可保留至 12 月 17 日，之后同样移除。官方推荐替代模型为 Claude Sonnet 5.5。旧对话不会被删除，继续对话时自动切换至 Sonnet 5.5 或默认模型，但部分对话、任务",
+     "url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list",
+     "source": "Claude 帮助中心｜2026-12-08",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "OpenAI 披露：Codex 参与协调漏洞响应，封堵 Exchange/SharePoint 未授权 RCE",
+     "summary": "OpenAI 披露其用 Codex 模型与 Daybreak 计划参与了一次协调漏洞响应：从 Searchlight Cyber 的 Adam Kues 报告的 .NET 攻击链 NemesIIS 出发，团队追踪到受测 Exchange 服务器上的未授权远程代码执行路径，以及受测 SharePoint 上的内容编辑账号问题。微软已发布安全更新，CISA 参与协调；Codex 在此期间也获得了临时防护措施。OpenAI 称该漏洞的影响范围",
+     "url": "https://openai.com/index/vulnerability-response-with-ai",
+     "source": "OpenAI 官方博客｜2026-12-08",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Reflection AI 完成 Beam 2 预训练：839B 开源 MoE，计算效率翻倍",
+     "summary": "Reflection AI 宣布完成 Beam 2 预训练：839B 总参数、每 token 激活 39B 的 MoE 模型，256 个专家、每 token 激活 8 个，60 层，在 30.7T tokens 上训练（上一代 Beam 为 501B/23B、23.8T tokens）。公司称其在自有留出集上的验证损失为 0.3823 bits/byte，优于 Beam 的 0.3990，计算效率约 2.03 倍，并在其评估的开源基础模",
+     "url": "https://www.technology.org/2026/12/09/reflection-ai-beam-2-pretraining-839b-open-weight-moe/",
+     "source": "Reflection AI 研究博客（经 Technology.org 等报道）｜2026-12-08",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "编程 Agent 例行更新：Claude Code 2.1.340 与 Codex CLI 0.175.0",
+     "summary": "Claude Code v2.1.340（12 月 8 日）：管理员可通过 lockedEffortLevel 统一锁定 effort 等级，Vertex AI 组织支持 Google 登录，Gateway 增加审计事件。OpenAI Codex CLI v0.175.0（12 月 9 日）：`codex exec --cloud` 可直接从脚本跑云端任务，`/diff` 可在任意子目录查看工作区全部改动，Agent Plugins 的",
+     "url": "https://releasebot.io/updates/anthropic/claude-code",
+     "source": "Releasebot / 各工具更新日志｜2026-12-08 至 2026-12-09",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "06",
+     "title": "纽约时报起诉 SpaceX：指控 Grok 用数百万篇文章训练，索赔数十亿美元",
+     "summary": "《纽约时报》于 12 月 7 日在美国加州北区联邦法院起诉 SpaceX Super Intelligence（SpaceXSI），指控其未经许可使用数百万篇时报文章训练并运营 Grok 聊天机器人。诉状称 Grok 会逐字复述时报内容（包括付费墙后的文章全文），并分流本应访问时报网站的流量；时报要求数十亿美元赔偿、永久禁令，并要求销毁纳入其版权作品的模型与训练数据集。这是时报继 OpenAI、微软、Perplexity 之后，对 AI",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "source": "TechCrunch｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "欧盟将 AWS 与 Azure 列为 DMA 云服务看门人，六个月内须合规",
+     "summary": "欧盟委员会正式指定亚马逊 AWS 与微软 Azure 为《数字市场法案》（DMA）下的首批云计算服务“看门人”，两家公司须在六个月内（2027 年 6 月初前）履行相关义务，涉及数据访问与可携带性、不得利用托管数据与第三方竞争等。这是 DMA 首次覆盖云服务；此前调查于 2025 年 11 月启动，6 月已公布初步意见。AWS 表示该决定“在事实和法律上都是错误的”，将向欧盟法院上诉；微软则批评欧盟忽略了 Google Cloud 的增",
+     "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+     "source": "欧盟委员会｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "美司法部起诉 25 亿美元英伟达芯片转口案，直指 Megaspeed 与超微",
+     "summary": "美国司法部 12 月 8 日在纽约南区联邦法院解封一份补充起诉书，指控中国籍商人邵书伟（Shuwei “Sam” Shao）伙同超微（Supermicro）联合创始人 Wally Liaw 等人，通过中间公司与伪造文件，将约 25 亿美元装载英伟达 AI 芯片的服务器转口至中国，买家包括与中国军方有关联的企业，Megaspeed 被指为转口通道。邵书伟目前在逃。起诉内容与英伟达 CEO 黄仁勋上周在参议院银行委员会“未见 Megaspe",
+     "url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment?cid=external-feeds_iluminar_meta",
+     "source": "CNN｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "字节跳动五年来最大改组：CEO 梁汝波亲自挂帅 Seed 大模型",
+     "summary": "字节跳动 12 月 8 日晚以内部邮件宣布新一轮组织架构调整：CEO 梁汝波亲自兼任 Seed 大模型部门负责人，吴永辉等核心研究员直接向其汇报；同时整合抖音、TikTok、今日头条、番茄小说、红果等平台的产品战略、研发与算法团队，实行跨业务职能线管理；原抖音负责人韩尚佑转而负责孵化 AI 原生新业务。这是字节跳动五年来最大规模改组，目标是追赶 OpenAI、Anthropic 以及 DeepSeek、Moonshot 等国内外对手。",
+     "url": "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/",
+     "source": "TechNode（据内部邮件，彭博等亦有报道）｜2026-12-09",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -359,20 +389,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "OpenAI 发布中端模",
-     "text": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。"
+     "title": "速览",
+     "text": "谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。"
     },
     {
-     "title": "Anthropic 更新",
-     "text": "Anthropic 更新 Claude 使用政策并上线密码学防护：禁止用 Claude 破解密码，防护已覆盖 Opus 5.5、Fable 5.2 与 Mythos 5.2。"
+     "title": "速览",
+     "text": "纽约时报起诉 SpaceX 指控 Grok 盗用文章训练；美司法部就 25 亿美元英伟达芯片转口案提起诉讼，AI 合规战线双线收紧。"
     },
     {
-     "title": "谷歌发布 Nano Ba",
-     "text": "谷歌发布 Nano Banana 3：图像生成变身图层编辑器，可拆分图层、透明背景与 SVG 可编辑文本输出。"
+     "title": "速览",
+     "text": "欧盟将 AWS、Azure 列为 DMA 云服务看门人；字节跳动 CEO 梁汝波亲自挂帅大模型部门。"
     }
    ],
-   "highlight": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。",
-   "date": "2026-12-09"
+   "highlight": "谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。",
+   "date": "2026-12-10"
   }
  },
  "digest": [
@@ -381,11 +411,11 @@
    "text": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。"
   },
   {
-   "title": "OpenAI 发布中端模",
-   "text": "OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。"
+   "title": "速览",
+   "text": "谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。"
   }
  ],
- "intro": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。 OpenAI 发布中端模型 GPT-6.1 Terra：价格较 Sol 减半，速度快 3 倍，瞄准企业日常高频工作负载。",
+ "intro": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。 谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。",
  "tasks": [
   {
    "icon": "GH",
@@ -400,7 +430,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-09",
- "issue": "070",
- "updatedAt": "01:29 更新"
+ "date": "2026-12-10",
+ "issue": "071",
+ "updatedAt": "01:01 更新"
 }
