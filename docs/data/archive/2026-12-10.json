@@ -1,0 +1,436 @@
+{
+ "sections": [
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "解决了\"agent 只能在自己电脑上跑、派活还得守着终端\"的问题；单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大，自带订阅跑 bot 舰队、Slack 与手机上随手派活；适合想把 agent 派到 Slack / GitHub 里干活的开发者与团队，值得装上试一圈。",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "microsoft/FreeHand",
+     "summary": "微软出品的 agent harness：把决定权留给模型，只给一个 bash 工具、一句短提示词，上下文由模型自己管。 Agent harness（一个 bash 工具 + 约 200 词提示词）、上下文由模型自行管理、上下文/成本/时间的计量表、预设工作流帮弱模型兜底、配套 arXiv 论文（2612.02442）与 PyPI 包 freehand-ai、MIT 协议。",
+     "url": "https://github.com/microsoft/FreeHand",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Niko1221/Strata",
+     "summary": "在自己的电脑上跑大模型：一键安装，聊天、写代码、处理图片都在本地完成，支持 Intel、AMD、NVIDIA 与 Apple 全平台硬件。 本地大模型聊天、写代码与图片处理、一键安装（Windows / Linux / Mac）、Strata 推理引擎、支持 Qwen 等多家模型、MIT 协议。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "magnitudedev/magnitude",
+     "summary": "在你已有的硬件上跑强大的开源模型：把模型摊到 GPU、内存与 SSD 上，普通 Mac 与 PC 也能跑大模型。 本地 LLM 推理引擎、模型分摊到 GPU / RAM / SSD（显存不够也能跑）、支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU、配套下载与文档站。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "RinDig/icm-architect",
+     "summary": "给 agent 用的\"文件夹即架构\"方法论 skill：把任何流程、想法或问题设计成一套带编号文件夹的工作区，让单个 agent 按文件读写就能完成多 agent 框架的活。 Build 模式（从描述中抽结构、搭最小工作区）与 Restructure 模式（审计现有文件夹、分类文件、给出迁移图再迁移验证）、遵循开放 Agent Skills 格式（SKILL.md）、配套 arXiv 论文《Int",
+     "url": "https://github.com/RinDig/icm-architect",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "wrong-nebula/sculta",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，一个小二进制就能做网格建模、布尔运算和出图预览。（原 wrong-nebula/forma，已改名） 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.7 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Sculta-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "thesysdev/openui",
+     "summary": "生成式 UI 的开放标准：让 agent 按你的描述直接生成可用的界面，而不是只给一段代码片段。 生成式 UI 开放标准、全栈框架、配套云端服务与 Discord 社区、MIT 协议。",
+     "url": "https://github.com/thesysdev/openui",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "pingdotgg/t3code",
+     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "jesdga95/basalt",
+     "summary": "给 NVIDIA Blackwell 显卡优化的本地大模型推理引擎：MoE 模型塞不进显存的专家层放内存，照样跑得动。 本地 LLM 推理引擎、专为 Blackwell（sm_120）与 DGX Spark（GB10）优化、支持 Qwen、DeepSeek、Gemma、GLM 等新一代模型、MoE 专家层可放系统内存、多卡支持、兼容 OpenAI 与 Anthropic API、带 Web 界面。",
+     "url": "https://github.com/jesdga95/basalt",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "mxhm11cr/WSM",
+     "summary": "\"Windows Subsystem for macOS\"：像 WSL 跑 Linux 那样，在 Windows 桌面上直接跑 macOS 应用。 后台虚拟化的 macOS 运行时、macOS 应用以独立窗口嵌进 Windows 桌面与任务栏、开始菜单与桌面快捷方式、共享剪贴板与 Windows 磁盘访问、空闲可暂停、约 60 fps 应用串流与约 30 ms 输入响应（开发实测口径）、Apach",
+     "url": "https://github.com/mxhm11cr/WSM",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "周增较昨日的 +15,894 继续扩大，总数较昨日 +3,257、突破 16.6 万 star，仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "166.5k",
+     "trend": "+17,137",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "较昨日（+6,680）继续扩大，总数较昨日 +725、突破 13.7 万 star，仓库最近更新 2026-12-06：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "stars": "137.6k",
+     "trend": "+7,273",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "cathrynlavery/diagram-design",
+     "summary": "较昨日（+4,403）略有回落，总数较昨日 +446、突破 8 万 star，仓库今日仍在更新：agent 出图方向热度未熄。",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "stars": "80.8k",
+     "trend": "+3,943",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "mvanhorn/last30days-skill",
+     "summary": "较昨日（+3,959）略有回落，总数较昨日 +475、突破 8.2 万 star，仓库昨日仍在更新：agent 调研方向的代表性 skill 热度未熄。",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "stars": "82.4k",
+     "trend": "+3,692",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "zhouxiaoka/autoclip",
+     "summary": "较昨日（+3,834）略有回落，总数较昨日 +353、突破 2.3 万 star，仓库昨日仍在更新：AI 剪辑方向热度未熄。",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "stars": "23.4k",
+     "trend": "+3,360",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "magnitudedev/magnitude",
+     "summary": "首次拿到周榜口径，总数较昨日 +1,347、突破 1.3 万 star，仓库今日仍在更新：本地推理引擎，把模型摊到 GPU、内存与 SSD 上跑，普通 Mac 与 PC 也能跑大模型。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "13.1k",
+     "trend": "+3,172",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "kunkundi/crossdesk",
+     "summary": "较昨日（+2,738）略有回落，总数较昨日 +355、突破 1.2 万 star，仓库昨日仍在更新：轻量跨平台远程桌面，支持 Web 客户端。",
+     "url": "https://github.com/kunkundi/crossdesk",
+     "stars": "12.8k",
+     "trend": "+2,514",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Infisical/infisical",
+     "summary": "首次拿到周榜口径，总数较昨日 +310、突破 3.3 万 star，仓库今日仍在更新：开源密钥与配置管理平台。",
+     "url": "https://github.com/Infisical/infisical",
+     "stars": "33.4k",
+     "trend": "+2,408",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "andrewyng/openworker",
+     "summary": "首次拿到周榜口径，总数较昨日 +266、突破 2.2 万 star，仓库最近更新 2026-12-07：AI 桌面助手方向继续涨。",
+     "url": "https://github.com/andrewyng/openworker",
+     "stars": "22.2k",
+     "trend": "+2,300",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "jesdga95/basalt",
+     "summary": "较昨日（+1,296）大幅扩大，总数较昨日 +586、突破 4,600 star，仓库昨日仍在更新：Blackwell 本地推理方向的新样本。",
+     "url": "https://github.com/jesdga95/basalt",
+     "stars": "4.6k",
+     "trend": "+1,879",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "mxhm11cr/WSM",
+     "summary": "\"Windows Subsystem for macOS\"：像 WSL 跑 Linux 那样，在 Windows 桌面上直接跑 macOS 应用。 后台虚拟化的 macOS 运行时、macOS 应用以独立窗口嵌进 Windows 桌面与任务栏、开始菜单与桌面快捷方式、共享剪贴板与 Windows 磁盘访问、空闲可暂停、约 60 fps 应用串流与约 30 ms 输入响应（开发实测口径）、Apach",
+     "url": "https://github.com/mxhm11cr/WSM",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "microsoft/FreeHand",
+     "summary": "微软出品的 agent harness：把决定权留给模型，只给一个 bash 工具、一句短提示词，上下文由模型自己管。 Agent harness（一个 bash 工具 + 约 200 词提示词）、上下文由模型自行管理、上下文/成本/时间的计量表、预设工作流帮弱模型兜底、配套 arXiv 论文（2612.02442）与 PyPI 包 freehand-ai、MIT 协议。",
+     "url": "https://github.com/microsoft/FreeHand",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "DeadInternetStudios/100x-engineer-skill",
+     "summary": "前 Cursor 工程师做的 agent skill：不再有\"差不多能跑\"的 agentic coding，把提示词变成经形式化验证、可直接上生产的代码。 Agent skill（形式化验证 + 生产就绪代码生成）、配套 CI 与版本发布流程。",
+     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌 Gemini agent 全球推广：Claude 与 OpenAI 模型首次进入谷歌企业 Agent",
+     "summary": "10 月面向部分企业推出的 Gemini agent for business 自 12 月 9 日起全球推广，分阶段先覆盖新自助购买的 Workspace Business Standard/Plus 客户。Agent 深入 Gmail（AI Inbox）、Docs、Sheets 等应用，可查询 BigQuery、Databricks、Snowflake 等企业数据；新增“minis”协作 Agent（预览），团队 mini 拥有独立",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+     "source": "Google 官方博客（Sundar Pichai）｜2026-12-09",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 下架 Claude Sonnet 4.6：12 月 17 日起 Claude Code 也将移除",
+     "summary": "自 12 月 8 日起，Claude Sonnet 4.6 从 Claude 对话与 Cowork 的模型选择器中移除，覆盖 Free、Pro、Max、Ultra 套餐（含桌面与移动端）；Claude Code 上的 Pro、Max、Ultra 用户可保留至 12 月 17 日，之后同样移除。官方推荐替代模型为 Claude Sonnet 5.5。旧对话不会被删除，继续对话时自动切换至 Sonnet 5.5 或默认模型，但部分对话、任务",
+     "url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list",
+     "source": "Claude 帮助中心｜2026-12-08",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "OpenAI 披露：Codex 参与协调漏洞响应，封堵 Exchange/SharePoint 未授权 RCE",
+     "summary": "OpenAI 披露其用 Codex 模型与 Daybreak 计划参与了一次协调漏洞响应：从 Searchlight Cyber 的 Adam Kues 报告的 .NET 攻击链 NemesIIS 出发，团队追踪到受测 Exchange 服务器上的未授权远程代码执行路径，以及受测 SharePoint 上的内容编辑账号问题。微软已发布安全更新，CISA 参与协调；Codex 在此期间也获得了临时防护措施。OpenAI 称该漏洞的影响范围",
+     "url": "https://openai.com/index/vulnerability-response-with-ai",
+     "source": "OpenAI 官方博客｜2026-12-08",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Reflection AI 完成 Beam 2 预训练：839B 开源 MoE，计算效率翻倍",
+     "summary": "Reflection AI 宣布完成 Beam 2 预训练：839B 总参数、每 token 激活 39B 的 MoE 模型，256 个专家、每 token 激活 8 个，60 层，在 30.7T tokens 上训练（上一代 Beam 为 501B/23B、23.8T tokens）。公司称其在自有留出集上的验证损失为 0.3823 bits/byte，优于 Beam 的 0.3990，计算效率约 2.03 倍，并在其评估的开源基础模",
+     "url": "https://www.technology.org/2026/12/09/reflection-ai-beam-2-pretraining-839b-open-weight-moe/",
+     "source": "Reflection AI 研究博客（经 Technology.org 等报道）｜2026-12-08",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "编程 Agent 例行更新：Claude Code 2.1.340 与 Codex CLI 0.175.0",
+     "summary": "Claude Code v2.1.340（12 月 8 日）：管理员可通过 lockedEffortLevel 统一锁定 effort 等级，Vertex AI 组织支持 Google 登录，Gateway 增加审计事件。OpenAI Codex CLI v0.175.0（12 月 9 日）：`codex exec --cloud` 可直接从脚本跑云端任务，`/diff` 可在任意子目录查看工作区全部改动，Agent Plugins 的",
+     "url": "https://releasebot.io/updates/anthropic/claude-code",
+     "source": "Releasebot / 各工具更新日志｜2026-12-08 至 2026-12-09",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "06",
+     "title": "纽约时报起诉 SpaceX：指控 Grok 用数百万篇文章训练，索赔数十亿美元",
+     "summary": "《纽约时报》于 12 月 7 日在美国加州北区联邦法院起诉 SpaceX Super Intelligence（SpaceXSI），指控其未经许可使用数百万篇时报文章训练并运营 Grok 聊天机器人。诉状称 Grok 会逐字复述时报内容（包括付费墙后的文章全文），并分流本应访问时报网站的流量；时报要求数十亿美元赔偿、永久禁令，并要求销毁纳入其版权作品的模型与训练数据集。这是时报继 OpenAI、微软、Perplexity 之后，对 AI",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "source": "TechCrunch｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "欧盟将 AWS 与 Azure 列为 DMA 云服务看门人，六个月内须合规",
+     "summary": "欧盟委员会正式指定亚马逊 AWS 与微软 Azure 为《数字市场法案》（DMA）下的首批云计算服务“看门人”，两家公司须在六个月内（2027 年 6 月初前）履行相关义务，涉及数据访问与可携带性、不得利用托管数据与第三方竞争等。这是 DMA 首次覆盖云服务；此前调查于 2025 年 11 月启动，6 月已公布初步意见。AWS 表示该决定“在事实和法律上都是错误的”，将向欧盟法院上诉；微软则批评欧盟忽略了 Google Cloud 的增",
+     "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+     "source": "欧盟委员会｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "美司法部起诉 25 亿美元英伟达芯片转口案，直指 Megaspeed 与超微",
+     "summary": "美国司法部 12 月 8 日在纽约南区联邦法院解封一份补充起诉书，指控中国籍商人邵书伟（Shuwei “Sam” Shao）伙同超微（Supermicro）联合创始人 Wally Liaw 等人，通过中间公司与伪造文件，将约 25 亿美元装载英伟达 AI 芯片的服务器转口至中国，买家包括与中国军方有关联的企业，Megaspeed 被指为转口通道。邵书伟目前在逃。起诉内容与英伟达 CEO 黄仁勋上周在参议院银行委员会“未见 Megaspe",
+     "url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment?cid=external-feeds_iluminar_meta",
+     "source": "CNN｜2026-12-08",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "字节跳动五年来最大改组：CEO 梁汝波亲自挂帅 Seed 大模型",
+     "summary": "字节跳动 12 月 8 日晚以内部邮件宣布新一轮组织架构调整：CEO 梁汝波亲自兼任 Seed 大模型部门负责人，吴永辉等核心研究员直接向其汇报；同时整合抖音、TikTok、今日头条、番茄小说、红果等平台的产品战略、研发与算法团队，实行跨业务职能线管理；原抖音负责人韩尚佑转而负责孵化 AI 原生新业务。这是字节跳动五年来最大规模改组，目标是追赶 OpenAI、Anthropic 以及 DeepSeek、Moonshot 等国内外对手。",
+     "url": "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/",
+     "source": "TechNode（据内部邮件，彭博等亦有报道）｜2026-12-09",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。"
+    },
+    {
+     "title": "本地推理双线并进",
+     "text": "本地推理双线并进：magnitude 单日 +1,409、单周 +3,172，总数突破 1.3 万 star；Strata 单日净增 1,579、总数逼近 5.8 万 star；icm-architect 单日 +1,709、总数突破 1 万 star。"
+    },
+    {
+     "title": "新面孔",
+     "text": "新面孔：WSM（在 Windows 上跑 macOS 应用，创建仅 7 天即达 5,776 star）首次入榜；larp 单日净增 2,758、总数突破 1.2 万 star，偏灰色方向，仅作观察记录。"
+    }
+   ],
+   "highlight": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。",
+   "date": "2026-12-09"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。"
+    },
+    {
+     "title": "速览",
+     "text": "纽约时报起诉 SpaceX 指控 Grok 盗用文章训练；美司法部就 25 亿美元英伟达芯片转口案提起诉讼，AI 合规战线双线收紧。"
+    },
+    {
+     "title": "速览",
+     "text": "欧盟将 AWS、Azure 列为 DMA 云服务看门人；字节跳动 CEO 梁汝波亲自挂帅大模型部门。"
+    }
+   ],
+   "highlight": "谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。",
+   "date": "2026-12-10"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。"
+  },
+  {
+   "title": "速览",
+   "text": "谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。"
+  }
+ ],
+ "intro": "orca 单周 +17,137、总数突破 16.6 万 star，周增较昨日继续扩大；微软 agent harness FreeHand 单日净增 2,285、总数突破 8,200 star，一天涨近四成，agent 编排与极简 harness 仍是本周最热的两条线。 谷歌 Gemini agent 全球推广，首次把 Claude、OpenAI 模型装进自家企业 Agent，模型竞争让位于平台与分发竞争。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-10",
+ "issue": "071",
+ "updatedAt": "01:01 更新"
+}
