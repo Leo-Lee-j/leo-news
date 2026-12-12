@@ -1,0 +1,427 @@
+{
+ "sections": [
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "hindsightai/hindsight",
+     "summary": "解决了\"agent 记不住事、用过就忘\"的问题；单日 +2,235 居日榜首、总数逼近 7 万 star，LongMemEval 榜首，主打从经验中学习而非只存聊天记录，配套论文与公开基准；适合给自己的 agent 加长期记忆的开发者，值得打开看看。",
+     "url": "https://github.com/hindsightai/hindsight",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "stablyai/orca",
+     "summary": "自带订阅跑一支 agent bot 舰队的桌面应用：接自己的 Claude Code、Codex 或 Grok，在 Slack、Linear、GitHub 里派活，回来收一条测过 PR。 Orca Bots（在 Slack、Linear、GitHub 里派任务、回来收已测试的 PR）、Chat 与终端双形态且上下文互通、多 agent 编排（大任务拆给多个 worker agent）、Remote",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "magnitudedev/magnitude",
+     "summary": "在你已有的硬件上跑强大的开源模型：把模型摊到 GPU、内存与 SSD 上，普通 Mac 与 PC 也能跑大模型。 本地 LLM 推理引擎、模型分摊到 GPU / RAM / SSD（显存不够也能跑）、支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU、配套下载与文档站。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "ccch1mneyyy/dsh-Go",
+     "summary": "把 DeepSeek Harness 装进口袋的手机应用：手机本机运行，也能遥控电脑上的 agent 干活。 DeepSeek Harness 手机客户端（Android 版已发布）、手机本机运行或遥控电脑、Dart 实现、AGPL-3.0 协议。",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "NousResearch/hermes-agent",
+     "summary": "Nous Research 的自改进 AI agent：内置学习循环，越用越会干活，号称\"会和你一起成长的 agent\"。 自改进 AI agent（内置学习循环）、配套桌面应用 Hermes Desktop、文档站与 Discord 社区、MIT 协议。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "wrong-nebula/sculta",
+     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，一个小二进制就能做网格建模、布尔运算和出图预览。（原 wrong-nebula/forma，已改名） 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.7 MB 原生二进制 / 约 0.8 MB WASM）、声明式管道语言 Sculta-Pipe 与语义边/面选择器、严格流形 CSG 布尔运算、事务快照、内置",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "langbot-app/LangBot",
+     "summary": "生产级多平台 IM 机器人开发平台：一次开发，把 AI 机器人发到 Discord、Slack、Telegram、微信等十来个聊天平台。 多平台 IM 机器人（Discord / Slack / LINE / Telegram / 微信、企微、飞书、钉钉、QQ、Matrix 等）、Agent 与知识库编排、插件系统、中英日等多语言文档。",
+     "url": "https://github.com/langbot-app/LangBot",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "pingdotgg/t3code",
+     "summary": "手机遥控 coding agent：人在外面，也能随时指挥电脑上的 Claude Code、Codex 干活。 手机端遥控 Claude Code、Codex 等 coding agent、TypeScript 实现、配套服务端。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "PurpleDoubleD/locally-uncensored",
+     "summary": "一体化的本地 AI 工作室：聊天、图片、视频与 coding agent 装进一个桌面应用，模型全跑在自己电脑上。 本地 AI 工作室（聊天、图片与视频生成、coding agent 一体）、本地模式全程不上云、无需 Docker、终端与配置文件、支持 Windows 与 Linux、AGPL 协议。",
+     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "zed-industries/gpui",
+     "summary": "Zed 编辑器背后的 GPU 加速 Rust UI 框架：120fps 刷新，macOS、Windows、Linux 与浏览器都能跑。 GPU 加速 UI 框架（Metal / DirectX 11 / wgpu / WebAssembly，120fps）、Flexbox 布局与类 Tailwind 的样式写法、声明式视图与显式状态、Apache-2.0 协议。",
+     "url": "https://github.com/zed-industries/gpui",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "周增较昨日（+17,969）继续扩大，总数较昨日 +3,348、突破 17.2 万 star，仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "172.8k",
+     "trend": "+18,651",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Niko1221/Strata",
+     "summary": "较昨日（+8,593）继续扩大，总数较昨日 +947、逼近 6 万 star，仓库昨日仍在更新：本地大模型一键安装，全平台硬件支持。",
+     "url": "https://github.com/Niko1221/Strata",
+     "stars": "59.8k",
+     "trend": "+9,398",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "VoltAgent/awesome-design-md",
+     "summary": "较昨日（+7,360）略有回落，总数较昨日 +550、突破 13.8 万 star，仓库最近更新 2026-12-06：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面。",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "stars": "138.7k",
+     "trend": "+6,790",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "magnitudedev/magnitude",
+     "summary": "周增较昨日（+4,609）大幅扩大，总数较昨日 +1,665、突破 1.6 万 star，仓库昨日仍在更新：本地推理引擎，把模型摊到 GPU、内存与 SSD 上跑，普通 Mac 与 PC 也能跑大模型。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "16.5k",
+     "trend": "+6,347",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "thesysdev/openui",
+     "summary": "较昨日（+6,157）略有回落，总数较昨日 +369、突破 2.2 万 star，仓库昨日仍在更新：生成式 UI 开放标准。",
+     "url": "https://github.com/thesysdev/openui",
+     "stars": "22.4k",
+     "trend": "+5,893",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "tt-a1i/archify",
+     "summary": "较昨日（+4,378）继续扩大，总数较昨日 +562、突破 10.7 万 star，仓库今日仍在更新：把想法、计划或代码库变成可交互图表与一页纸答案的 agent skill。",
+     "url": "https://github.com/tt-a1i/archify",
+     "stars": "107.5k",
+     "trend": "+4,584",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "首次拿到周榜口径，总数较昨日 +689、突破 1 万 star，仓库最近更新 2026-12-09：自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "10.6k",
+     "trend": "+3,337",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "andrewyng/openworker",
+     "summary": "较昨日（+2,660）继续扩大，总数较昨日 +366、突破 2.2 万 star，仓库昨日仍在更新：AI 桌面助手方向继续涨。",
+     "url": "https://github.com/andrewyng/openworker",
+     "stars": "22.9k",
+     "trend": "+2,909",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "jesdga95/basalt",
+     "summary": "较昨日（+2,308）继续扩大，总数较昨日 +546、突破 5,600 star，仓库今日仍在更新：Blackwell 本地推理方向的新样本。",
+     "url": "https://github.com/jesdga95/basalt",
+     "stars": "5.7k",
+     "trend": "+2,859",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "Infisical/infisical",
+     "summary": "较昨日（+2,562）继续扩大，总数较昨日 +130、突破 3.3 万 star，仓库今日仍在更新：开源密钥与配置管理平台。",
+     "url": "https://github.com/Infisical/infisical",
+     "stars": "33.7k",
+     "trend": "+2,610",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "HKUDS/Game-Anything",
+     "summary": "港大出品：把任何想学的东西变成 AI 互动游戏——想学什么，AI 就给你做一个能玩的游戏来教。 AI 游戏化学习平台（输入想学的内容、生成可玩的互动游戏）、配套 AGX 游戏平台与 GameHub 在线试玩、Node.js 20.10+ 与 Python 3.10+、MIT 协议。",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "laravel/rust",
+     "summary": "Laravel 的 Rust 实现：PHP 世界最流行的全栈框架，如今有了 Rust 版本。 全栈 Web 框架应用骨架（路由、中间件与限流、服务容器、会话与缓存、PostgreSQL / MySQL / SQLite 的模型与查询构造器、迁移与填充）、Inertia + React + TypeScript + Tailwind + Vite Plus、配套框架实现仓库 laravel/rust",
+     "url": "https://github.com/laravel/rust",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "OpenAI 发布 GPT-6.3 Astra：persistent mode 可连续工作一天以上，价格不变",
+     "summary": "GPT-6.3 Astra 成为 ChatGPT 与 Codex 的新旗舰，新增 persistent mode，可在单个问题上持续工作一天以上，并能直接处理声音与视频而非依赖转录和静态帧。API 价格与 GPT-6.2 Astra 相同，输入 $8、输出 $40／百万 tokens；Plus、Pro、Business 用量上限提升至 3 倍。",
+     "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276",
+     "source": "Reuters via CNA｜2026-12-11",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 向 150 多国开放主动办公 Agent Claude Duet",
+     "summary": "Claude Duet 结束研究预览并取消候补名单，向 150 多个国家的 Pro、Max、Ultra 与 Team 用户开放（欧洲经济区、英国、瑞士暂未覆盖）。它由 Claude Opus 5.5 驱动，拥有云端电脑与浏览器，全天检查邮件、日历等已连接工具，主动拾取任务并起草成果待用户确认。",
+     "url": "https://en.yna.co.kr/view/AEN20261211002300320?section=k-biz/index",
+     "source": "Yonhap｜2026-12-11",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "谷歌发布 Gemini Transcribe 1 与 Live 1：8 小时音频、价格最高降约 36%",
+     "summary": "Gemini Transcribe 1 面向录音批处理，单次最长 8 小时、93 种语言、词级时间戳、最多 1000 个自定义词汇，混合价约 $0.19／小时；Transcribe Live 1 面向实时流式，88 种语言、支持 8kHz 电话音频，约 $0.38／小时。两者已上线 Gemini API 与 Google AI Studio。",
+     "url": "https://i10x.ai/news/gemini-transcribe-1-live-1-price-per-hour-benchmarks-vs-mai-transcribe",
+     "source": "i10X（引 Google DeepMind 公告与 API 定价页）｜2026-12-10",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "DeepMind 发布 AlphaFold Kinome：1.5 亿条激酶信号预测免费开放",
+     "summary": "AlphaFold Kinome 基于 AlphaFold 3，预测哪种激酶会磷酸化哪个蛋白位点，1.5 亿多条预计算预测覆盖人类、小鼠、果蝇、线虫与两种酵母，经 AlphaFold Database 以非商业许可开放。留出集上真实激酶的中位排名为 12，优于肽段筛选的 33，实验短名单缩短约三分之二。",
+     "url": "https://www.techtimes.com/articles/332490/20261211/alphafold-kinome-debuts-median-kinase-shortlist-falls-33-12-weights-unreleased.htm",
+     "source": "TechTimes（引 DeepMind 博客与预印本）｜2026-12-11",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Thinking Machines 开放 Inkling 2 Mini Base 权重：26.4B 基础模型，Apache 2.0",
+     "summary": "Inkling 2 Mini Base 是上月 Inkling 2 Mini 的预训练基础版，总参数 26.4B、每 token 激活 5.4B、512K 上下文，检查点约 20GB，Apache 2.0 许可。官方明确警告：无安全后训练、无内置拒答，不应未经下游对齐直接部署。",
+     "url": "https://aiincontext.com/articles/26-4b-parameter-inkling-2-mini-base-released-as-open-weights",
+     "source": "AI In Context（引模型卡）｜2026-12-11",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Grafana Labs 开源 O11y-1 Flash 与 Gavel-1：可观测性与 Agent 评判专用模型",
+     "summary": "O11y-1 Flash 由 Qwen3.8-27B 在 Grafana Agent 任务数据上微调，能建仪表盘、查指标、定位故障根因，Apache 2.0 开放权重（BF16／FP8），官方称 o11y-bench 得分 81.3%。Gavel-1 家族则专为评判 Agent 会话成败概率而设，Flash 与 Nano 两档开放权重。",
+     "url": "https://www.computerweekly.com/blog/CW-Developer-Network/Grafana-gives-developers-open-AI-models-for-observability-agent-evaluation",
+     "source": "Computer Weekly｜2026-12-11",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "英伟达改走「只租不卖」：保留海外云系统所有权防芯片走私",
+     "summary": "黄仁勋在众议院情报委员会闭门听证中宣布，英伟达今后向区域云服务商只供应完整集成系统并保留整个使用寿命的所有权，配合定期实地检查与芯片身份／位置验证；最新 Vera Rubin 芯片对这类客户只按新模式提供，超大规模云厂商不在此列。",
+     "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+     "source": "Reuters｜2026-12-11",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "路透：DeepSeek 寻求约 2500 亿美元估值，拟春节前递交科创板申请",
+     "summary": "据路透援引知情人士，DeepSeek 计划在 2027 年 2 月 6 日春节前递交上海科创板上市申请，目标估值约 2500 亿美元，约为今年 10 月融资轮约 900 亿美元估值的近三倍；若审核提速，最快明年年中挂牌。公司尚未回应，时间表与估值方案未最终敲定。",
+     "url": "https://www.chosun.com/english/world-en/2026/12/11/K6XMGUWAHJALPEI3XWNGTLJDBU/",
+     "source": "Reuters via Chosun｜2026-12-11（传闻，未经公司证实）",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "百余位密码学家联名致信 Anthropic 与 OpenAI：别把防御者挡在门外",
+     "summary": "包括图灵奖得主 Martin Hellman 在内的百余位密码学研究者发表公开信，要求两家实验室在窄范围防滥用保障下，向密码学界开放最先进模型。此前两家未发布模型发现互联网加密数学弱点，Anthropic 随后禁止用 Claude 开发破解常用密码学的方法。",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+     "source": "The Register｜2026-12-11",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。"
+    },
+    {
+     "title": "新面孔",
+     "text": "新面孔：NousResearch/hermes-agent（27 万 star 的自改进 agent）与 MiniMax 的 minimax-code（开源 coding harness）首次入榜；Zed 的 GPU UI 框架 gpui 单日 +948、Laravel 的 Rust 实现单周 +945，Rust 生态两线开花。"
+    },
+    {
+     "title": "速览",
+     "text": "dsh-Go 单日净增 2,286、总数突破 4.4 万 star，手机装进口袋的 DeepSeek Harness 加速；LangBot 单日 +832、单周 +1,916，2022 年老项目继续回流。"
+    }
+   ],
+   "highlight": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。",
+   "date": "2026-12-11"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "OpenAI 发布 GP",
+     "text": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。"
+    },
+    {
+     "title": "速览",
+     "text": "Anthropic 的主动办公 Agent Claude Duet 结束研究预览，向 150 多个国家付费用户开放。"
+    },
+    {
+     "title": "速览",
+     "text": "英伟达改走「只租不卖」防走私路线，DeepSeek 被曝寻求约 2500 亿美元估值赴科创板 IPO。"
+    }
+   ],
+   "highlight": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。",
+   "date": "2026-12-12"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。"
+  },
+  {
+   "title": "OpenAI 发布 GP",
+   "text": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。"
+  }
+ ],
+ "intro": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。 OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-12",
+ "issue": "073",
+ "updatedAt": "00:59 更新"
+}
