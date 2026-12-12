@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "OpenAI 今日下线 GPT-5 与 o3 全系六款模型，Custom GPTs 同日退役",
-     "summary": "OpenAI API 今日起停止接受 gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro、o3、o3-pro 的请求，别名与指定快照同日失效，调用直接报错且不会自动切换。官方指定替代为 gpt-6.2-sol、gpt-6.1-terra 与 gpt-6-luna；自助微调新任务创建截止日也提前至 12 月 15 日。",
-     "url": "https://www.thetechbag.com/blog/openai-retires-gpt-5-o3-api-11-december-gpt-4o-14-january",
-     "source": "OpenAI 官方废弃页面（经多家媒体 12 月 10 日核实报道）｜2026-12-11",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Anthropic 推出 Claude Explore：Artifact 变成可发现、可复用的小应用",
-     "summary": "Claude 新增 Explore 页面，Team 与 Enterprise 用户可发现同事用 Claude 做的仪表盘、计算器等 Artifact，一键“Make your own”复制为私有副本再改；另设公开页展示 Anthropic 员工与受邀创作者的精选作品，Ultra 用户可认领用户名。功能处于 Beta，覆盖网页与桌面端，公开页暂不在欧盟与英国开放。",
-     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "source": "Anthropic 官方公告 / TechCrunch｜2026-12-09",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Meta 发布 Muse Ember 1.1：更强更便宜，12 月 15 日前免费",
-     "summary": "Muse Ember 1.1 是 Meta 最小模型的更新版，定位 Agent 内的高频子任务（工具调用、代码子任务、文档抽取）。输入价降至每百万 tokens 0.07 美元、输出 0.35 美元，比 1.0 便宜 30%，缓存输入降价 50%，并取消了长提示溢价；上下文保持 100 万 tokens，12 月 15 日前在 Meta Model API 上免费。",
-     "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
-     "source": "Meta 官方博客 / 9to5Mac｜2026-12-08",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "阿里 Qwen-SVG：图像、视频、文字与音频统一写成可编辑的 SVG 代码",
-     "summary": "Qwen-SVG 把多模态生成统一为纯代码：图像用 SVG 路径与渐变绘制，视频靠定时变换，文字为可编辑文本节点，音频则以余弦系数编码、由浏览器端 JavaScript 解码，一个文件可装下整场带字幕与配音的场景。仓库含 23 页技术报告与示例文件，当日登上 Hacker News 首页。",
-     "url": "https://github.com/QwenLM/Qwen-SVG",
-     "source": "阿里 Qwen 团队（GitHub / X 官方发布）｜2026-12-10",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "英国 AISI：开源 Kimi K3.1 Pro 网络攻防能力追平闭源 Claude Mythos 5",
-     "summary": "AISI 在三条新建的模拟企业网络攻防靶场上测试发现，月之暗面开源权重模型 Kimi K3.1 Pro 与 Anthropic 闭源 Claude Mythos 5 表现相当：在 23 步企业内网攻击中 Kimi 10 次完成 3 次、Mythos 5 完成 2 次；最难的无预设路径靶场两者均未攻破。Kimi 全程零拒绝、无需越狱，单次成功攻击平均 API 成本约 42 美元。",
-     "url": "https://explainx.ai/blog/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges-open-weight-december-2026",
-     "source": "英国 AI 安全研究所（AISI）｜2026-12-08",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Fortinet FortiManager 严重漏洞遭在野利用，CISA 要求 12 月 13 日前修复",
-     "summary": "Fortinet 确认 FortiManager 与 FortiAnalyzer 的未授权认证绕过漏洞 CVE-2026-147577（CVSS 9.6）已遭在野利用，未登录攻击者可通过构造 HTTP/HTTPS 请求执行代码。受影响为 7.6.8 与 8.0.1～8.0.2，修复版为 8.0.3 与 7.6.9；CISA 已将其列入 KEV 目录，要求联邦机构 12 月 13 日前完成修复。",
-     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-     "source": "Fortinet 官方通告 / The Hacker News｜2026-12-10",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "微软总裁呼吁国会 2027 年上半年通过 AI 安全立法，可叫停危险模型发布",
-     "summary": "微软总裁 Brad Smith 发布《AI safety can't wait》白皮书，呼吁美国国会 2027 年上半年通过两党 AI 安全立法，提出五项措施：对最危险 AI 能力设法律上限、上市前强制政府评估并赋予叫停发布的权力、云厂商核验高风险算力客户、建立事件响应机制、加强国际合作。",
-     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/",
-     "source": "微软官方博客 / Nextgov｜2026-12-08",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "Cloudflare 1.1.1.1 将于 2027 年 1 月 2 日撤出比利时，拒当版权封锁执行者",
-     "summary": "布鲁塞尔商事法院应体育版权方 DAZN 要求，命令 Cloudflare、谷歌、思科通过公共 DNS 解析器封锁涉嫌盗版的网站，违者每天罚款 10 万欧元。Cloudflare 认为按国别过滤公共解析器既无效又不成比例，决定 2027 年 1 月 2 日起停止向比利时 IP 提供 1.1.1.1 服务，同时继续上诉；Zero Trust 与 WARP 不受影响。",
-     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
-     "source": "Cloudflare 官方博客｜2026-12-10",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -346,6 +242,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "OpenAI 发布 GPT-6.3 Astra：persistent mode 可连续工作一天以上，价格不变",
+     "summary": "GPT-6.3 Astra 成为 ChatGPT 与 Codex 的新旗舰，新增 persistent mode，可在单个问题上持续工作一天以上，并能直接处理声音与视频而非依赖转录和静态帧。API 价格与 GPT-6.2 Astra 相同，输入 $8、输出 $40／百万 tokens；Plus、Pro、Business 用量上限提升至 3 倍。",
+     "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276",
+     "source": "Reuters via CNA｜2026-12-11",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 向 150 多国开放主动办公 Agent Claude Duet",
+     "summary": "Claude Duet 结束研究预览并取消候补名单，向 150 多个国家的 Pro、Max、Ultra 与 Team 用户开放（欧洲经济区、英国、瑞士暂未覆盖）。它由 Claude Opus 5.5 驱动，拥有云端电脑与浏览器，全天检查邮件、日历等已连接工具，主动拾取任务并起草成果待用户确认。",
+     "url": "https://en.yna.co.kr/view/AEN20261211002300320?section=k-biz/index",
+     "source": "Yonhap｜2026-12-11",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "谷歌发布 Gemini Transcribe 1 与 Live 1：8 小时音频、价格最高降约 36%",
+     "summary": "Gemini Transcribe 1 面向录音批处理，单次最长 8 小时、93 种语言、词级时间戳、最多 1000 个自定义词汇，混合价约 $0.19／小时；Transcribe Live 1 面向实时流式，88 种语言、支持 8kHz 电话音频，约 $0.38／小时。两者已上线 Gemini API 与 Google AI Studio。",
+     "url": "https://i10x.ai/news/gemini-transcribe-1-live-1-price-per-hour-benchmarks-vs-mai-transcribe",
+     "source": "i10X（引 Google DeepMind 公告与 API 定价页）｜2026-12-10",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "DeepMind 发布 AlphaFold Kinome：1.5 亿条激酶信号预测免费开放",
+     "summary": "AlphaFold Kinome 基于 AlphaFold 3，预测哪种激酶会磷酸化哪个蛋白位点，1.5 亿多条预计算预测覆盖人类、小鼠、果蝇、线虫与两种酵母，经 AlphaFold Database 以非商业许可开放。留出集上真实激酶的中位排名为 12，优于肽段筛选的 33，实验短名单缩短约三分之二。",
+     "url": "https://www.techtimes.com/articles/332490/20261211/alphafold-kinome-debuts-median-kinase-shortlist-falls-33-12-weights-unreleased.htm",
+     "source": "TechTimes（引 DeepMind 博客与预印本）｜2026-12-11",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Thinking Machines 开放 Inkling 2 Mini Base 权重：26.4B 基础模型，Apache 2.0",
+     "summary": "Inkling 2 Mini Base 是上月 Inkling 2 Mini 的预训练基础版，总参数 26.4B、每 token 激活 5.4B、512K 上下文，检查点约 20GB，Apache 2.0 许可。官方明确警告：无安全后训练、无内置拒答，不应未经下游对齐直接部署。",
+     "url": "https://aiincontext.com/articles/26-4b-parameter-inkling-2-mini-base-released-as-open-weights",
+     "source": "AI In Context（引模型卡）｜2026-12-11",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Grafana Labs 开源 O11y-1 Flash 与 Gavel-1：可观测性与 Agent 评判专用模型",
+     "summary": "O11y-1 Flash 由 Qwen3.8-27B 在 Grafana Agent 任务数据上微调，能建仪表盘、查指标、定位故障根因，Apache 2.0 开放权重（BF16／FP8），官方称 o11y-bench 得分 81.3%。Gavel-1 家族则专为评判 Agent 会话成败概率而设，Flash 与 Nano 两档开放权重。",
+     "url": "https://www.computerweekly.com/blog/CW-Developer-Network/Grafana-gives-developers-open-AI-models-for-observability-agent-evaluation",
+     "source": "Computer Weekly｜2026-12-11",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "英伟达改走「只租不卖」：保留海外云系统所有权防芯片走私",
+     "summary": "黄仁勋在众议院情报委员会闭门听证中宣布，英伟达今后向区域云服务商只供应完整集成系统并保留整个使用寿命的所有权，配合定期实地检查与芯片身份／位置验证；最新 Vera Rubin 芯片对这类客户只按新模式提供，超大规模云厂商不在此列。",
+     "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+     "source": "Reuters｜2026-12-11",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "路透：DeepSeek 寻求约 2500 亿美元估值，拟春节前递交科创板申请",
+     "summary": "据路透援引知情人士，DeepSeek 计划在 2027 年 2 月 6 日春节前递交上海科创板上市申请，目标估值约 2500 亿美元，约为今年 10 月融资轮约 900 亿美元估值的近三倍；若审核提速，最快明年年中挂牌。公司尚未回应，时间表与估值方案未最终敲定。",
+     "url": "https://www.chosun.com/english/world-en/2026/12/11/K6XMGUWAHJALPEI3XWNGTLJDBU/",
+     "source": "Reuters via Chosun｜2026-12-11（传闻，未经公司证实）",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "百余位密码学家联名致信 Anthropic 与 OpenAI：别把防御者挡在门外",
+     "summary": "包括图灵奖得主 Martin Hellman 在内的百余位密码学研究者发表公开信，要求两家实验室在窄范围防滥用保障下，向密码学界开放最先进模型。此前两家未发布模型发现互联网加密数学弱点，Anthropic 随后禁止用 Claude 开发破解常用密码学的方法。",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+     "source": "The Register｜2026-12-11",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -370,20 +380,20 @@
   "tech-news": {
    "digest": [
     {
+     "title": "OpenAI 发布 GP",
+     "text": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。"
+    },
+    {
      "title": "速览",
-     "text": "OpenAI 今日正式下线 GPT-5 与 o3 全系六款 API 模型，Custom GPTs 同日退役，GPT-6 系全面接班。"
+     "text": "Anthropic 的主动办公 Agent Claude Duet 结束研究预览，向 150 多个国家付费用户开放。"
     },
     {
-     "title": "Anthropic 推出",
-     "text": "Anthropic 推出 Claude Explore：Artifact 一键变身可发现、可复用的团队小应用，类“应用商店”布局落地。"
-    },
-    {
-     "title": "开源追赶再进一步",
-     "text": "开源追赶再进一步：英国 AISI 测评显示开源 Kimi K3.1 Pro 的网络攻防能力已追平闭源 Claude Mythos 5。"
+     "title": "速览",
+     "text": "英伟达改走「只租不卖」防走私路线，DeepSeek 被曝寻求约 2500 亿美元估值赴科创板 IPO。"
     }
    ],
-   "highlight": "OpenAI 今日正式下线 GPT-5 与 o3 全系六款 API 模型，Custom GPTs 同日退役，GPT-6 系全面接班。",
-   "date": "2026-12-11"
+   "highlight": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。",
+   "date": "2026-12-12"
   }
  },
  "digest": [
@@ -392,11 +402,11 @@
    "text": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。"
   },
   {
-   "title": "速览",
-   "text": "OpenAI 今日正式下线 GPT-5 与 o3 全系六款 API 模型，Custom GPTs 同日退役，GPT-6 系全面接班。"
+   "title": "OpenAI 发布 GP",
+   "text": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。"
   }
  ],
- "intro": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。 OpenAI 今日正式下线 GPT-5 与 o3 全系六款 API 模型，Custom GPTs 同日退役，GPT-6 系全面接班。",
+ "intro": "hindsight 单日 +2,235 居日榜首、总数逼近 7 万 star，agent 记忆继续领跑；orca 单周 +18,651、总数突破 17.2 万 star，周增较昨日继续扩大。 OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -411,7 +421,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-11",
- "issue": "072",
- "updatedAt": "01:08 更新"
+ "date": "2026-12-12",
+ "issue": "073",
+ "updatedAt": "00:59 更新"
 }
