@@ -122,9 +122,9 @@
    "items": [
     {
      "rank": "01",
-     "title": "langbot-app/LangBot",
-     "summary": "解决了\\\"每个聊天平台各写一套 AI 机器人\\\"的问题；单日 +1,556 居日榜首、单周 +3,346，总数突破 2.3 万 star，2022 年老项目加速回流，一次开发发到 Discord、Slack、Telegram、微信等十来个平台；适合想把 AI 机器人同时发到多个平台的开发者，值得打开看看。",
-     "url": "https://github.com/langbot-app/LangBot",
+     "title": "cloudflare/security-audit-skill",
+     "summary": "解决了\"想给仓库做安全审计但没专职安全工程师\"的问题；单日 +1,416 居日榜首、总数 8.63 万 star，Cloudflare 内部 harness 的开源起点，六阶段隔离 agent + 沙箱复现 + 独立验证；适合想给自己项目做安全自查的开发者，值得打开看看。",
+     "url": "https://github.com/cloudflare/security-audit-skill",
      "tags": [
       "强烈推荐"
      ],
@@ -132,81 +132,81 @@
     },
     {
      "rank": "02",
-     "title": "stablyai/orca",
-     "summary": "自带订阅跑一支 agent bot 舰队的桌面应用：接自己的 Claude Code、Codex 或 Grok，在 Slack、Linear、GitHub 里派活，回来收一条测过 PR。 Orca Bots（在 Slack、Linear、GitHub 里派任务、回来收已测试的 PR）、Chat 与终端双形态且上下文互通、多 agent 编排（大任务拆给多个 worker agent）、Remote",
-     "url": "https://github.com/stablyai/orca",
+     "title": "mksglu/context-mode",
+     "summary": "免费本地插件，把工具输出挡在 coding agent 的上下文窗口之外，号称上下文用量减少 99%。 沙箱执行 + SQLite FTS5 检索、兼容 Claude Code / Codex / Gemini CLI 等 11 种 agent、零遥测、数据全留本地。",
+     "url": "https://github.com/mksglu/context-mode",
      "tags": [
       "强烈推荐"
      ]
     },
     {
      "rank": "03",
-     "title": "ccch1mneyyy/dsh-Go",
-     "summary": "把 DeepSeek Harness 装进口袋的手机应用：手机本机运行，也能遥控电脑上的 agent 干活。 DeepSeek Harness 手机客户端（Android 版已发布）、手机本机运行或遥控电脑、Dart 实现、AGPL-3.0 协议。",
-     "url": "https://github.com/ccch1mneyyy/dsh-Go",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "hindsightai/hindsight",
-     "summary": "给 agent 用的记忆系统：不只帮 agent 记住对话，更让它从经验里学会东西，越用越聪明。 Agent 记忆系统（retain / recall / reflect 三种操作、记忆库与心智模型）、LongMemEval 长程记忆基准上报告的最好成绩、Server 与嵌入式两种用法、支持 MCP 与各家 coding agent、MIT 协议。",
-     "url": "https://github.com/hindsightai/hindsight",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "magnitudedev/magnitude",
-     "summary": "在你已有的硬件上跑强大的开源模型：把模型摊到 GPU、内存与 SSD 上，普通 Mac 与 PC 也能跑大模型。 本地 LLM 推理引擎、模型分摊到 GPU / RAM / SSD（显存不够也能跑）、支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU、配套下载与文档站。",
-     "url": "https://github.com/magnitudedev/magnitude",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "06",
      "title": "DietrichGebert/ponytail",
-     "summary": "让 AI agent 像最懒的资深开发者一样思考：最好的代码，是你不用写的那一行。 面向 coding agent 的\\\"少写代码\\\"行为插件、兼容 20 种 agent、npm 包发布、MIT 协议。",
+     "summary": "让 AI agent 像最懒的资深开发者一样思考：最好的代码，是你不用写的那一行。 面向 coding agent 的\"少写代码\"行为插件、兼容 20 种 agent、npm 包发布、MIT 协议。",
      "url": "https://github.com/DietrichGebert/ponytail",
      "tags": [
       "强烈推荐"
      ]
     },
     {
+     "rank": "04",
+     "title": "langbot-app/LangBot",
+     "summary": "生产级多平台 IM 机器人开发平台：一次开发，把 AI agent 发到 Discord、Slack、Telegram、微信等十来个聊天平台。 多平台适配（微信/企微/飞书/钉钉/QQ/Matrix 等）、Workflow 与 Agent 编排、知识库、插件系统。",
+     "url": "https://github.com/langbot-app/LangBot",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "stablyai/orca",
+     "summary": "自带订阅跑一支 agent bot 舰队的桌面应用：在 Slack、GitHub 里派活，回来收一条测过的 PR。 多 bot 编排、桌面/手机/远程运行时、接自己的 Claude Code / Codex / Grok 订阅、不绑模型。",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Niko1221/Strata",
+     "summary": "在普通消费级硬件上跑大模型：一键安装，支持 Intel、AMD、Nvidia 与 Apple 全平台硬件。 本地推理引擎、Windows / Linux / Mac 一键安装、全硬件厂商支持。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
      "rank": "07",
+     "title": "magnitudedev/magnitude",
+     "summary": "开源本地推理引擎，把模型摊到 GPU、内存与 SSD 上，普通 Mac 与 PC 也能跑大模型。 模型分摊到 GPU / RAM / SSD、支持 Apple Silicon / NVIDIA / AMD / Intel 与纯 CPU、Rust 实现。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "08",
      "title": "zed-industries/gpui",
-     "summary": "Zed 编辑器背后的 GPU 加速 Rust UI 框架：120fps 刷新，macOS、Windows、Linux 与浏览器都能跑。 GPU 加速 UI 框架（Metal / DirectX 11 / wgpu / WebAssembly，120fps）、Flexbox 布局与类 Tailwind 的样式写法、声明式视图与显式状态、Apache-2.0 协议。",
+     "summary": "Zed 编辑器背后的 GPU 加速 Rust UI 框架，融合 immediate 与 retained 两种模式。 GPU 加速渲染、Flexbox 布局、声明式视图、Apache-2.0 协议。",
      "url": "https://github.com/zed-industries/gpui",
      "tags": [
       "值得关注"
      ]
     },
     {
-     "rank": "08",
-     "title": "xtool-org/xtool",
-     "summary": "跨平台 Xcode 替代品：在 Linux、Windows、macOS 上用 SwiftPM 构建并部署 iOS 应用，不再被 Mac 绑死。 把 SwiftPM 包构建成 iOS 应用、签名与安装 iOS 应用、以编程方式对接 Apple Developer Services、Swift 实现。",
-     "url": "https://github.com/xtool-org/xtool",
+     "rank": "09",
+     "title": "CopilotKit/OpenBot",
+     "summary": "可自托管的 AI 同事工作台：自选模型、自带 agent、基础设施自己掌控，是封闭 AI 机器人的开源替代。 模块化自托管工作区、任意 agent / 模型 / 工具接入、Kubernetes 部署、Mac 桌面版。",
+     "url": "https://github.com/CopilotKit/OpenBot",
      "tags": [
       "值得关注"
      ]
     },
     {
-     "rank": "09",
-     "title": "wrong-nebula/sculta",
-     "summary": "给 AI agent 用的 3D 建模引擎：纯 Rust 重写无头 Blender，一个小二进制就能做网格建模、布尔运算和出图预览。 纯 Rust 实现的无头 3D 多面体建模引擎（约 1.2 MB 小二进制）、B-rep 建模、声明式管道语言与语义边/面选择器、严格流形 CSG 布尔运算、CLI、WASM 与 MCP 服务器三种形态。",
-     "url": "https://github.com/wrong-nebula/sculta",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
      "rank": "10",
-     "title": "koala73/worldmonitor",
-     "summary": "开源实时全球情报仪表盘：地缘政治、冲突、航运咽喉、市场与国家风险一屏看全，还带 REST API 与 MCP 服务器。 实时全球情报仪表盘（地缘政治、冲突、航运咽喉、市场与国家风险）、REST API、MCP 服务器、TypeScript 实现。",
-     "url": "https://github.com/koala73/worldmonitor",
+     "title": "jundot/omlx",
+     "summary": "为 Apple Silicon 优化的 LLM 推理服务：连续批处理 + SSD 缓存，从 macOS 菜单栏管理。 连续批处理、分层 KV 缓存（SSD）、菜单栏管理、Apache-2.0 协议。",
+     "url": "https://github.com/jundot/omlx",
      "tags": [
       "值得关注"
      ]
@@ -222,10 +222,10 @@
     {
      "rank": "01",
      "title": "stablyai/orca",
-     "summary": "周增较昨日（+18,651）继续扩大，总数较昨日 +3,029、达 17.58 万 star，仓库今日仍在更新：自带订阅跑 bot 舰队、Slack 与手机遥控 agent 的桌面应用，agent 编排方向的新头条。",
+     "summary": "周增连续扩大、稳居周榜第一，agent 编排头条。",
      "url": "https://github.com/stablyai/orca",
-     "stars": "175.8k",
-     "trend": "+19,578",
+     "stars": "177.7k",
+     "trend": "+19,818",
      "tags": [
       "高增长"
      ]
@@ -233,10 +233,10 @@
     {
      "rank": "02",
      "title": "Niko1221/Strata",
-     "summary": "较昨日（+9,398）继续扩大，总数较昨日 +901、突破 6 万 star，仓库最近更新 2026-12-10：本地大模型一键安装，全平台硬件支持。",
+     "summary": "本地大模型一键安装，高位持平。",
      "url": "https://github.com/Niko1221/Strata",
-     "stars": "60.7k",
-     "trend": "+9,831",
+     "stars": "61.6k",
+     "trend": "+9,798",
      "tags": [
       "高增长"
      ]
@@ -244,10 +244,10 @@
     {
      "rank": "03",
      "title": "magnitudedev/magnitude",
-     "summary": "周增较昨日（+6,347）继续扩大，总数较昨日 +1,116、突破 1.76 万 star，仓库昨日仍在更新：本地推理引擎，把模型摊到 GPU、内存与 SSD 上跑，普通 Mac 与 PC 也能跑大模型。",
+     "summary": "周增继续扩大，本地推理增速样本。",
      "url": "https://github.com/magnitudedev/magnitude",
-     "stars": "17.6k",
-     "trend": "+7,587",
+     "stars": "18.4k",
+     "trend": "+8,325",
      "tags": [
       "高增长"
      ]
@@ -255,10 +255,10 @@
     {
      "rank": "04",
      "title": "VoltAgent/awesome-design-md",
-     "summary": "较昨日（+6,790）略有回落，总数较昨日 +493、突破 13.9 万 star，仓库昨日仍在更新：各大品牌设计系统的 DESIGN.md 合集，丢一个进项目就能让 coding agent 按品牌规范出界面。",
+     "summary": "品牌 DESIGN.md 合集，周增较昨日（+6,685）回落。",
      "url": "https://github.com/VoltAgent/awesome-design-md",
-     "stars": "139.2k",
-     "trend": "+6,685",
+     "stars": "139.7k",
+     "trend": "+5,515",
      "tags": [
       "高增长"
      ]
@@ -266,32 +266,32 @@
     {
      "rank": "05",
      "title": "thesysdev/openui",
-     "summary": "较昨日（+5,893）基本持平，总数较昨日 +335、突破 2.27 万 star，仓库昨日仍在更新：生成式 UI 开放标准。",
+     "summary": "生成式 UI 开放标准，基本持平。",
      "url": "https://github.com/thesysdev/openui",
-     "stars": "22.8k",
-     "trend": "+5,928",
+     "stars": "23.1k",
+     "trend": "+5,302",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "06",
-     "title": "BitterSecurity/Decepticon",
-     "summary": "较昨日（+3,337）继续扩大，总数较昨日 +395、突破 1.1 万 star，仓库最近更新 2026-12-09：自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
-     "url": "https://github.com/BitterSecurity/Decepticon",
-     "stars": "11.0k",
-     "trend": "+3,748",
+     "title": "langbot-app/LangBot",
+     "summary": "老项目回流加速，日周双榜。",
+     "url": "https://github.com/langbot-app/LangBot",
+     "stars": "23.9k",
+     "trend": "+4,248",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "07",
-     "title": "langbot-app/LangBot",
-     "summary": "周增较昨日（+1,916）大幅扩大，总数较昨日 +1,292、突破 2.3 万 star，仓库昨日仍在更新：生产级多平台 IM 机器人开发平台，2022 年老项目加速回流。",
-     "url": "https://github.com/langbot-app/LangBot",
-     "stars": "23.1k",
-     "trend": "+3,346",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "11.3k",
+     "trend": "+3,784",
      "tags": [
       "高增长"
      ]
@@ -299,32 +299,32 @@
     {
      "rank": "08",
      "title": "jesdga95/basalt",
-     "summary": "较昨日（+2,859）继续扩大，总数较昨日 +452、突破 6,100 star，仓库昨日仍在更新：Blackwell 本地推理方向的新样本。",
+     "summary": "Blackwell 本地推理，继续扩大。",
      "url": "https://github.com/jesdga95/basalt",
-     "stars": "6.1k",
-     "trend": "+3,232",
+     "stars": "6.5k",
+     "trend": "+3,362",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "09",
-     "title": "andrewyng/openworker",
-     "summary": "较昨日（+2,909）基本持平，总数较昨日 +287、突破 2.32 万 star，仓库昨日仍在更新：AI 桌面助手方向继续涨。",
-     "url": "https://github.com/andrewyng/openworker",
-     "stars": "23.2k",
-     "trend": "+2,919",
+     "title": "PurpleDoubleD/locally-uncensored",
+     "summary": "本地 AI 工作室（聊天/图片/视频/coding agent 一体）。",
+     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+     "stars": "8.2k",
+     "trend": "+3,177",
      "tags": [
       "高增长"
      ]
     },
     {
      "rank": "10",
-     "title": "Infisical/infisical",
-     "summary": "较昨日（+2,610）基本持平，总数较昨日 +122、突破 3.37 万 star，仓库今日仍在更新：开源密钥与配置管理平台。",
-     "url": "https://github.com/Infisical/infisical",
-     "stars": "33.8k",
-     "trend": "+2,684",
+     "title": "unslothai/unsloth",
+     "summary": "本地运行与训练 LLM 的桌面应用，首次进周榜前十；README 已核实。",
+     "url": "https://github.com/unslothai/unsloth",
+     "stars": "83.7k",
+     "trend": "+2,659",
      "tags": [
       "高增长"
      ]
@@ -340,7 +340,7 @@
     {
      "rank": "01",
      "title": "tiann/iDroid",
-     "summary": "在 Android 普通应用里原生运行未修改的 iOS：免刷机、免 root、无 CPU 模拟，打开应用就进 iOS。 Android 应用内运行完整 iOS 系统（直达主屏幕与应用）、arm64 原生执行（无模拟、无虚拟机监控器）、自研 ikernel 替代 Apple 的 XNU 内核、固件由设备直接从 Apple 服务器下载（仓库不含 Apple 软件）。",
+     "summary": "在 Android 应用内原生运行未修改的 iOS，免 root、免模拟。 iOS 兼容层（C++ 实现）、应用内运行、开源。",
      "url": "https://github.com/tiann/iDroid",
      "tags": [
       "值得关注"
@@ -348,20 +348,29 @@
     },
     {
      "rank": "02",
-     "title": "microsoft/FreeHand",
-     "summary": "微软的极简 agent harness：只留一个 bash 工具加约 200 词提示词，让强模型自由发挥，而不是被预设工作流拖住。 极简 agent harness（单一 bash 工具、约 200 词提示词）、AgentOpt 系列成员（与 SkillLens、SkillOpt 等配套）、arXiv 论文（2612.02442）、PyPI 发布、MIT 协议。",
-     "url": "https://github.com/microsoft/FreeHand",
+     "title": "wrong-nebula/sculta",
+     "summary": "1.2 MB 纯 Rust 3D 建模引擎，为 AI agent 而生，是 headless Blender 的独立替代。 B-rep 建模、CLI 驱动、纯 Rust 单文件体积。",
+     "url": "https://github.com/wrong-nebula/sculta",
      "tags": [
       "值得关注"
      ]
     },
     {
      "rank": "03",
-     "title": "HKUDS/Game-Anything",
-     "summary": "港大出品：把任何想学的东西变成 AI 互动游戏——想学什么，AI 就给你做一个能玩的游戏来教。 AI 游戏化学习平台（输入想学的内容、生成可玩的互动游戏）、配套 AGX 游戏平台与 GameHub 在线试玩、Node.js 20.10+ 与 Python 3.10+、MIT 协议。",
-     "url": "https://github.com/HKUDS/Game-Anything",
+     "title": "erkamyaman/rust-anything",
+     "summary": "把应用逐块重写为 Rust，并逐步对照原程序校验行为一致。 支持 TypeScript / JavaScript 等原语言、逐块迁移、每一步对照原程序验证、MIT 协议。",
+     "url": "https://github.com/erkamyaman/rust-anything",
      "tags": [
       "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "EL4CTEO/fast-anything",
+     "summary": "修掉拖慢你的那 5%：给它一条慢命令，它先剖析、再在私有副本里试改。 命令剖析、隔离副本试改、多语言支持（Python / Node / TypeScript / Ruby / Java 等）、Rust 实现。",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "tags": [
+      "了解即可"
      ]
     }
    ]
@@ -372,19 +381,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "LangBot 单日 +1,556 居日榜首、单周 +3,346，总数突破 2.3 万 star，2022 年老项目加速回流；orca 单周 +19,578、总数达 17.58 万 star，dsh-Go 单日净增 2,703、总数逼近 4.7 万 star。"
-    },
-    {
-     "title": "新面孔",
-     "text": "新面孔：ponytail（20.9 万 star，让 agent 像最懒的资深开发者一样写代码）与 xtool（跨平台 Xcode 替代品）首次入榜；tiann/iDroid 创建仅 3 天即达 8,057 star，在 Android 应用内原生运行 iOS。"
+     "text": "cloudflare/security-audit-skill 单日 +1,416 居日榜首（剔除成人内容聚合项目后），context-mode 单日 +1,274、单周 +2,655，ponytail 单日 +1,109、总数突破 21 万 star——给 coding agent 装\"技能与约束\"成为今日最热方向。"
     },
     {
      "title": "速览",
-     "text": "hindsight 总数突破 7 万 star、单日 +1,279，agent 记忆热度不减；gpui 单日 +1,080，Strata 单周 +9,831、总数突破 6 万 star，magnitude 单周 +7,587，本地推理继续走强。"
+     "text": "orca 单周 +19,818、总数达 177,748 star，周增连续扩大；Strata 单周 +9,798、magnitude 单周 +8,325，本地推理双线继续走强。"
+    },
+    {
+     "title": "新面孔",
+     "text": "新面孔：CopilotKit/OpenBot（可自托管的 AI 同事工作台）与 jundot/omlx（Apple Silicon 本地推理服务）首次入榜；tiann/iDroid 创建 4 天即达 10,073 star，单日净增 2,016。"
     }
    ],
-   "highlight": "LangBot 单日 +1,556 居日榜首、单周 +3,346，总数突破 2.3 万 star，2022 年老项目加速回流；orca 单周 +19,578、总数达 17.58 万 star，dsh-Go 单日净增 2,703、总数逼近 4.7 万 star。",
-   "date": "2026-12-12"
+   "highlight": "cloudflare/security-audit-skill 单日 +1,416 居日榜首（剔除成人内容聚合项目后），context-mode 单日 +1,274、单周 +2,655，ponytail 单日 +1,109、总数突破 21 万 star——给 coding agent 装\"技能与约束\"成为今日最热方向。",
+   "date": "2026-12-13"
   },
   "tech-news": {
    "digest": [
@@ -408,14 +417,14 @@
  "digest": [
   {
    "title": "速览",
-   "text": "LangBot 单日 +1,556 居日榜首、单周 +3,346，总数突破 2.3 万 star，2022 年老项目加速回流；orca 单周 +19,578、总数达 17.58 万 star，dsh-Go 单日净增 2,703、总数逼近 4.7 万 star。"
+   "text": "cloudflare/security-audit-skill 单日 +1,416 居日榜首（剔除成人内容聚合项目后），context-mode 单日 +1,274、单周 +2,655，ponytail 单日 +1,109、总数突破 21 万 star——给 coding agent 装\"技能与约束\"成为今日最热方向。"
   },
   {
    "title": "OpenAI 发布 GP",
    "text": "OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。"
   }
  ],
- "intro": "LangBot 单日 +1,556 居日榜首、单周 +3,346，总数突破 2.3 万 star，2022 年老项目加速回流；orca 单周 +19,578、总数达 17.58 万 star，dsh-Go 单日净增 2,703、总数逼近 4.7 万 star。 OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。",
+ "intro": "cloudflare/security-audit-skill 单日 +1,416 居日榜首（剔除成人内容聚合项目后），context-mode 单日 +1,274、单周 +2,655，ponytail 单日 +1,109、总数突破 21 万 star——给 coding agent 装\"技能与约束\"成为今日最热方向。 OpenAI 发布 GPT-6.3 Astra：新增可持续工作一天以上的 persistent mode，API 价格不变、订阅用量上限提升至 3 倍——今日最重要一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -430,7 +439,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-12",
- "issue": "073",
- "updatedAt": "01:07 更新"
+ "date": "2026-12-13",
+ "issue": "074",
+ "updatedAt": "00:51 更新"
 }
