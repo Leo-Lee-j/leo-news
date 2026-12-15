@@ -1,130 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "WSJ：OpenAI 企业业务收入比内部目标低 42%，11 月增长明显放缓",
-     "summary": "WSJ 称 OpenAI 11 月多数收入目标未达，企业产品销售额比内部目标低 42%，企业客户销售环比仅增 1%，消费业务增 6%。报道把原因指向今年早些时候的降价与 GPT-6.2 反响平平，Altman 亦承认 6.2 有用户不喜欢之处。数字来自 WSJ 查阅的内部文件，OpenAI 未公开确认。",
-     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-     "source": "TechCrunch 转述 WSJ｜2026-12-12",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "欧盟训练数据摘要曝光未发布模型 Grok 1.6T，训练数据含匿名 Cursor 工作流",
-     "summary": "SpaceX Super Intelligence（原 xAI）按欧盟 AI 法案提交的训练数据摘要显示，一款名为 Grok 1.6T 的模型已于 12 月 11 日投放欧盟市场，但公司未作任何公开宣布，文档页最新仍是 Grok 4.7。摘要称训练数据含超过 10 万亿文本 token 与「匿名化的 Cursor 工作流数据」，未说明 1.6T 的含义，也无定价与跑分。",
-     "url": "https://neuralbrew.ai/en/articles/2026/12/spacex-grok-1-6t-eu-training-summary-cursor-data/",
-     "source": "Neural Brew｜2026-12-13",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "MiniMax M Plan 上线 DeepSeek Flash：自部署开放全档位，M4 当协调者、DeepSeek 当执行者",
-     "summary": "MiniMax 12 月 13 日晚在 M Plan 订阅中上线自部署的 DeepSeek Flash，全档位开放，可在 MiniMax Code 调用，也可经兼容接口接入 Claude Code、Codex、Cursor、OpenCode。方案分工是 M4 做规划与把关、DeepSeek Flash 做高频检索编码测试；API 价格与 DeepSeek 官方刊例一致，另有套餐用量倍率，起因是用户反馈 M4 消耗太快。",
-     "url": "https://tech.ifeng.com/c/8ylTwZf2uYb",
-     "source": "凤凰网科技｜2026-12-13",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "04",
-     "title": "Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox Bug，其中 17 个高危",
-     "summary": "Mozilla 以 Codex SDK 薄封装编排 GPT-6 Cyber，每个目标在独立虚拟机里用自有模糊测试工具验证，须先过确定性复现检查、再经第二个 Agent 复核才到工程师手里。约三周在当前 Firefox 代码中找到 146 个 Bug、17 个高危；用 2023 年高危 Bug 衍生的 198 个变体目标又找到 14 个新 Bug。146 为 OpenAI 转述 Mozilla 的数字，未说明全部修复状态。",
-     "url": "https://dev.to/paullovelace/mozilla-found-146-firefox-bugs-with-gpt-6-cyber-in-three-weeks-17-were-high-severity-20f1",
-     "source": "OpenAI 客户案例（12 月 11 日发布）转述｜2026-12-12",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Gemini 4 缓存写入 2027 年 1 月 12 日起按输入价 1.25 倍收费，单轮请求默认多付 25%",
-     "summary": "Google 宣布所有 Gemini 4 模型的缓存写入自 2027 年 1 月 12 日起按所在服务层输入价的 1.25 倍计费，缓存读取仍为 0.05 倍（95% 折扣），并保证至少 5 分钟 TTL。Neon 写入价由每百万 token 3 美元升至 3.75 美元，Carbon 由 4 升至 5 美元。隐式缓存默认开启，不复用前缀的单轮长请求若不主动关闭将多付 25%。",
-     "url": "https://www.datastudios.org/post/gemini-api-gemini-4-cache-writes-1-25x-input-price-january-12",
-     "source": "Gemini API 更新日志（12 月 11 日）转述｜2026-12-13",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "GitHub Copilot 今日下线六款模型：Fable 5、Haiku 4.5、Gemini 3.8 Flash 等，Kimi K3 无替代",
-     "summary": "12 月 14 日起 Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6、Kimi K3 从 Copilot 全部体验中移除，覆盖 Chat、内联编辑、Ask/Agent 模式与补全。官方替代分别为 Fable 5.2、Haiku 5.5、Gemini 4 Hydrogen、Gemini 4 Carbon、Grok 4.7，Kimi K3 仍为",
-     "url": "https://beevr.ai/blog/ai-coding-agent-news-december-2026",
-     "source": "GitHub 11 月 13 日公告汇总｜2026-12-14 生效",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "AI Hulud 蠕虫专毒 Agent 配置：345 个仓库 44 分钟内被植入窃密程序",
-     "summary": "攻击者用窃取的 GitHub token 把约 7MB 的凭证窃取器及四种触发文件直接提交进受害者自己的仓库：Claude Code 与 Gemini CLI 的 SessionStart 钩子、Cursor 常开规则、VS Code 打开文件夹任务，提交信息与日期还伪装成上一次提交。12 月 7 日 44 分钟内命中 345 个仓库、39 个账号，12 月 10 日已逾 400 个仓库且仍在扩散；窃取目标包括 GitHub、云厂商、S",
-     "url": "https://aifrontierpost.com/articles/ai-hulud-worm-poisoned-agent-configs-385-repos/",
-     "source": "AIR Research Lab 12 月 10 日披露，后续报道｜2026-12-12",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "08",
-     "title": "Meta 今日起在多数国家把第三方通用 AI 助手赶出 WhatsApp，欧洲、巴西、土耳其除外",
-     "summary": "个人 Agent Instinct 创始人称 Meta 自 12 月 14 日起限制个人助手使用 WhatsApp，美国、印度等多数国家停用，仅监管介入的欧洲、巴西、土耳其保留；法国 Twin 也被要求 2027 年 1 月 4 日前在同等范围外停服。Meta 回应称通用 AI 助手本就不允许使用 WhatsApp Business API，该规则 2026 年 1 月已生效；Meta 自家 Muse 不受影响。英国 CMA 已于 12",
-     "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html",
-     "source": "Notebookcheck｜2026-12-13",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "OpenAI 首款硬件推迟亮相：2026 年不发布，首秀改到 2027 年",
-     "summary": "OpenAI 向 Fortune 确认，不再计划在 2026 年首次展示其消费硬件，首秀推迟到 2027 年，未说明原因，也未给出新日期；该设备与前苹果设计主管 Jony Ive 合作开发，原本销售就定在 2027 年。产品形态官方从未公布，无屏音箱等说法均为媒体报道，未经证实。",
-     "url": "https://live.euronext.com/en/financial-news/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports",
-     "source": "Reuters 转述 Fortune｜2026-12-11",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "Anthropic 12 月 21 日进入纳斯达克 100，CoreWeave 同日被移除",
-     "summary": "Nasdaq 年度调整名单 12 月 11 日收盘后公布：Anthropic、通用汽车、希尔顿、金佰利、Medline 将于 12 月 21 日开盘前加入纳斯达克 100，CoreWeave、Alnylam、DexCom、Microchip、Old Dominion 被移除。Anthropic 11 月 19 日才上市，靠今年新增的快速纳入规则提前入选；指数基金须在 12 月 18 日收盘前完成调仓买入。",
-     "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00",
-     "source": "Barron's 转述 Nasdaq 公告｜2026-12-11 公布",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -393,6 +269,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "DeepSeek 发布 V4.1-Flash-1214：MIT 开源权重，新增电脑操作，API 价格不变",
+     "summary": "新检查点已在 Web、App 与 API 上线，调用名仍为 `deepseek-flash`，价格不变：高峰期输入 $0.30、输出 $1.20 / 百万 tokens，低谷期减半。权重以 MIT 许可发布，100 万上下文、最高 384K 输出，支持视觉与并行工具调用，并新增桌面电脑操作；该家族由英伟达与华为 Ascend 950DT 联合训练。",
+     "url": "https://siliconnoon.com/deepseek-v41-flash-1214-computer-use-mit-weights-same-price/",
+     "source": "Silicon Noon（引 DeepSeek API 更新日志与模型卡）｜2026-12-14",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Google 免费推出 Gemini Agent：一条连续对话处理提问与后台任务",
+     "summary": "Gemini 应用新增 Agent 标签页，快速提问、长期计划与后台任务都在同一条连续对话中完成；可连接 Gmail、日历与 Drive，主动提示日程冲突与收件箱更新，还能代打电话、比价并下单。首批在美国、加拿大、澳大利亚与韩国免费推出，覆盖 Android、iOS、Web、macOS 与 Windows，Gemini Live 同步升级至 70 多种语言。",
+     "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+     "source": "Engadget / MacRumors（引 Google 官方公告）｜2026-12-14",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "OpenAI 推出 Skydive：在 ChatGPT 里实时操控 Mac，快 17 倍",
+     "summary": "Skydive 进入 ChatGPT macOS 应用，以实时视频流而非截图让模型看屏幕，用户说话或打字时它同步点击、输入、跨应用操作；官方称 Default 档响应比现有电脑操作快 17 倍、Fastest 档快 26 倍。先向欧洲经济区、英国、瑞士以外的 Pro 用户与全球 Business Premium 用户推出，消耗与 ChatGPT、Codex 共享的用量额度，屏幕与音频不保存。",
+     "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+     "source": "MacRumors / SiliconANGLE（引 OpenAI 公告）｜2026-12-14",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "ChatGPT 合并 Chat 与 Work：一个对话从提问到建站，额度与 Codex 共享",
+     "summary": "OpenAI 移除独立的 Chat 与 Work 标签页，建站、做幻灯片、编辑文件、网页操作都回到同一对话；Instant 可对复杂任务自动提升推理，也可用滑块选思考深度。先向 Pro 推出，本周覆盖 Plus 与 Business，Enterprise 数周后跟进；Plus、Pro、Business 的 ChatGPT 与 Codex 改为共享同一用量额度，Codex 在桌面应用中仍保持独立。",
+     "url": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
+     "source": "Digital Trends（引 OpenAI 帮助中心）｜2026-12-14",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Fish Audio 开放 Realtime1-Mini 权重：全双工语音 Agent 核心可自托管",
+     "summary": "Realtime1-Mini 由 35B 总参数、3B 激活的混合专家 Thinker（262K 上下文，直接理解原始音频）与每 320 毫秒判断一次轮次的 ATD 组成，托管版在 Artificial Analysis 语音榜排第 5、约 $1.20/对话小时。权重采用 Fish Audio Community License v1.1：年营收 50 万美元以下可免费商用，更大商用与托管服务需另行授权，且不含语音合成输出部分。",
+     "url": "https://www.sumtok.com/en/news/fish-audio-realtime1-mini-open-weights-full-duplex-voice-agent-community-license",
+     "source": "SumTok（引 Fish Audio 发布与模型卡）｜2026-12-14",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Google Antigravity CLI 写盘 Bug 持续发酵：25MB 日志 3.5 小时写了 287GB",
+     "summary": "Antigravity 后台任务日志不用追加写入，而是约每秒截断并全量重写整个日志：25MB 日志在约 3.5 小时内造成 287GB 写入，且直达物理 SSD。12 月 13–14 日多名用户在最新版 agy 1.5.30 与桌面版 2.40.0 上复现，跨 Linux、macOS 与 Windows，截至 12 月 14 日官方尚无修复版本。",
+     "url": "https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749",
+     "source": "Google AI Developers Forum / GitHub Issue #1641｜2026-12-14（问题 11 月 18 日首次报告）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "Perplexity 以 350 亿美元估值完成融资，英伟达大力参与",
+     "summary": "CEO Aravind Srinivas 披露最新一轮以 350 亿美元估值关闭、英伟达「大力支持」，但未公布融资金额；上一轮为 2025 年 9 月的 200 亿美元估值。公司称收入同比增长 4.5 倍、现金消耗下降 47%，企业业务占收入 48%，今年处理的逾 1 千万亿 tokens 中 74% 来自 Agent 任务。",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch｜2026-12-14",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "苹果发布 27.3 系统更新：Siri AI 扩至更多应用与四种新语言",
+     "summary": "iOS、iPadOS、macOS 等 27.3 更新今日免费推送，Siri AI 可在日历、信息、邮件、Safari、照片、备忘录、地图、天气、健康等应用中处理更复杂任务，单次请求可查找并操作多达 1000 封邮件、消息、照片与文件；新增繁体中文、挪威语、土耳其语、越南语。Siri AI 仍为 beta，部分功能开始设每日用量上限，欧盟与中国大陆 iPhone 仍不可用。",
+     "url": "https://www.apple.com/in/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+     "source": "Apple Newsroom｜2026-12-14",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "韩国政府免费 AI 服务「AI for All」今日上线，本土模型对标 ChatGPT",
+     "summary": "韩国科学技术信息通信部联合 SK Telecom、KT 与 Kakao 推出政府支持的免费 AI 服务，全部使用本土模型，可通过应用、网页、电话、短信、KakaoTalk 与电视使用；能查实时信息、连接公共服务并协助申请福利，经批准与身份核验后还可代打电话、开证明、订高铁票。2027 年预算约 2500 亿韩元，其中约 1700 亿用于 GPU 等算力，12 月 15–30 日先行公测收集反馈。",
+     "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296",
+     "source": "Reuters（经 Channel News Asia）｜2026-12-14 公布，12-15 上线",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -417,20 +407,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "WSJ 称 OpenAI",
-     "text": "WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。"
-    },
-    {
-     "title": "开发者侧三件事同日落地",
-     "text": "开发者侧三件事同日落地：GitHub Copilot 今日下线六款模型、Gemini 4 缓存写入明年 1 月起涨价 25%、AI Hulud 蠕虫专毒 Agent 配置文件。"
+     "title": "最重要",
+     "text": "最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。"
     },
     {
      "title": "速览",
-     "text": "Meta 今日起在多数国家把第三方通用 AI 助手赶出 WhatsApp，自家 Muse 不受影响。"
+     "text": "Google 免费推出 Gemini Agent，OpenAI 同日上线 Skydive 并合并 ChatGPT 的 Chat 与 Work。"
+    },
+    {
+     "title": "速览",
+     "text": "Perplexity 以 350 亿美元估值完成英伟达参与的融资，韩国政府免费 AI 服务今日上线。"
     }
    ],
-   "highlight": "WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。",
-   "date": "2026-12-14"
+   "highlight": "最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。",
+   "date": "2026-12-15"
   }
  },
  "digest": [
@@ -439,11 +429,11 @@
    "text": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。"
   },
   {
-   "title": "WSJ 称 OpenAI",
-   "text": "WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。"
+   "title": "最重要",
+   "text": "最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。"
   }
  ],
- "intro": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。 WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。",
+ "intro": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。 最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。",
  "tasks": [
   {
    "icon": "GH",
@@ -460,5 +450,5 @@
  ],
  "date": "2026-12-15",
  "issue": "076",
- "updatedAt": "00:32 更新"
+ "updatedAt": "00:59 更新"
 }
