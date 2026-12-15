@@ -1,0 +1,464 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "WSJ：OpenAI 企业业务收入比内部目标低 42%，11 月增长明显放缓",
+     "summary": "WSJ 称 OpenAI 11 月多数收入目标未达，企业产品销售额比内部目标低 42%，企业客户销售环比仅增 1%，消费业务增 6%。报道把原因指向今年早些时候的降价与 GPT-6.2 反响平平，Altman 亦承认 6.2 有用户不喜欢之处。数字来自 WSJ 查阅的内部文件，OpenAI 未公开确认。",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "source": "TechCrunch 转述 WSJ｜2026-12-12",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "欧盟训练数据摘要曝光未发布模型 Grok 1.6T，训练数据含匿名 Cursor 工作流",
+     "summary": "SpaceX Super Intelligence（原 xAI）按欧盟 AI 法案提交的训练数据摘要显示，一款名为 Grok 1.6T 的模型已于 12 月 11 日投放欧盟市场，但公司未作任何公开宣布，文档页最新仍是 Grok 4.7。摘要称训练数据含超过 10 万亿文本 token 与「匿名化的 Cursor 工作流数据」，未说明 1.6T 的含义，也无定价与跑分。",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/spacex-grok-1-6t-eu-training-summary-cursor-data/",
+     "source": "Neural Brew｜2026-12-13",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "MiniMax M Plan 上线 DeepSeek Flash：自部署开放全档位，M4 当协调者、DeepSeek 当执行者",
+     "summary": "MiniMax 12 月 13 日晚在 M Plan 订阅中上线自部署的 DeepSeek Flash，全档位开放，可在 MiniMax Code 调用，也可经兼容接口接入 Claude Code、Codex、Cursor、OpenCode。方案分工是 M4 做规划与把关、DeepSeek Flash 做高频检索编码测试；API 价格与 DeepSeek 官方刊例一致，另有套餐用量倍率，起因是用户反馈 M4 消耗太快。",
+     "url": "https://tech.ifeng.com/c/8ylTwZf2uYb",
+     "source": "凤凰网科技｜2026-12-13",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox Bug，其中 17 个高危",
+     "summary": "Mozilla 以 Codex SDK 薄封装编排 GPT-6 Cyber，每个目标在独立虚拟机里用自有模糊测试工具验证，须先过确定性复现检查、再经第二个 Agent 复核才到工程师手里。约三周在当前 Firefox 代码中找到 146 个 Bug、17 个高危；用 2023 年高危 Bug 衍生的 198 个变体目标又找到 14 个新 Bug。146 为 OpenAI 转述 Mozilla 的数字，未说明全部修复状态。",
+     "url": "https://dev.to/paullovelace/mozilla-found-146-firefox-bugs-with-gpt-6-cyber-in-three-weeks-17-were-high-severity-20f1",
+     "source": "OpenAI 客户案例（12 月 11 日发布）转述｜2026-12-12",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Gemini 4 缓存写入 2027 年 1 月 12 日起按输入价 1.25 倍收费，单轮请求默认多付 25%",
+     "summary": "Google 宣布所有 Gemini 4 模型的缓存写入自 2027 年 1 月 12 日起按所在服务层输入价的 1.25 倍计费，缓存读取仍为 0.05 倍（95% 折扣），并保证至少 5 分钟 TTL。Neon 写入价由每百万 token 3 美元升至 3.75 美元，Carbon 由 4 升至 5 美元。隐式缓存默认开启，不复用前缀的单轮长请求若不主动关闭将多付 25%。",
+     "url": "https://www.datastudios.org/post/gemini-api-gemini-4-cache-writes-1-25x-input-price-january-12",
+     "source": "Gemini API 更新日志（12 月 11 日）转述｜2026-12-13",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "GitHub Copilot 今日下线六款模型：Fable 5、Haiku 4.5、Gemini 3.8 Flash 等，Kimi K3 无替代",
+     "summary": "12 月 14 日起 Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6、Kimi K3 从 Copilot 全部体验中移除，覆盖 Chat、内联编辑、Ask/Agent 模式与补全。官方替代分别为 Fable 5.2、Haiku 5.5、Gemini 4 Hydrogen、Gemini 4 Carbon、Grok 4.7，Kimi K3 仍为",
+     "url": "https://beevr.ai/blog/ai-coding-agent-news-december-2026",
+     "source": "GitHub 11 月 13 日公告汇总｜2026-12-14 生效",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "AI Hulud 蠕虫专毒 Agent 配置：345 个仓库 44 分钟内被植入窃密程序",
+     "summary": "攻击者用窃取的 GitHub token 把约 7MB 的凭证窃取器及四种触发文件直接提交进受害者自己的仓库：Claude Code 与 Gemini CLI 的 SessionStart 钩子、Cursor 常开规则、VS Code 打开文件夹任务，提交信息与日期还伪装成上一次提交。12 月 7 日 44 分钟内命中 345 个仓库、39 个账号，12 月 10 日已逾 400 个仓库且仍在扩散；窃取目标包括 GitHub、云厂商、S",
+     "url": "https://aifrontierpost.com/articles/ai-hulud-worm-poisoned-agent-configs-385-repos/",
+     "source": "AIR Research Lab 12 月 10 日披露，后续报道｜2026-12-12",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "Meta 今日起在多数国家把第三方通用 AI 助手赶出 WhatsApp，欧洲、巴西、土耳其除外",
+     "summary": "个人 Agent Instinct 创始人称 Meta 自 12 月 14 日起限制个人助手使用 WhatsApp，美国、印度等多数国家停用，仅监管介入的欧洲、巴西、土耳其保留；法国 Twin 也被要求 2027 年 1 月 4 日前在同等范围外停服。Meta 回应称通用 AI 助手本就不允许使用 WhatsApp Business API，该规则 2026 年 1 月已生效；Meta 自家 Muse 不受影响。英国 CMA 已于 12",
+     "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html",
+     "source": "Notebookcheck｜2026-12-13",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "OpenAI 首款硬件推迟亮相：2026 年不发布，首秀改到 2027 年",
+     "summary": "OpenAI 向 Fortune 确认，不再计划在 2026 年首次展示其消费硬件，首秀推迟到 2027 年，未说明原因，也未给出新日期；该设备与前苹果设计主管 Jony Ive 合作开发，原本销售就定在 2027 年。产品形态官方从未公布，无屏音箱等说法均为媒体报道，未经证实。",
+     "url": "https://live.euronext.com/en/financial-news/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports",
+     "source": "Reuters 转述 Fortune｜2026-12-11",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "Anthropic 12 月 21 日进入纳斯达克 100，CoreWeave 同日被移除",
+     "summary": "Nasdaq 年度调整名单 12 月 11 日收盘后公布：Anthropic、通用汽车、希尔顿、金佰利、Medline 将于 12 月 21 日开盘前加入纳斯达克 100，CoreWeave、Alnylam、DexCom、Microchip、Old Dominion 被移除。Anthropic 11 月 19 日才上市，靠今年新增的快速纳入规则提前入选；指数基金须在 12 月 18 日收盘前完成调仓买入。",
+     "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00",
+     "source": "Barron's 转述 Nasdaq 公告｜2026-12-11 公布",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "mksglu/context-mode",
+     "summary": "免费本地插件，把工具输出挡在 coding agent 的上下文窗口之外，只让 agent 按需检索需要的那部分。 本地沙箱执行 + SQLite FTS5 检索、兼容 11 种 coding agent、零遥测、数据全留本地；另有独立的付费托管版 Gateway。",
+     "url": "https://github.com/mksglu/context-mode",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "heygen-com/hyperframes",
+     "summary": "解决了\"让 agent 做视频只能调用黑盒生成服务、改一帧要重跑一遍\"的问题；首次入榜单日 +1,514、总数突破 10 万 star，HTML 写视频、确定性渲染 MP4、Apache 2.0；适合做产品演示、教程与内容管线的开发者，值得亲自试一圈 CLI。",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "03",
+     "title": "stablyai/orca",
+     "summary": "用自己的 Claude Code / Codex 等订阅跑一支 bot 舰队的 agent IDE，可从 Slack 或手机遥控。 在 Slack、Linear、GitHub 里派活给 bot 并回收 PR；一个 agent 拆任务、多 worker 并行 worktree；远程服务器/SSH/云 VM 运行；手机 App 推送与接管。",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "abhinavxd/libredesk",
+     "summary": "单二进制自托管客服台，把邮件、在线聊天和 WhatsApp 收进一个共享收件箱，Intercom/Zendesk 的开源替代。 共享收件箱与团队分配、网站聊天组件、WhatsApp（经 Meta Cloud API）、多语言帮助中心、基于知识库的 AI 客服与 agent copilot、自动化与报表。",
+     "url": "https://github.com/abhinavxd/libredesk",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "AlexsJones/llmfit",
+     "summary": "一条命令查你的硬件能舒服地跑哪些开源大模型，按质量、速度、适配度与上下文打分推荐。 自动检测 CPU/内存/GPU/VRAM、覆盖 GGUF/AWQ/GPTQ/EXL2 等量化格式、交互式 TUI 与 Web 面板、REST API；新增集群模式（Kubernetes/Ray 规划）与本机实测 tok/s 回贡献。",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "NousResearch/hermes-agent",
+     "summary": "Nous Research 的自改进 AI agent，内置学习循环，用得越久越懂你。 自改进学习循环、长期记忆、面向个人与团队的 agent 运行时（MIT 协议）。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "hindsightai/hindsight",
+     "summary": "会学习的 agent 记忆系统：不只是回忆对话历史，而是从经验中提炼、越用越聪明。 retain / recall / reflect 三种记忆操作、心理模型与页面、MCP server 与多框架集成、Docker 一键起服务；MIT 协议，配套论文与公开基准。",
+     "url": "https://github.com/hindsightai/hindsight",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "magnitudedev/magnitude",
+     "summary": "开源本地推理引擎，把大模型摊到 GPU、内存与 SSD 上跑，普通 Mac 与 PC 也能跑大模型。 Rust 实现、模型分层卸载到 GPU/RAM/SSD、面向消费级硬件的本地推理。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "Niko1221/Strata",
+     "summary": "消费级硬件一键安装跑大模型：Windows / Linux / Mac 全平台，号称普通机器也能装下大参数模型。 一键安装、跨平台硬件支持、自研推理引擎、面向个人设备的本地大模型部署。",
+     "url": "https://github.com/Niko1221/Strata",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "tt-a1i/archify",
+     "summary": "把想法、计划或代码库变成可交互图表与一页纸答案的 agent skill。 10 种图表类型、架构诊断、PR 走读、生成可交互的一页纸说明。",
+     "url": "https://github.com/tt-a1i/archify",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "周增连续扩大、稳居周榜第一，agent 编排头条。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "182.9k",
+     "trend": "+20,076",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "magnitudedev/magnitude",
+     "summary": "周榜第二，本地推理增速样本。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "19.6k",
+     "trend": "+8,440",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "hindsightai/hindsight",
+     "summary": "会学习的 agent 记忆层，周增继续扩大。",
+     "url": "https://github.com/hindsightai/hindsight",
+     "stars": "73.3k",
+     "trend": "+8,313",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Niko1221/Strata",
+     "summary": "本地大模型一键安装，高位回落。",
+     "url": "https://github.com/Niko1221/Strata",
+     "stars": "63.5k",
+     "trend": "+7,858",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "tt-a1i/archify",
+     "summary": "交互式图表 agent skill，基本持平。",
+     "url": "https://github.com/tt-a1i/archify",
+     "stars": "110.3k",
+     "trend": "+5,274",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "langbot-app/LangBot",
+     "summary": "2022 年老项目回流继续，生产级多平台 IM 机器人平台。",
+     "url": "https://github.com/langbot-app/LangBot",
+     "stars": "24.8k",
+     "trend": "+5,089",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "mksglu/context-mode",
+     "summary": "日周双榜，给 coding agent 省上下文。",
+     "url": "https://github.com/mksglu/context-mode",
+     "stars": "40.3k",
+     "trend": "+4,998",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "13.9k",
+     "trend": "+4,770",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "RinDig/icm-architect",
+     "summary": "文件夹即 agent 架构；仓库自 2026-10-24 后未更新，热度与维护状态背离，需观察。",
+     "url": "https://github.com/RinDig/icm-architect",
+     "stars": "12.4k",
+     "trend": "+4,326",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "PurpleDoubleD/locally-uncensored",
+     "summary": "本地 AI 工作室（聊天/图片/视频/coding agent 一体），周增继续扩大。",
+     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+     "stars": "9.1k",
+     "trend": "+3,737",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "wrong-nebula/sculta",
+     "summary": "1.2 MB 纯 Rust 的 3D 建模引擎，专为 AI agent 设计，是无头 Blender 的独立替代。 B-rep 建模、CLI + MCP 接口、单文件小体积、让 agent 直接生成与修改 3D 模型。",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "tiann/iDroid",
+     "summary": "在 Android 应用内原生运行未修改的 iOS，打开一个 App 就进 iOS，免刷机免模拟。 Android 内原生运行 iOS 系统、C++ 实现、免 root 免模拟器。",
+     "url": "https://github.com/tiann/iDroid",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "gary23w/f-ck_data_brokers",
+     "summary": "单个 Python 文件、无依赖，在本地帮你向数据经纪商批量发送删除与退出请求。 覆盖近 900 家数据经纪商（README 自述）、本地运行、个人资料不出本机、免费开源；另有付费代办服务。",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "rokartur/rscode",
+     "summary": "用 Rust 在 GPUI 上重建的 VS Code 原生应用，不是 fork：仓库只放移植层，VS Code 本体是只读的发布标签检出。 工作台/编辑器/服务全 Rust、扩展在 VS Code 自有扩展宿主（Bun）上原样运行、扩展来自 Open VSX、支持 macOS/Linux/Windows。",
+     "url": "https://github.com/rokartur/rscode",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "nvdriver/nvdriver",
+     "summary": "净室重写的开源 Rust Linux 内核驱动，目标是完整替代 NVIDIA 闭源内核驱动。 兼容未修改的 NVIDIA 用户态（libcuda、nvidia-smi、PyTorch、llama.cpp 等）、覆盖 Maxwell 到 Blackwell/Rubin、x86_64 与 arm64、桌面 Wayland/X11 输出与 CUDA 计算。",
+     "url": "https://github.com/nvdriver/nvdriver",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。"
+    },
+    {
+     "title": "速览",
+     "text": "orca 单周 +20,076 继续稳居周榜第一、总数较昨日净增 3,250；magnitude（单周 +8,440）、hindsight（+8,313）、Strata（+7,858）紧随其后，agent 编排、记忆与本地推理三线并进。"
+    },
+    {
+     "title": "速览",
+     "text": "新项目 sculta 单日净增 2,693、总数达 26,157 star（创建 13 天），iDroid 净增 1,476 达 12,986 star（创建 6 天）；隐私工具 f-ck_data_brokers 单日净增 1,744，Rust 重写 VS Code 的 rscode 首次进入新项目榜。"
+    }
+   ],
+   "highlight": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。",
+   "date": "2026-12-15"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "WSJ 称 OpenAI",
+     "text": "WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。"
+    },
+    {
+     "title": "开发者侧三件事同日落地",
+     "text": "开发者侧三件事同日落地：GitHub Copilot 今日下线六款模型、Gemini 4 缓存写入明年 1 月起涨价 25%、AI Hulud 蠕虫专毒 Agent 配置文件。"
+    },
+    {
+     "title": "速览",
+     "text": "Meta 今日起在多数国家把第三方通用 AI 助手赶出 WhatsApp，自家 Muse 不受影响。"
+    }
+   ],
+   "highlight": "WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。",
+   "date": "2026-12-14"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。"
+  },
+  {
+   "title": "WSJ 称 OpenAI",
+   "text": "WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。"
+  }
+ ],
+ "intro": "context-mode 单日 +1,527、单周 +4,998 居日榜首（剔除成人内容聚合项目后），HeyGen 的开源 AI 视频编辑器 hyperframes 首次入榜即单日 +1,514、总数达 104,134 star。 WSJ 称 OpenAI 企业业务 11 月比内部目标低 42%，是今天最重要的一条：旗舰模型口碑直接传导到了收入。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-15",
+ "issue": "076",
+ "updatedAt": "00:32 更新"
+}
