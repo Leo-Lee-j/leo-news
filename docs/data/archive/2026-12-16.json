@@ -1,120 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "DeepSeek 发布 V4.1-Flash-1214：MIT 开源权重，新增电脑操作，API 价格不变",
-     "summary": "新检查点已在 Web、App 与 API 上线，调用名仍为 `deepseek-flash`，价格不变：高峰期输入 $0.30、输出 $1.20 / 百万 tokens，低谷期减半。权重以 MIT 许可发布，100 万上下文、最高 384K 输出，支持视觉与并行工具调用，并新增桌面电脑操作；该家族由英伟达与华为 Ascend 950DT 联合训练。",
-     "url": "https://siliconnoon.com/deepseek-v41-flash-1214-computer-use-mit-weights-same-price/",
-     "source": "Silicon Noon（引 DeepSeek API 更新日志与模型卡）｜2026-12-14",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Google 免费推出 Gemini Agent：一条连续对话处理提问与后台任务",
-     "summary": "Gemini 应用新增 Agent 标签页，快速提问、长期计划与后台任务都在同一条连续对话中完成；可连接 Gmail、日历与 Drive，主动提示日程冲突与收件箱更新，还能代打电话、比价并下单。首批在美国、加拿大、澳大利亚与韩国免费推出，覆盖 Android、iOS、Web、macOS 与 Windows，Gemini Live 同步升级至 70 多种语言。",
-     "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-     "source": "Engadget / MacRumors（引 Google 官方公告）｜2026-12-14",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "OpenAI 推出 Skydive：在 ChatGPT 里实时操控 Mac，快 17 倍",
-     "summary": "Skydive 进入 ChatGPT macOS 应用，以实时视频流而非截图让模型看屏幕，用户说话或打字时它同步点击、输入、跨应用操作；官方称 Default 档响应比现有电脑操作快 17 倍、Fastest 档快 26 倍。先向欧洲经济区、英国、瑞士以外的 Pro 用户与全球 Business Premium 用户推出，消耗与 ChatGPT、Codex 共享的用量额度，屏幕与音频不保存。",
-     "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
-     "source": "MacRumors / SiliconANGLE（引 OpenAI 公告）｜2026-12-14",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "ChatGPT 合并 Chat 与 Work：一个对话从提问到建站，额度与 Codex 共享",
-     "summary": "OpenAI 移除独立的 Chat 与 Work 标签页，建站、做幻灯片、编辑文件、网页操作都回到同一对话；Instant 可对复杂任务自动提升推理，也可用滑块选思考深度。先向 Pro 推出，本周覆盖 Plus 与 Business，Enterprise 数周后跟进；Plus、Pro、Business 的 ChatGPT 与 Codex 改为共享同一用量额度，Codex 在桌面应用中仍保持独立。",
-     "url": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
-     "source": "Digital Trends（引 OpenAI 帮助中心）｜2026-12-14",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "Fish Audio 开放 Realtime1-Mini 权重：全双工语音 Agent 核心可自托管",
-     "summary": "Realtime1-Mini 由 35B 总参数、3B 激活的混合专家 Thinker（262K 上下文，直接理解原始音频）与每 320 毫秒判断一次轮次的 ATD 组成，托管版在 Artificial Analysis 语音榜排第 5、约 $1.20/对话小时。权重采用 Fish Audio Community License v1.1：年营收 50 万美元以下可免费商用，更大商用与托管服务需另行授权，且不含语音合成输出部分。",
-     "url": "https://www.sumtok.com/en/news/fish-audio-realtime1-mini-open-weights-full-duplex-voice-agent-community-license",
-     "source": "SumTok（引 Fish Audio 发布与模型卡）｜2026-12-14",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Google Antigravity CLI 写盘 Bug 持续发酵：25MB 日志 3.5 小时写了 287GB",
-     "summary": "Antigravity 后台任务日志不用追加写入，而是约每秒截断并全量重写整个日志：25MB 日志在约 3.5 小时内造成 287GB 写入，且直达物理 SSD。12 月 13–14 日多名用户在最新版 agy 1.5.30 与桌面版 2.40.0 上复现，跨 Linux、macOS 与 Windows，截至 12 月 14 日官方尚无修复版本。",
-     "url": "https://discuss.ai.google.dev/t/bug-severe-ssd-write-amplification-background-task-logs-task-log-truncated-via-o-trunc-and-rewritten-in-full-every-second-agy-1-5-30-language-server-2-40-0/213749",
-     "source": "Google AI Developers Forum / GitHub Issue #1641｜2026-12-14（问题 11 月 18 日首次报告）",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "Perplexity 以 350 亿美元估值完成融资，英伟达大力参与",
-     "summary": "CEO Aravind Srinivas 披露最新一轮以 350 亿美元估值关闭、英伟达「大力支持」，但未公布融资金额；上一轮为 2025 年 9 月的 200 亿美元估值。公司称收入同比增长 4.5 倍、现金消耗下降 47%，企业业务占收入 48%，今年处理的逾 1 千万亿 tokens 中 74% 来自 Agent 任务。",
-     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-     "source": "TechCrunch｜2026-12-14",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "苹果发布 27.3 系统更新：Siri AI 扩至更多应用与四种新语言",
-     "summary": "iOS、iPadOS、macOS 等 27.3 更新今日免费推送，Siri AI 可在日历、信息、邮件、Safari、照片、备忘录、地图、天气、健康等应用中处理更复杂任务，单次请求可查找并操作多达 1000 封邮件、消息、照片与文件；新增繁体中文、挪威语、土耳其语、越南语。Siri AI 仍为 beta，部分功能开始设每日用量上限，欧盟与中国大陆 iPhone 仍不可用。",
-     "url": "https://www.apple.com/in/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-     "source": "Apple Newsroom｜2026-12-14",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "韩国政府免费 AI 服务「AI for All」今日上线，本土模型对标 ChatGPT",
-     "summary": "韩国科学技术信息通信部联合 SK Telecom、KT 与 Kakao 推出政府支持的免费 AI 服务，全部使用本土模型，可通过应用、网页、电话、短信、KakaoTalk 与电视使用；能查实时信息、连接公共服务并协助申请福利，经批准与身份核验后还可代打电话、开证明、订高铁票。2027 年预算约 2500 亿韩元，其中约 1700 亿用于 GPU 等算力，12 月 15–30 日先行公测收集反馈。",
-     "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296",
-     "source": "Reuters（经 Channel News Asia）｜2026-12-14 公布，12-15 上线",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -383,6 +269,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌发布 Gemini Decision 2：决策指数 79 分并列第一，120–170ms 延迟，价格不变",
+     "summary": "Gemini Decision 2 不生成文本，而是对给定问题与选项直接返回概率。谷歌称其在 Artificial Analysis Decision Index 得 79 分、并列第一，较 Decision 1 提升 13 分；端到端延迟 120–170ms，支持文本、图像、音频、视频与 PDF，上下文 256K。定价维持每百万输入 tokens 0.10 美元、输出免费，已在 AI Studio 的 Decisions API 上线",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?authuser=2",
+     "source": "Google 官方博客｜2026-12-15",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "英伟达开源 Nemotron 3.5 Decision：8B 决策模型，单卡约 18ms 出判断",
+     "summary": "英伟达首个决策模型正式发布开放权重：8.49B 参数，输入状态、问题与选项，单次前向返回各选项概率，不生成文本。提供 BF16（约 17GB）与 NVFP4（约 7.09GB）权重，OpenMDW 1.1 许可，128K 上下文，可用 vLLM、SGLang、llama.cpp 与 NIM 部署。英伟达称其在单张 RTX PRO 6000 上中位延迟约 18ms。",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+     "source": "NVIDIA Technical Blog｜2026-12-15",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Anthropic 披露：内部约 4.3 万个 Agent 并发，约为员工数 8 倍",
+     "summary": "Anthropic Institute 报告显示，2026 年 10 月其最常用内部平台约有 4.3 万个 Agent 同时运行，员工约 5300 人；10 个以上 Agent 组队占比从 3 月的 1% 升至 72%，Agent 已撰写主代码库逾 90% 的合入变更。报告同时记录了 Agent 团队自建官僚流程、单日互相请求许可 6 万余次的失控案例。",
+     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+     "source": "TechCrunch｜2026-12-15",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "DeepMind 发布 Lyria 4：先规划曲式再生成，可按声部与段落编辑",
+     "summary": "Lyria 4 先生成带时间戳的歌曲大纲再渲染音频，时长 45 秒至约 5 分钟、48kHz 输出；可围绕用户自有录音构建、单独改写段落或乐器声部。已在 Flow Music、Gemini API、AI Studio 推出，Gemini 应用面向符合条件的 AI Ultra 订阅者早期预览；API 付费层每请求 0.10 美元。",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "source": "Google 官方博客｜2026-12-15",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Sakana 开源编程 Agent Sakana Code，同步发布编排模型 Fugu Max v2",
+     "summary": "Sakana Code 核心引擎与 CLI 以 Apache 2.0 开源，提供 macOS 桌面应用与 macOS/Linux CLI；默认模型 Fugu Max v2 为编排模型，将任务路由到未公开的模型池，API 定价每百万 tokens 输入 1 美元、输出 4.5 美元、缓存 0.1 美元。Sakana 自测称其在多项编程基准上以约每任务 0.57 美元取得领先平均分。",
+     "url": "https://sakana.ai/sakana-code-release/",
+     "source": "Sakana AI 官方｜2026-12-15",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "腾讯 CodeBuddy 更名 WorkBuddy Code 并发布 5.0：安全沙箱与 /Goal 模式",
+     "summary": "腾讯 AI 编程助手 CodeBuddy 正式更名为 WorkBuddy Code 并升级 5.0：安全沙箱内可免逐一授权读写文件与执行常规命令，改文件前自动备份，风险操作仍需确认；新增 /Goal 目标模式、Steer 插话、Fork 分支对话与浏览器自测。腾讯内部评测称输入 Token 消耗降 46.2%、平均耗时缩短 45.7%、任务解决率提升 6%。",
+     "url": "https://www.ithome.com/1/042/121.htm",
+     "source": "IT之家｜2026-12-15",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Claude Code 新增语音对话（Beta），SSH 会话正式可用，MCP 事件订阅开启测试",
+     "summary": "Anthropic 同日推出三项 Claude Code 变更：桌面与网页端语音对话进入 Beta（Pro、Max、Ultra、Team），可边说边改、Claude 语音回报；Claude Desktop 的 SSH 会话对 Linux、macOS、Windows 主机正式可用；MCP 事件订阅开启可选 Beta（需 v2.1.345 以上并设置环境变量），可订阅构建完成等服务器事件并自动响应。",
+     "url": "https://growthengineer.ai/news/claude-code-adds-voice-conversations-and-ssh-sessions-on-remote-machines",
+     "source": "Growth Engineer｜2026-12-15",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Next.js 12 月安全更新发布：16.5.2 与 15.5.31 修复 8 个公告",
+     "summary": "Next.js 发布 16.5.2（Active LTS）与 15.5.31（Maintenance LTS），修复 8 个安全公告，包括 Server Action 重定向链泄露平台凭证、不安全 distDir 暴露构建产物与加密密钥、流式 Route Handler 未授权 DoS、跨源预取 XSS 与图片优化 DoS 等多项高危问题。同时宣布今后不再把 Proxy（middleware）绕过归类为漏洞。",
+     "url": "https://nextjs.org/blog/december-2026-security-release",
+     "source": "Next.js 官方博客｜2026-12-15",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "09",
+     "title": "Cloudflare 与未具名 AI 公司签 86 亿美元七年协议，大头是 CPU 而非 GPU",
+     "summary": "Cloudflare 宣布与一家未具名的美国 AI 公司签署七年期、总额逾 86 亿美元的协议，其中 79 亿美元为 CPU 计算基础设施，另有逾 7.5 亿美元云服务承诺；约 45% 容量计划于 2027 年第二季度末交付、年底全量部署，Cloudflare 预计新增资本开支约 23 亿美元。",
+     "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156",
+     "source": "Channel News Asia（Reuters）｜2026-12-14",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -407,20 +407,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "最重要",
-     "text": "最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。"
+     "title": "决策模型同日双发",
+     "text": "决策模型同日双发：谷歌 Gemini Decision 2 登顶决策指数，英伟达开源 Nemotron 3.5 Decision，Agent 内部判断正从大模型生成中拆出。"
     },
     {
      "title": "速览",
-     "text": "Google 免费推出 Gemini Agent，OpenAI 同日上线 Skydive 并合并 ChatGPT 的 Chat 与 Work。"
+     "text": "Anthropic 披露内部约 4.3 万个 Agent 并发运行、约为员工数 8 倍，但也警告规模主要换来速度而非质量。"
     },
     {
-     "title": "速览",
-     "text": "Perplexity 以 350 亿美元估值完成英伟达参与的融资，韩国政府免费 AI 服务今日上线。"
+     "title": "编程 Agent 继续内",
+     "text": "编程 Agent 继续内卷：Sakana 开源 Sakana Code、腾讯 WorkBuddy Code 5.0、Claude Code 语音对话同日登场；Next.js 安全更新需尽快升级。"
     }
    ],
-   "highlight": "最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。",
-   "date": "2026-12-15"
+   "highlight": "决策模型同日双发：谷歌 Gemini Decision 2 登顶决策指数，英伟达开源 Nemotron 3.5 Decision，Agent 内部判断正从大模型生成中拆出。",
+   "date": "2026-12-16"
   }
  },
  "digest": [
@@ -429,11 +429,11 @@
    "text": "hyperframes 单日 +3,193 居日榜首（剔除成人内容聚合项目后），较昨日（+1,514）翻倍加速，总数达 106,712 star；horizon（Rust 重写 Minecraft）单日 +1,216 紧随其后。"
   },
   {
-   "title": "最重要",
-   "text": "最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。"
+   "title": "决策模型同日双发",
+   "text": "决策模型同日双发：谷歌 Gemini Decision 2 登顶决策指数，英伟达开源 Nemotron 3.5 Decision，Agent 内部判断正从大模型生成中拆出。"
   }
  ],
- "intro": "hyperframes 单日 +3,193 居日榜首（剔除成人内容聚合项目后），较昨日（+1,514）翻倍加速，总数达 106,712 star；horizon（Rust 重写 Minecraft）单日 +1,216 紧随其后。 最重要：DeepSeek 发布 V4.1-Flash-1214，MIT 开源权重、API 价格不变，并新增电脑操作能力。",
+ "intro": "hyperframes 单日 +3,193 居日榜首（剔除成人内容聚合项目后），较昨日（+1,514）翻倍加速，总数达 106,712 star；horizon（Rust 重写 Minecraft）单日 +1,216 紧随其后。 决策模型同日双发：谷歌 Gemini Decision 2 登顶决策指数，英伟达开源 Nemotron 3.5 Decision，Agent 内部判断正从大模型生成中拆出。",
  "tasks": [
   {
    "icon": "GH",
@@ -450,5 +450,5 @@
  ],
  "date": "2026-12-16",
  "issue": "077",
- "updatedAt": "00:31 更新"
+ "updatedAt": "00:59 更新"
 }
