@@ -1,283 +1,6 @@
 {
  "sections": [
   {
-   "id": "github-hot",
-   "title": "GitHub 今日热门",
-   "shortTitle": "GitHub 热榜",
-   "description": "综合热度、活跃度与实用价值排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "heygen-com/hyperframes",
-     "summary": "解决了\"桌面 agent 只能看演示、不能真干活\"的问题；创建 2 天达 18,301 star、单日净增约 11,710，语音+屏幕、模型自选、MIT；适合有 Apple Silicon Mac 的人亲自体验，是今天最该动手试的一个。",
-     "url": "https://github.com/heygen-com/hyperframes",
-     "trend": "+2,118",
-     "tags": [
-      "强烈推荐"
-     ],
-     "featured": true
-    },
-    {
-     "rank": "02",
-     "title": "mattpocock/skills",
-     "summary": "TypeScript 名师 Matt Pocock 公开的个人 .agents 目录，一套给真实工程师用的 agent skills。 开箱即用的 skills 合集；来自作者日常工作流而非演示工程；Shell 为主、易改。",
-     "url": "https://github.com/mattpocock/skills",
-     "trend": "+1,313",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "horizon-rust/horizon",
-     "summary": "用 Rust 重写的 Minecraft 26.3。 原生 Rust 引擎重建体素世界；面向性能与可扩展性；持续跟进新版游戏内容。",
-     "url": "https://github.com/horizon-rust/horizon",
-     "trend": "+1,040",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "danieldaeschle/rusty-teams",
-     "summary": "快速、原生的 Microsoft Teams 聊天客户端，Rust 实现。 原生渲染替代 Electron 臃肿客户端；企业租户登录即用；MIT 协议。",
-     "url": "https://github.com/danieldaeschle/rusty-teams",
-     "trend": "+825",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "openai/plugins",
-     "summary": "OpenAI 官方维护的 Codex 插件示例合集，含插件规范与默认 marketplace。 每个插件含 `.codex-plugin/plugin.json` 清单，可选 skills、MCP、agents、hooks；富示例含 Figma、Notion、iOS/macOS/Web 构建、Expo、Netlify、Remotion 等；API key 用户有独立 marketplace。",
-     "url": "https://github.com/openai/plugins",
-     "trend": "+620",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Zaneris/passenger",
-     "summary": "开源跨平台 C#/.NET IDE（Avalonia 构建），自带调试器、Hot Reload、性能分析与 MCP server。 Roslyn 驱动编辑器；可「回退到任意断点之前」的调试与逐行值查看；CPU/内存 profiler、XAML 工具、数据库查询编辑；coding agent 可通过 MCP 使用全部能力。",
-     "url": "https://github.com/Zaneris/passenger",
-     "trend": "+523",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "shanraisshan/claude-code-best-practice",
-     "summary": "Claude Code 最佳实践合集，主张从 vibe coding 进阶到 agentic engineering。 按 Agents / Commands / Skills 分类整理实践；附实现示例与编排工作流；持续跟随 Claude Code 版本更新。",
-     "url": "https://github.com/shanraisshan/claude-code-best-practice",
-     "trend": "+753",
-     "tags": [
-      "了解即可"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "stablyai/orca",
-     "summary": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支 bot 舰队的 agent 编排平台，覆盖桌面、移动与远程运行时。 多 agent 并行编排；自带订阅、不绑单一厂商；远程 runtime 支持。",
-     "url": "https://github.com/stablyai/orca",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "mksglu/context-mode",
-     "summary": "本地插件，把工具输出挡在 coding agent 的上下文窗口之外，靠沙箱 + SQLite FTS5 检索按需取回。 宣称上下文占用减少 99%；兼容 Claude Code、Codex、Pi、OpenCode、Gemini CLI、Copilot CLI 等 10+ agent；零遥测。",
-     "url": "https://github.com/mksglu/context-mode",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "hindsightai/hindsight",
-     "summary": "会学习的 agent 记忆层，让 agent 从过往交互中积累经验而非每次从零开始。 长期记忆的写入与召回；面向多 agent 场景；MIT 协议。",
-     "url": "https://github.com/hindsightai/hindsight",
-     "tags": [
-      "值得关注"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-rising",
-   "title": "Star 增长最快",
-   "shortTitle": "增长最快",
-   "description": "按实际 Star 增量排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "stablyai/orca",
-     "summary": "周增基本持平但仍断层领先，agent 编排头条。",
-     "url": "https://github.com/stablyai/orca",
-     "stars": "188.8k",
-     "trend": "+19,863",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "hindsightai/hindsight",
-     "summary": "会学习的 agent 记忆层，周增较昨日（+8,856）回落但仍居前列。",
-     "url": "https://github.com/hindsightai/hindsight",
-     "stars": "74.0k",
-     "trend": "+7,890",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "BitterSecurity/Decepticon",
-     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
-     "url": "https://github.com/BitterSecurity/Decepticon",
-     "stars": "17.9k",
-     "trend": "+7,756",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "DietrichGebert/ponytail",
-     "summary": "\"少写代码\"的 agent 行为插件，周增继续扩大。",
-     "url": "https://github.com/DietrichGebert/ponytail",
-     "stars": "214.7k",
-     "trend": "+7,014",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "magnitudedev/magnitude",
-     "summary": "把模型摊到 GPU/内存/SSD 的本地推理引擎，普通 Mac/PC 也能跑。",
-     "url": "https://github.com/magnitudedev/magnitude",
-     "stars": "21.2k",
-     "trend": "+6,972",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "mksglu/context-mode",
-     "summary": "给 coding agent 省上下文，周增扩大中。",
-     "url": "https://github.com/mksglu/context-mode",
-     "stars": "41.8k",
-     "trend": "+6,499",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "langbot-app/LangBot",
-     "summary": "2022 年老项目回流持续，生产级多平台 IM 机器人平台。",
-     "url": "https://github.com/langbot-app/LangBot",
-     "stars": "25.3k",
-     "trend": "+5,035",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "NousResearch/hermes-agent",
-     "summary": "\"与你一起成长\"的 agent，周增较昨日（+3,788）回升。",
-     "url": "https://github.com/NousResearch/hermes-agent",
-     "stars": "273.6k",
-     "trend": "+4,237",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "PurpleDoubleD/locally-uncensored",
-     "summary": "本地 AI 工作室（聊天/图片/视频/coding agent 一体），无 Docker 无云端。",
-     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-     "stars": "9.6k",
-     "trend": "+3,813",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "koala73/worldmonitor",
-     "summary": "开源实时全球情报仪表盘，附 REST API 与 MCP server。",
-     "url": "https://github.com/koala73/worldmonitor",
-     "stars": "95.2k",
-     "trend": "+3,507",
-     "tags": [
-      "高增长"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-new",
-   "title": "值得关注的新项目",
-   "shortTitle": "新项目",
-   "description": "近期创建、增长迅速的有潜力项目",
-   "items": [
-    {
-     "rank": "01",
-     "title": "walidboulanouar/freefall",
-     "summary": "macOS 语音+屏幕 agent，你说话、它点鼠标，自称 OpenAI Skydive 的开源替代。 边说边执行，快决策模型做即时判断、大模型只做规划；兼容 OpenAI、Anthropic、Gemini、OpenRouter 与本地模型；MIT 协议。",
-     "url": "https://github.com/walidboulanouar/freefall",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "wrong-nebula/sculta",
-     "summary": "1.2 MB 纯 Rust 3D 建模引擎，专为 AI agent 设计，是无头 Blender 的独立替代。 B-rep 建模；CLI + MCP server 双接口；体积小、启动快，适合 agent 流水线调用。",
-     "url": "https://github.com/wrong-nebula/sculta",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "LewisOrton/tailremote",
-     "summary": "极速远程桌面：0.5 MB 原生 host，走 Tailscale 与局域网，宣称超低延迟 120fps。 macOS / Windows / Omarchy 原生小体积 host；基于 Tailscale 组网、无需公网暴露；AGPL-3.0。",
-     "url": "https://github.com/LewisOrton/tailremote",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "rokartur/rscode",
-     "summary": "用 Rust + GPUI 原生重建的 Visual Studio Code。 原生渲染、内存占用远低于 Electron 版；扩展原样运行；持续高频更新。",
-     "url": "https://github.com/rokartur/rscode",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "nvdriver/nvdriver",
-     "summary": "纯净室实现的 Rust Linux 内核驱动，支持 NVIDIA Maxwell 到 Blackwell 显卡。 兼容官方 580/620 版 CUDA、NVML、Vulkan 与 DRM/KMS；MIT 协议。",
-     "url": "https://github.com/nvdriver/nvdriver",
-     "tags": [
-      "了解即可"
-     ]
-    }
-   ]
-  },
-  {
    "id": "tech-ai",
    "title": "AI 与大模型",
    "shortTitle": "AI 大模型",
@@ -400,26 +123,303 @@
      ]
     }
    ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "mattpocock/skills",
+     "summary": "TypeScript 名师 Matt Pocock 公开的个人 .agents 目录，一套给真实工程师用的 agent skills。 开箱即用的 skills 合集；来自作者日常工作流而非演示工程；Shell 为主、易改。",
+     "url": "https://github.com/mattpocock/skills",
+     "trend": "+1,347",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "openai/plugins",
+     "summary": "解决了\"Codex 插件怎么写、怎么分发没有官方范式\"的问题；单日 +1,248（较昨日翻倍）、单周 +2,209，官方示例含 Figma/Notion/构建类插件与 marketplace 规范；适合做 agent 扩展的开发者，值得纳入工具链参考。",
+     "url": "https://github.com/openai/plugins",
+     "trend": "+1,248",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "03",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 最佳实践合集，主张从 vibe coding 进阶到 agentic engineering。 按 Agents / Commands / Skills 分类整理实践；附实现示例与编排工作流；持续跟随 Claude Code 版本更新。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "trend": "+1,265",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "obra/superpowers",
+     "summary": "一套 agentic skills 框架与软件开发方法论，主张让 agent 按工程纪律干活。 skills 框架加开发方法论打包；Shell 为主、易于改装；面向主流 coding agent。",
+     "url": "https://github.com/obra/superpowers",
+     "trend": "+571",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "danieldaeschle/rusty-teams",
+     "summary": "快速、原生的 Microsoft Teams 聊天客户端，Rust 实现。 原生渲染替代 Electron 臃肿客户端；企业租户登录即用；MIT 协议。",
+     "url": "https://github.com/danieldaeschle/rusty-teams",
+     "trend": "+670",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Zaneris/passenger",
+     "summary": "开源跨平台 C#/.NET IDE（Avalonia 构建），自带调试器、Hot Reload、性能分析与 MCP server。 Roslyn 驱动编辑器；可「回退到任意断点之前」的调试与逐行值查看；CPU/内存 profiler、XAML 工具、数据库查询编辑；coding agent 可通过 MCP 使用全部能力。",
+     "url": "https://github.com/Zaneris/passenger",
+     "trend": "+386",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "jesdga95/basalt",
+     "summary": "专为 NVIDIA Blackwell 优化的本地大模型推理引擎，装不进显存的 MoE 专家权重放系统内存。 支持 Qwen、DeepSeek、Gemma、GLM 等多款模型（README 已核实）；Linux/Windows x64 与 DGX Spark 等 Arm64 设备；服务端兼容 OpenAI 与 Anthropic API。",
+     "url": "https://github.com/jesdga95/basalt",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "MiniMax-AI/minimax-code",
+     "summary": "MiniMax 开源的 agentic coding harness 与本地运行时，含终端 TUI、无头 CLI 与多语言 SDK。 TypeScript 与 Python SDK、ACP server；Bunny 多工作线协调器（预览）；附技术报告（README 已核实）。",
+     "url": "https://github.com/MiniMax-AI/minimax-code",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "google-gemini/gemini-skills",
+     "summary": "Google 官方的 Gemini API skills 库，补上模型训练截止后 SDK 与最佳实践的知识缺口。 gemini-api-dev 等 skills 按场景拆分（README 已核实）；官方评测称加入后生成正确 API 代码的比例显著提升；遵循 Agent Skills 开放标准。",
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "trend": "+265",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "DietrichGebert/ponytail",
+     "summary": "让 AI agent 像最懒的资深开发者一样思考的插件：最好的代码是不用写的代码。 约束 agent 优先复用、少写新代码；轻量插件形态；面向主流 coding agent。",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "19.2k",
+     "trend": "+8,324",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "DietrichGebert/ponytail",
+     "summary": "\"少写代码\"的 agent 行为插件，周增继续扩大、升至前列。",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "stars": "215.4k",
+     "trend": "+7,133",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "mksglu/context-mode",
+     "summary": "给 coding agent 省上下文，周增基本持平。",
+     "url": "https://github.com/mksglu/context-mode",
+     "stars": "42.1k",
+     "trend": "+6,461",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "hindsightai/hindsight",
+     "summary": "会学习的 agent 记忆层，周增较昨日（+7,890）回落。",
+     "url": "https://github.com/hindsightai/hindsight",
+     "stars": "74.5k",
+     "trend": "+6,103",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "magnitudedev/magnitude",
+     "summary": "把模型摊到 GPU/内存/SSD 的本地推理引擎，周增回落但仍居前列。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "21.8k",
+     "trend": "+5,835",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "langbot-app/LangBot",
+     "summary": "2022 年老项目回流持续，生产级多平台 IM 机器人平台。",
+     "url": "https://github.com/langbot-app/LangBot",
+     "stars": "25.6k",
+     "trend": "+4,378",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "NousResearch/hermes-agent",
+     "summary": "\"与你一起成长\"的 agent，周增基本持平。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "stars": "273.9k",
+     "trend": "+4,257",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "koala73/worldmonitor",
+     "summary": "开源实时全球情报仪表盘，附 REST API 与 MCP server。",
+     "url": "https://github.com/koala73/worldmonitor",
+     "stars": "95.4k",
+     "trend": "+3,418",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "jesdga95/basalt",
+     "summary": "Blackwell 本地推理引擎，周榜新面孔。",
+     "url": "https://github.com/jesdga95/basalt",
+     "stars": "8.0k",
+     "trend": "+2,461",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，日周双榜加速。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "72.5k",
+     "trend": "+2,256",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "walidboulanouar/freefall",
+     "summary": "语音+屏幕 agent，你说话、它点鼠标，自称 OpenAI Skydive 的开源替代。 边说边执行，快决策模型做即时判断、大模型只做规划；兼容 OpenAI、Anthropic、Gemini、OpenRouter 与本地模型；MIT 协议，Windows/Linux 预览中（README 已核实）。",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "wrong-nebula/sculta",
+     "summary": "1.2 MB 纯 Rust 3D 建模引擎，专为 AI agent 设计，是无头 Blender 的独立替代。 B-rep 建模；CLI + MCP server 双接口；体积小、启动快，适合 agent 流水线调用。",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "tiann/iDroid",
+     "summary": "「打开一个 app，你就在 iOS 里」——在其他平台上运行 iOS 应用的项目。 以应用为单位的 iOS 兼容运行；C++ 实现；仓库保持高频更新。",
+     "url": "https://github.com/tiann/iDroid",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "LewisOrton/tailremote",
+     "summary": "极速远程桌面：0.5 MB 原生 host，走 Tailscale 与局域网，宣称超低延迟。 macOS / Windows / Omarchy 原生小体积 host；基于 Tailscale 组网、无需公网暴露；AGPL-3.0。",
+     "url": "https://github.com/LewisOrton/tailremote",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "HKUDS/Game-Anything",
+     "summary": "把任何想学的东西变成互动游戏，用 AI 做「寓教于乐」。 一条 npx 命令初始化（README 已核实）；MIT 协议；背后是 AGX agent 原生学习游戏平台。",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
   "github": {
    "digest": [
     {
-     "title": "速览",
-     "text": "freefall 创建仅 2 天冲到 18,301 star，单日净增约 11,710（昨日报告 6,591），是今天最大的变量；macOS 语音+屏幕 agent 的赛道被瞬间点燃。"
+     "title": "skills 生态全面霸",
+     "text": "skills 生态全面霸榜：mattpocock/skills 单日 +1,347、shanraisshan/claude-code-best-practice 单日 +1,265、openai/plugins 单日 +1,248（较昨日 +620 翻倍），官方与个人 skills 同步加速。"
     },
     {
      "title": "速览",
-     "text": "hyperframes 单日 +2,118 仍居日榜前列（剔除进攻性安全与成人内容项目后），总数 108,550；mattpocock/skills 单日 +1,313、总数 349,584，agent skills 合集继续霸榜。"
+     "text": "freefall 创建 3 天冲到 25,821 star（较昨日报告 18,301 净增约 7,520），桌面语音 agent 的热度还没见顶；sculta 以 31,278 star 稳居近 30 天新项目第一。"
     },
     {
-     "title": "速览",
-     "text": "orca 单周 +19,863 稳居周榜第一、总数 188,813；hindsight（+7,890）、ponytail（+7,014）、magnitude（+6,972）与 context-mode（+6,499）构成第二梯队，agent 记忆、行为约束与本地推理三线并进。"
+     "title": "周榜第二梯队换位",
+     "text": "周榜第二梯队换位：ponytail 单周 +7,133 升至（剔除进攻性安全与成人内容项目后）第一，context-mode（+6,461）、hindsight（+6,103）、magnitude（+5,835）紧随，agent 行为约束、上下文与记忆三线并进。"
     }
    ],
-   "highlight": "freefall 创建仅 2 天冲到 18,301 star，单日净增约 11,710（昨日报告 6,591），是今天最大的变量；macOS 语音+屏幕 agent 的赛道被瞬间点燃。",
-   "date": "2026-12-17"
+   "highlight": "skills 生态全面霸榜：mattpocock/skills 单日 +1,347、shanraisshan/claude-code-best-practice 单日 +1,265、openai/plugins 单日 +1,248（较昨日 +620 翻倍），官方与个人 skills 同步加速。",
+   "date": "2026-12-18"
   },
   "tech-news": {
    "digest": [
@@ -442,15 +442,15 @@
  },
  "digest": [
   {
-   "title": "速览",
-   "text": "freefall 创建仅 2 天冲到 18,301 star，单日净增约 11,710（昨日报告 6,591），是今天最大的变量；macOS 语音+屏幕 agent 的赛道被瞬间点燃。"
+   "title": "skills 生态全面霸",
+   "text": "skills 生态全面霸榜：mattpocock/skills 单日 +1,347、shanraisshan/claude-code-best-practice 单日 +1,265、openai/plugins 单日 +1,248（较昨日 +620 翻倍），官方与个人 skills 同步加速。"
   },
   {
    "title": "速览",
    "text": "美国五州起诉中美 AI 巨头，要求法院叫停未经独立安全监督的高风险模型开发与发布，为今日最重要一条。"
   }
  ],
- "intro": "freefall 创建仅 2 天冲到 18,301 star，单日净增约 11,710（昨日报告 6,591），是今天最大的变量；macOS 语音+屏幕 agent 的赛道被瞬间点燃。 美国五州起诉中美 AI 巨头，要求法院叫停未经独立安全监督的高风险模型开发与发布，为今日最重要一条。",
+ "intro": "skills 生态全面霸榜：mattpocock/skills 单日 +1,347、shanraisshan/claude-code-best-practice 单日 +1,265、openai/plugins 单日 +1,248（较昨日 +620 翻倍），官方与个人 skills 同步加速。 美国五州起诉中美 AI 巨头，要求法院叫停未经独立安全监督的高风险模型开发与发布，为今日最重要一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -465,7 +465,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-17",
- "issue": "078",
- "updatedAt": "00:59 更新"
+ "date": "2026-12-18",
+ "issue": "079",
+ "updatedAt": "00:32 更新"
 }
