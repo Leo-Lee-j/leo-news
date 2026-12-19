@@ -1,0 +1,460 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Mistral 发布 Mistral 5 Nano 与 Flash：开放权重预览，Nano 单卡可跑",
+     "summary": "两款 MoE 预览模型同日开放权重：Nano 95.2B 总参数、6.7B 激活，单张 H100/H200 可跑；Flash 422.1B 总参数、24.1B 激活，100 万上下文。API 价 Flash 输入 $0.21、输出 $0.60/百万 tokens，Nano 为其一半；权重在 Hugging Face，采用修改版 MIT 许可（MaaS 与年营收超 10 亿美元者需另行授权）。",
+     "url": "https://techpastweek.com/blog/mistral-5-nano-flash-nemochonk-open-weights-nvidia",
+     "source": "Mistral 官方公告（经媒体汇总）｜2026-12-17",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Anthropic 推出 Claude Conjectures：数百条生物学猜想开放目录，最高 1 亿美元资助验证",
+     "summary": "Claude Agent 群扫描公开基因组与蛋白质结构数据，Anthropic 筛选出数百条未经实验确认的生物学「猜想」开放成目录，涵盖非常规遗传密码、天然基因编辑工具、被忽视的人脑基因等。学术与非营利项目获批后可得 12 万美元现金加 10 万美元 Claude 额度，2027 年 1 月起评审。",
+     "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+     "source": "Reuters / Nature｜2026-12-17",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Meta 发布 Muse Video 2 与 Muse Image 2：30 秒带声视频进驻旗下应用与 API",
+     "summary": "Muse Video 2 可生成最长 30 秒、音画同步的视频片段，Image 2 提升图像生成与编辑的真实感和一致性；两者进入 Muse、Instagram、WhatsApp、Messenger 与 Meta Model API。API 价据开发者文档为视频 $0.08/秒、图像 $0.01/张，生成内容带 Content Seal 隐形水印。",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/",
+     "source": "Meta 官方｜2026-12-16 发布、12-17 扩散报道",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "OpenCode v2.6.0 发布：桌面端弃 Electron，改用 Rust 原生运行时 Rune",
+     "summary": "开源编程 Agent OpenCode 的桌面端与内嵌 Web UI 从 Electron/SolidJS 迁至 Rust 的 Rune 运行时，启动不再加载 Chromium；官方称最高快 100 倍、安装包最多缩小 40%、UI 内存低至 40–90MB，并自动迁移 v2.5.1 配置。代价是旧 GUI 插件需迁移到新 Psychoscript 插件格式。",
+     "url": "https://opencode.ai/changelog?area=core,desktop,extensions",
+     "source": "OpenCode 官方 Changelog｜2026-12-17",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Anthropic 与 Arm 扩展 Model Hardware Standard：Agent 从实验室仪器走向设备集群",
+     "summary": "Arm 将 Device Connect 技术贡献给 Anthropic 与 HHMI Janelia 的 Model Hardware Standard（MHS），让 AI Agent 以统一接口发现并操作工业机器人、实验室设备与低功耗传感器芯片，设备所有者可限定可连接的 Agent 与可执行动作。AWS 正在 Strands Agents 中加入原生支持；标准仍处研究预览，开源时间未定。",
+     "url": "https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics",
+     "source": "Interesting Engineering（Arm 12-17 公告）｜2026-12-17",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Perplexity 开放 Hydra 1 Flash 权重：321B 研究专用模型，MIT 许可",
+     "summary": "Hydra 1 Flash 基于 GLM-5.3-Flash 后训练，321B MoE、约 100 万上下文，用异步多 Agent 强化学习训练其联网检索、核对一手来源并写带引用答案，权重以 MIT 许可开放，Rust 执行框架 Apache 2.0 开源。API 价输入 $0.15、输出 $0.50/百万 tokens；Vals AI 法律研究基准 55.77%，为开放权重模型第一。",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/perplexity-hydra-1-flash-open-weights-web-research-vals-ai/",
+     "source": "Perplexity 官方模型卡（经媒体汇总）｜2026-12-16 发布",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "三星德州半导体投资升至 1330 亿美元，新增三座 2nm 级晶圆厂",
+     "summary": "三星追加约 960 亿美元美国投资，总承诺升至最高 1330 亿美元，其中约 750 亿美元在德州 Taylor 新建三座晶圆厂，生产 2nm 及以下逻辑芯片（含 HBM 基础裸片）并支持先进封装，Taylor 最终将有五座厂。首厂已运行、目标 2027 年量产，第二厂目标 2030 年投产。",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil",
+     "source": "Korea Times / Yonhap｜2026-12-17",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "传 Anthropic 洽谈 170 亿美元融资购买英伟达芯片（未经证实）",
+     "summary": "据知情人士，Anthropic 正与 Apollo、Blackstone、Goldman Sachs 洽谈约 170 亿美元融资用于购买英伟达芯片，或为英伟达 5000 亿美元融资平台的首笔交易，英伟达提供最高 25% 的残值支持。谈判尚处早期，规模与结构可能变化，各方未予置评，预计新年后定案。",
+     "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-source-says-6721006",
+     "source": "Bloomberg / Reuters（经 Channel News Asia）｜2026-12-16 报道",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "路透：SpaceX 传与 Broadcom 开发自研 AI 芯片，马斯克公开否认",
+     "summary": "路透引两名知情人士称 SpaceX 正与 Broadcom 开发 AI 芯片用于地面数据中心，最早 2028 年中生产、设计或要到 2029 年才可流片，计划交台积电代工而非自建 Terafab。报道发布后马斯克在 X 上回复称该报道「不属实」，未提供细节；各公司未正式置评。",
+     "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+     "source": "Reuters（经 Straits Times）｜2026-12-16 报道、12-17 扩散",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "把 bots 放进 agent IDE 的开源编排工具，用你自己的 Claude Code / Codex 订阅跑一队 agent。 在 Slack、Linear 或 GitHub 里 @ bot 修 bug，回来拿到测好的 PR（README 已核实）；一个协调 agent 把大任务拆给各自工作区的 worker agent 并汇总；Chat UI 与原始 CLI 可互切且不丢上下文；支持 ma",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Ray-lea/Argus",
+     "summary": "解决了\\\"Windows 任务管理器又慢又难看、原生替代品稀缺\\\"的问题；首次入榜单周 +11,510、总数 26,108，Rust + GPUI Kit、支持 Win10/11 x64 与 ARM64；适合 Windows 用户直接下载替换，也适合 Rust 开发者研究 GPUI 的真实产品落地，值得亲自体验。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "03",
+     "title": "mattpocock/skills",
+     "summary": "TypeScript 名师 Matt Pocock 公开的个人 .agents 目录，一套给真实工程师用的 agent skills。 开箱即用的 skills 合集；来自作者日常工作流而非演示工程；Shell 为主、易改。",
+     "url": "https://github.com/mattpocock/skills",
+     "trend": "+1,243",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 最佳实践合集，主张从 vibe coding 进阶到 agentic engineering。 按 Agents / Commands / Skills 分类整理实践；附实现示例与编排工作流；持续跟随 Claude Code 版本更新。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "trend": "+1,184",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "openai/plugins",
+     "summary": "OpenAI 官方维护的 Codex 插件示例合集，含插件规范与默认 marketplace。 每个插件含 `.codex-plugin/plugin.json` 清单，可选 skills、MCP、agents、hooks；富示例含 Figma、Notion、iOS/macOS/Web 构建、Expo、Netlify、Remotion 等；API key 用户有独立 marketplace。",
+     "url": "https://github.com/openai/plugins",
+     "trend": "+1,136",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Leonxlnx/cinetic",
+     "summary": "给 coding agent 的动态设计 skill：给它一份简报，它交回一支产品发布短片和可改的代码。 Cinetic Studio 帮 agent 写脚本、做动画、按音乐剪辑并检查导出（README 已核实）；一条 `npx skills add Leonxlnx/cinetic --skill cinetic-studio` 即可安装，也有 Codex / Claude Code 插件形态；",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "trend": "+677",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "google-gemini/gemini-skills",
+     "summary": "Google 官方的 Gemini API skills 库，补上模型训练截止后 SDK 与最佳实践的知识缺口。 gemini-api-dev 等 skills 按场景拆分；遵循 Agent Skills 开放标准；面向 Gemini API、SDK 与模型/agent 交互。",
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "trend": "+718",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "obra/superpowers",
+     "summary": "一套 agentic skills 框架与软件开发方法论，主张让 agent 按工程纪律干活。 skills 框架加开发方法论打包；Shell 为主、易于改装；面向主流 coding agent。",
+     "url": "https://github.com/obra/superpowers",
+     "trend": "+712",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "mksglu/context-mode",
+     "summary": "免费的本地插件，把工具输出挡在 coding agent 的上下文窗口之外，省 token 也省注意力。 本地运行、不上云；沙箱加 SQLite FTS5 全文检索承接被截断的工具输出，需要时再按需取回。",
+     "url": "https://github.com/mksglu/context-mode",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "magnitudedev/magnitude",
+     "summary": "开源本地推理引擎，把模型摊到 GPU、内存和 SSD 上，让普通 Mac / PC 也能跑大模型。 跨 GPU / RAM / SSD 分层放置权重；Rust 实现；面向日常硬件而非服务器。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "agent 编排断层领先，周增与 12-17（+19,863）基本持平。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "194.5k",
+     "trend": "+19,242",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Ray-lea/Argus",
+     "summary": "首次入榜的 Rust 原生 Windows 任务管理器，单周增量接近总数一半。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "26.1k",
+     "trend": "+11,510",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "20.0k",
+     "trend": "+8,898",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "mksglu/context-mode",
+     "summary": "给 coding agent 省上下文，周增基本持平。",
+     "url": "https://github.com/mksglu/context-mode",
+     "stars": "42.5k",
+     "trend": "+6,346",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "magnitudedev/magnitude",
+     "summary": "把模型摊到 GPU/内存/SSD 的本地推理引擎，周增回落但仍居前列。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "22.3k",
+     "trend": "+4,978",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "NousResearch/hermes-agent",
+     "summary": "\\\"与你一起成长\\\"的 agent，周增较昨日（+4,257）略降。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "stars": "274.3k",
+     "trend": "+3,924",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，日周双榜加速。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "73.6k",
+     "trend": "+3,360",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "openai/plugins",
+     "summary": "官方插件规范合集，周增继续扩大。",
+     "url": "https://github.com/openai/plugins",
+     "stars": "12.0k",
+     "trend": "+3,250",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "langbot-app/LangBot",
+     "summary": "2022 年老项目回流持续，生产级多平台 IM 机器人平台。",
+     "url": "https://github.com/langbot-app/LangBot",
+     "stars": "25.8k",
+     "trend": "+3,197",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "koala73/worldmonitor",
+     "summary": "开源实时全球情报仪表盘，附 REST API 与 MCP server。",
+     "url": "https://github.com/koala73/worldmonitor",
+     "stars": "95.6k",
+     "trend": "+2,963",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anthropics/rattle",
+     "summary": "Anthropic 放出的研究预览语言 Rattle：一门 Rust 风格、依赖类型的语言，目标是把程序正确性一路验证到可执行字节。 内存安全为默认、可扩展到大系统功能正确性证明（README 已核实）；目标 debug 构建比 Rust 快 10 倍、增量构建编辑到出二进制 <100ms；自带已验证的自举 O3 后端，性能对标 LLVM O3；仓库含编译器、程序逻辑、标准库与示例。",
+     "url": "https://github.com/anthropics/rattle",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "walidboulanouar/freefall",
+     "summary": "语音+屏幕 agent，你说话、它点鼠标，自称 OpenAI Skydive 的开源替代。 边说边执行，快决策模型做即时判断、大模型只做规划；兼容 OpenAI、Anthropic、Gemini、OpenRouter 与本地模型；MIT 协议，Windows/Linux 预览中。",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "saadkamal/opensky",
+     "summary": "免费的 AI 桌面 agent，macOS / Windows / Linux 全平台，同样定位 OpenAI Skydive 的开源替代。 语音或文本下指令，可开应用、指按钮、点击、滚动、跨窗口打字（README 已核实）；可登录 ChatGPT、用自己的 API key，或全本地运行；Mac 与 Windows 上语音开箱可用。",
+     "url": "https://github.com/saadkamal/opensky",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "wrong-nebula/sculta",
+     "summary": "1.2 MB 纯 Rust 3D 建模引擎，专为 AI agent 设计，是无头 Blender 的独立替代。 B-rep 建模；CLI + MCP server 双接口；体积小、启动快，适合 agent 流水线调用。",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "LewisOrton/tailremote",
+     "summary": "极速远程桌面：0.5 MB 原生 host，走 Tailscale 与局域网，宣称超低延迟。 macOS / Windows / Omarchy 原生小体积 host；基于 Tailscale 组网、无需公网暴露；AGPL-3.0。",
+     "url": "https://github.com/LewisOrton/tailremote",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。"
+    },
+    {
+     "title": "skills 仍是日榜主",
+     "text": "skills 仍是日榜主线：mattpocock/skills 单日 +1,243、shanraisshan/claude-code-best-practice +1,184、openai/plugins +1,136，google-gemini/gemini-skills 从昨日 +265 升到 +718，obra/superpowers +712。"
+    },
+    {
+     "title": "新项目出现两个新变量",
+     "text": "新项目出现两个新变量：anthropics/rattle 创建 2 天达 8,419 star（研究预览、明确不维护）；walidboulanouar/freefall 单日净增约 +4,807 至 30,628，跨平台的 saadkamal/opensky（5,682）加入桌面 agent 竞争。"
+    }
+   ],
+   "highlight": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。",
+   "date": "2026-12-19"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览，与英伟达联合预训练，Nano 单卡 H100 可跑——今日最重要一条。"
+    },
+    {
+     "title": "Anthropic 推出",
+     "text": "Anthropic 推出 Claude Conjectures：数百条 AI 生物学猜想开放目录，最高 1 亿美元资助外部验证。"
+    },
+    {
+     "title": "芯片与算力融资继续升温",
+     "text": "芯片与算力融资继续升温：三星德州投资升至 1330 亿美元，Anthropic 传洽谈 170 亿美元英伟达芯片融资。"
+    }
+   ],
+   "highlight": "Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览，与英伟达联合预训练，Nano 单卡 H100 可跑——今日最重要一条。",
+   "date": "2026-12-18"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。"
+  },
+  {
+   "title": "速览",
+   "text": "Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览，与英伟达联合预训练，Nano 单卡 H100 可跑——今日最重要一条。"
+  }
+ ],
+ "intro": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。 Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览，与英伟达联合预训练，Nano 单卡 H100 可跑——今日最重要一条。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-19",
+ "issue": "080",
+ "updatedAt": "00:39 更新"
+}
