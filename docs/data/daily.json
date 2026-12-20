@@ -1,282 +1,6 @@
 {
  "sections": [
   {
-   "id": "github-hot",
-   "title": "GitHub 今日热门",
-   "shortTitle": "GitHub 热榜",
-   "description": "综合热度、活跃度与实用价值排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "stablyai/orca",
-     "summary": "把 bots 放进 agent IDE 的开源编排工具，用你自己的 Claude Code / Codex 订阅跑一队 agent。 在 Slack、Linear 或 GitHub 里 @ bot 修 bug，回来拿到测好的 PR（README 已核实）；一个协调 agent 把大任务拆给各自工作区的 worker agent 并汇总；Chat UI 与原始 CLI 可互切且不丢上下文；支持 ma",
-     "url": "https://github.com/stablyai/orca",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Ray-lea/Argus",
-     "summary": "解决了\\\"Windows 任务管理器又慢又难看、原生替代品稀缺\\\"的问题；首次入榜单周 +11,510、总数 26,108，Rust + GPUI Kit、支持 Win10/11 x64 与 ARM64；适合 Windows 用户直接下载替换，也适合 Rust 开发者研究 GPUI 的真实产品落地，值得亲自体验。",
-     "url": "https://github.com/Ray-lea/Argus",
-     "tags": [
-      "强烈推荐"
-     ],
-     "featured": true
-    },
-    {
-     "rank": "03",
-     "title": "mattpocock/skills",
-     "summary": "TypeScript 名师 Matt Pocock 公开的个人 .agents 目录，一套给真实工程师用的 agent skills。 开箱即用的 skills 合集；来自作者日常工作流而非演示工程；Shell 为主、易改。",
-     "url": "https://github.com/mattpocock/skills",
-     "trend": "+1,243",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "shanraisshan/claude-code-best-practice",
-     "summary": "Claude Code 最佳实践合集，主张从 vibe coding 进阶到 agentic engineering。 按 Agents / Commands / Skills 分类整理实践；附实现示例与编排工作流；持续跟随 Claude Code 版本更新。",
-     "url": "https://github.com/shanraisshan/claude-code-best-practice",
-     "trend": "+1,184",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "openai/plugins",
-     "summary": "OpenAI 官方维护的 Codex 插件示例合集，含插件规范与默认 marketplace。 每个插件含 `.codex-plugin/plugin.json` 清单，可选 skills、MCP、agents、hooks；富示例含 Figma、Notion、iOS/macOS/Web 构建、Expo、Netlify、Remotion 等；API key 用户有独立 marketplace。",
-     "url": "https://github.com/openai/plugins",
-     "trend": "+1,136",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Leonxlnx/cinetic",
-     "summary": "给 coding agent 的动态设计 skill：给它一份简报，它交回一支产品发布短片和可改的代码。 Cinetic Studio 帮 agent 写脚本、做动画、按音乐剪辑并检查导出（README 已核实）；一条 `npx skills add Leonxlnx/cinetic --skill cinetic-studio` 即可安装，也有 Codex / Claude Code 插件形态；",
-     "url": "https://github.com/Leonxlnx/cinetic",
-     "trend": "+677",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "google-gemini/gemini-skills",
-     "summary": "Google 官方的 Gemini API skills 库，补上模型训练截止后 SDK 与最佳实践的知识缺口。 gemini-api-dev 等 skills 按场景拆分；遵循 Agent Skills 开放标准；面向 Gemini API、SDK 与模型/agent 交互。",
-     "url": "https://github.com/google-gemini/gemini-skills",
-     "trend": "+718",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "obra/superpowers",
-     "summary": "一套 agentic skills 框架与软件开发方法论，主张让 agent 按工程纪律干活。 skills 框架加开发方法论打包；Shell 为主、易于改装；面向主流 coding agent。",
-     "url": "https://github.com/obra/superpowers",
-     "trend": "+712",
-     "tags": [
-      "了解即可"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "mksglu/context-mode",
-     "summary": "免费的本地插件，把工具输出挡在 coding agent 的上下文窗口之外，省 token 也省注意力。 本地运行、不上云；沙箱加 SQLite FTS5 全文检索承接被截断的工具输出，需要时再按需取回。",
-     "url": "https://github.com/mksglu/context-mode",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "magnitudedev/magnitude",
-     "summary": "开源本地推理引擎，把模型摊到 GPU、内存和 SSD 上，让普通 Mac / PC 也能跑大模型。 跨 GPU / RAM / SSD 分层放置权重；Rust 实现；面向日常硬件而非服务器。",
-     "url": "https://github.com/magnitudedev/magnitude",
-     "tags": [
-      "值得关注"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-rising",
-   "title": "Star 增长最快",
-   "shortTitle": "增长最快",
-   "description": "按实际 Star 增量排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "stablyai/orca",
-     "summary": "agent 编排断层领先，周增与 12-17（+19,863）基本持平。",
-     "url": "https://github.com/stablyai/orca",
-     "stars": "194.5k",
-     "trend": "+19,242",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Ray-lea/Argus",
-     "summary": "首次入榜的 Rust 原生 Windows 任务管理器，单周增量接近总数一半。",
-     "url": "https://github.com/Ray-lea/Argus",
-     "stars": "26.1k",
-     "trend": "+11,510",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "BitterSecurity/Decepticon",
-     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
-     "url": "https://github.com/BitterSecurity/Decepticon",
-     "stars": "20.0k",
-     "trend": "+8,898",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "mksglu/context-mode",
-     "summary": "给 coding agent 省上下文，周增基本持平。",
-     "url": "https://github.com/mksglu/context-mode",
-     "stars": "42.5k",
-     "trend": "+6,346",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "magnitudedev/magnitude",
-     "summary": "把模型摊到 GPU/内存/SSD 的本地推理引擎，周增回落但仍居前列。",
-     "url": "https://github.com/magnitudedev/magnitude",
-     "stars": "22.3k",
-     "trend": "+4,978",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "NousResearch/hermes-agent",
-     "summary": "\\\"与你一起成长\\\"的 agent，周增较昨日（+4,257）略降。",
-     "url": "https://github.com/NousResearch/hermes-agent",
-     "stars": "274.3k",
-     "trend": "+3,924",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "shanraisshan/claude-code-best-practice",
-     "summary": "Claude Code 方法论合集，日周双榜加速。",
-     "url": "https://github.com/shanraisshan/claude-code-best-practice",
-     "stars": "73.6k",
-     "trend": "+3,360",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "openai/plugins",
-     "summary": "官方插件规范合集，周增继续扩大。",
-     "url": "https://github.com/openai/plugins",
-     "stars": "12.0k",
-     "trend": "+3,250",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "langbot-app/LangBot",
-     "summary": "2022 年老项目回流持续，生产级多平台 IM 机器人平台。",
-     "url": "https://github.com/langbot-app/LangBot",
-     "stars": "25.8k",
-     "trend": "+3,197",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "koala73/worldmonitor",
-     "summary": "开源实时全球情报仪表盘，附 REST API 与 MCP server。",
-     "url": "https://github.com/koala73/worldmonitor",
-     "stars": "95.6k",
-     "trend": "+2,963",
-     "tags": [
-      "高增长"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-new",
-   "title": "值得关注的新项目",
-   "shortTitle": "新项目",
-   "description": "近期创建、增长迅速的有潜力项目",
-   "items": [
-    {
-     "rank": "01",
-     "title": "anthropics/rattle",
-     "summary": "Anthropic 放出的研究预览语言 Rattle：一门 Rust 风格、依赖类型的语言，目标是把程序正确性一路验证到可执行字节。 内存安全为默认、可扩展到大系统功能正确性证明（README 已核实）；目标 debug 构建比 Rust 快 10 倍、增量构建编辑到出二进制 <100ms；自带已验证的自举 O3 后端，性能对标 LLVM O3；仓库含编译器、程序逻辑、标准库与示例。",
-     "url": "https://github.com/anthropics/rattle",
-     "tags": [
-      "了解即可"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "walidboulanouar/freefall",
-     "summary": "语音+屏幕 agent，你说话、它点鼠标，自称 OpenAI Skydive 的开源替代。 边说边执行，快决策模型做即时判断、大模型只做规划；兼容 OpenAI、Anthropic、Gemini、OpenRouter 与本地模型；MIT 协议，Windows/Linux 预览中。",
-     "url": "https://github.com/walidboulanouar/freefall",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "saadkamal/opensky",
-     "summary": "免费的 AI 桌面 agent，macOS / Windows / Linux 全平台，同样定位 OpenAI Skydive 的开源替代。 语音或文本下指令，可开应用、指按钮、点击、滚动、跨窗口打字（README 已核实）；可登录 ChatGPT、用自己的 API key，或全本地运行；Mac 与 Windows 上语音开箱可用。",
-     "url": "https://github.com/saadkamal/opensky",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "wrong-nebula/sculta",
-     "summary": "1.2 MB 纯 Rust 3D 建模引擎，专为 AI agent 设计，是无头 Blender 的独立替代。 B-rep 建模；CLI + MCP server 双接口；体积小、启动快，适合 agent 流水线调用。",
-     "url": "https://github.com/wrong-nebula/sculta",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "LewisOrton/tailremote",
-     "summary": "极速远程桌面：0.5 MB 原生 host，走 Tailscale 与局域网，宣称超低延迟。 macOS / Windows / Omarchy 原生小体积 host；基于 Tailscale 组网、无需公网暴露；AGPL-3.0。",
-     "url": "https://github.com/LewisOrton/tailremote",
-     "tags": [
-      "值得关注"
-     ]
-    }
-   ]
-  },
-  {
    "id": "tech-ai",
    "title": "AI 与大模型",
    "shortTitle": "AI 大模型",
@@ -399,26 +123,303 @@
      ]
     }
    ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Leonxlnx/cinetic",
+     "summary": "解决了\"独立开发者做产品发布短片要外包或硬学动效\"的问题；单日 +1,319 登顶日榜（昨日 +677 近乎翻倍），给 coding agent 一份简报就交回影片加可改代码；适合要发版、做功能演示的人装进现有 agent 试一次，值得亲自体验。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "trend": "+1,319",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "anthropics/rattle",
+     "summary": "Anthropic 放出的研究预览语言 Rattle：一门 Rust 风格、依赖类型的语言，目标是把程序正确性一路验证到可执行字节。 内存安全为默认、可扩展到大系统功能正确性证明（昨日已核实 README）；目标 debug 构建比 Rust 快 10 倍、增量构建编辑到出二进制 <100ms；自带已验证的自举 O3 后端。",
+     "url": "https://github.com/anthropics/rattle",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "stablyai/orca",
+     "summary": "把 bots 放进 agent IDE 的开源编排工具，用你自己的 Claude Code / Codex 订阅跑一队 agent。 在 Slack、Linear 或 GitHub 里 @ bot 修 bug，回来拿到测好的 PR；一个协调 agent 把大任务拆给各自工作区的 worker agent 并汇总；Chat UI 与原始 CLI 可互切且不丢上下文；支持 macOS / Window",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Ray-lea/Argus",
+     "summary": "快速、现代、信息丰富的 Windows 任务管理器，Rust + GPUI Kit 构建。 原生渲染替代系统自带任务管理器的迟滞体验；支持 Windows 10 / 11（x64 与 ARM64）；AGPL-3.0-or-later 协议，多语言界面含简体中文。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "mattpocock/skills",
+     "summary": "TypeScript 名师 Matt Pocock 公开的个人 .agents 目录，一套给真实工程师用的 agent skills。 开箱即用的 skills 合集；来自作者日常工作流而非演示工程；Shell 为主、易改，MIT 协议。",
+     "url": "https://github.com/mattpocock/skills",
+     "trend": "+1,170",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "fastrepl/anarlog",
+     "summary": "开源、本地优先的 AI 会议记事本：无机器人入会、本地 SQLite、自带 API key，Rust/GPUI 原生应用（README 已核实）。 会议转写与笔记在本地完成，不用把会议内容交给云端记事服务；BYOK（自带模型 key）；原生桌面应用而非 Electron，MIT 协议。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "trend": "+595",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "google/GNM",
+     "summary": "Google 开源的参数化人体模型与感知栈生态，目标是做最准确、最完整的 3D 参数化人体模型（README 已核实）。 已发布 GNM Head（高保真统计 3D 人头模型）；12-17 刚发布感知栈首个组件 GNM Prediction（单目推理与拟合套件）；Apache-2.0 协议，可商用。",
+     "url": "https://github.com/google/GNM",
+     "trend": "+351",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "google-gemini/gemini-skills",
+     "summary": "Google 官方的 Gemini API skills 库，补上模型训练截止后 SDK 与最佳实践的知识缺口。 gemini-api-dev 等 skills 按场景拆分；遵循 Agent Skills 开放标准；面向 Gemini API、SDK 与模型/agent 交互，Apache-2.0 协议。",
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "trend": "+464",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "antirez/ds4",
+     "summary": "Redis 作者 antirez 写的本地大模型推理引擎 DwarfStar，专为消费级硬件优化 DeepSeek V4 等少数优秀模型（README 已核实）。 支持 DeepSeek V4 Flash/PRO、Mistral 5、GLM 5.x、Qwen3.8 Flash Next 等，覆盖 Metal / CUDA / ROCm；刻意做窄、非通用 GGUF 运行器，模型加载、工具调用、HTT",
+     "url": "https://github.com/antirez/ds4",
+     "trend": "+77",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "immich-app/immich",
+     "summary": "高性能自托管照片与视频管理方案，Google Photos 的开源替代。 自托管部署、数据完全在自己手里；移动端自动备份与智能搜索；AGPL-3.0 协议，社区活跃（最近更新就在今天）。",
+     "url": "https://github.com/immich-app/immich",
+     "trend": "+165",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "agent 编排断层领先，周增连续多日维持在 1.9 万量级。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "196.7k",
+     "trend": "+19,157",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增与昨日持平。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "27.6k",
+     "trend": "+11,610",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "20.6k",
+     "trend": "+9,188",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "DietrichGebert/ponytail",
+     "summary": "\"少写代码\"的 agent 行为插件，周增较昨日口径继续扩大。",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "stars": "216.6k",
+     "trend": "+6,668",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "mksglu/context-mode",
+     "summary": "给 coding agent 省上下文，周增较昨日（+6,346）回落。",
+     "url": "https://github.com/mksglu/context-mode",
+     "stars": "42.9k",
+     "trend": "+5,515",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "magnitudedev/magnitude",
+     "summary": "把模型摊到 GPU/内存/SSD 的本地推理引擎，周增基本持平。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "22.9k",
+     "trend": "+4,755",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，周增较昨日（+3,360）继续扩大。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "74.1k",
+     "trend": "+4,166",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "NousResearch/hermes-agent",
+     "summary": "\"与你一起成长\"的 agent，周增基本持平。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "stars": "274.6k",
+     "trend": "+3,944",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "openai/plugins",
+     "summary": "官方 Codex 插件规范合集，周增较昨日（+3,250）继续扩大。",
+     "url": "https://github.com/openai/plugins",
+     "stars": "12.3k",
+     "trend": "+3,634",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "koala73/worldmonitor",
+     "summary": "开源实时全球情报仪表盘，附 REST API 与 MCP server。",
+     "url": "https://github.com/koala73/worldmonitor",
+     "stars": "95.7k",
+     "trend": "+2,563",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "tiann/iDroid",
+     "summary": "在安卓手机上以普通应用形态原生运行未修改的 iOS——不刷机、不 root、无 CPU 模拟（README 已核实）。 用一个小型的 ikernel 顶替苹果 XNU 内核，iOS 直接跑在手机 arm64 CPU 上；应用本身不含苹果软件，固件从苹果服务器直接下载到设备；已能进主屏幕并运行应用。",
+     "url": "https://github.com/tiann/iDroid",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "rokartur/rscode",
+     "summary": "用 Rust 重写的 Visual Studio Code，可直接沿用你的 VS Code 设置、快捷键与扩展（README 已核实）。 覆盖 VS Code 1.151.0 的 442 个部件、652/678 项里程碑已完成，多数部件与上游 1:1 对齐并有测试背书；支持 macOS / Linux / Windows；公开覆盖率台账与性能基准。",
+     "url": "https://github.com/rokartur/rscode",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "walidboulanouar/freefall",
+     "summary": "语音+屏幕 agent，你说话、它点鼠标，自称 OpenAI Skydive 的开源替代。 边说边执行，快决策模型做即时判断、大模型只做规划；兼容 OpenAI、Anthropic、Gemini、OpenRouter 与本地模型；MIT 协议，Windows/Linux 预览中。",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "nvdriver/nvdriver",
+     "summary": "干净室重写的 Rust Linux 内核驱动，目标是完整替代 NVIDIA 专有内核驱动（README 已核实，master 分支）。 `#![no_std]` Rust 实现，覆盖 Maxwell 到 Blackwell；兼容未修改的 NVIDIA 用户态（libcuda、nvidia-smi、NVENC/NVDEC、PyTorch、llama.cpp、Vulkan/OpenGL）；附 mode",
+     "url": "https://github.com/nvdriver/nvdriver",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "saadkamal/opensky",
+     "summary": "免费的 AI 桌面 agent，macOS / Windows / Linux 全平台，同样定位 OpenAI Skydive 的开源替代。 语音或文本下指令，可开应用、指按钮、点击、滚动、跨窗口打字；可登录 ChatGPT、用自己的 API key，或全本地运行；Mac 与 Windows 上语音开箱可用。",
+     "url": "https://github.com/saadkamal/opensky",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
   "github": {
    "digest": [
     {
+     "title": "anthropics/r",
+     "text": "anthropics/rattle 一夜爆发：总数从昨日报告的 8,419 冲到 20,927（单日净增约 +12,508），创建仅 3 天的研究预览语言成了今天最大的变量；freefall 同步冲到 33,802（净增约 +3,174），稳居近 30 天新项目第一。"
+    },
+    {
      "title": "速览",
-     "text": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。"
+     "text": "日榜由 Leonxlnx/cinetic 以 +1,319 登顶（昨日 +677，近乎翻倍），mattpocock/skills +1,170 紧随其后；周榜仍是 stablyai/orca（+19,157）与 Ray-lea/Argus（+11,610）双头领先。"
     },
     {
-     "title": "skills 仍是日榜主",
-     "text": "skills 仍是日榜主线：mattpocock/skills 单日 +1,243、shanraisshan/claude-code-best-practice +1,184、openai/plugins +1,136，google-gemini/gemini-skills 从昨日 +265 升到 +718，obra/superpowers +712。"
-    },
-    {
-     "title": "新项目出现两个新变量",
-     "text": "新项目出现两个新变量：anthropics/rattle 创建 2 天达 8,419 star（研究预览、明确不维护）；walidboulanouar/freefall 单日净增约 +4,807 至 30,628，跨平台的 saadkamal/opensky（5,682）加入桌面 agent 竞争。"
+     "title": "两个首次进入本报告视野的",
+     "text": "两个首次进入本报告视野的项目值得看：fastrepl/anarlog（单日 +595，本地优先的 AI 会议记事本，Rust/GPUI 原生）和 google/GNM（单日 +351，12-17 刚发布 GNM Prediction 的参数化人体模型生态）。"
     }
    ],
-   "highlight": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。",
-   "date": "2026-12-19"
+   "highlight": "anthropics/rattle 一夜爆发：总数从昨日报告的 8,419 冲到 20,927（单日净增约 +12,508），创建仅 3 天的研究预览语言成了今天最大的变量；freefall 同步冲到 33,802（净增约 +3,174），稳居近 30 天新项目第一。",
+   "date": "2026-12-20"
   },
   "tech-news": {
    "digest": [
@@ -441,15 +442,15 @@
  },
  "digest": [
   {
-   "title": "速览",
-   "text": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。"
+   "title": "anthropics/r",
+   "text": "anthropics/rattle 一夜爆发：总数从昨日报告的 8,419 冲到 20,927（单日净增约 +12,508），创建仅 3 天的研究预览语言成了今天最大的变量；freefall 同步冲到 33,802（净增约 +3,174），稳居近 30 天新项目第一。"
   },
   {
    "title": "实时多模态集中爆发",
    "text": "实时多模态集中爆发：OpenAI GPT-Live-1.2、Thinking Machines Inkling Interaction、Meta Muse Realtime Voice API 与 Claude 语音更新同日登场——这是今天最重要的一条主线。"
   }
  ],
- "intro": "stablyai/orca 回到周榜第一，单周 +19,242、总数 194,463；首次进入本报告视野的 Ray-lea/Argus 单周 +11,510，Rust 原生 Windows 任务管理器与 Zed 的 GPUI（单周 +2,593）互相带火。 实时多模态集中爆发：OpenAI GPT-Live-1.2、Thinking Machines Inkling Interaction、Meta Muse Realtime Voice API 与 Claude 语音更新同日登场——这是今天最重要的一条主线。",
+ "intro": "anthropics/rattle 一夜爆发：总数从昨日报告的 8,419 冲到 20,927（单日净增约 +12,508），创建仅 3 天的研究预览语言成了今天最大的变量；freefall 同步冲到 33,802（净增约 +3,174），稳居近 30 天新项目第一。 实时多模态集中爆发：OpenAI GPT-Live-1.2、Thinking Machines Inkling Interaction、Meta Muse Realtime Voice API 与 Claude 语音更新同日登场——这是今天最重要的一条主线。",
  "tasks": [
   {
    "icon": "GH",
@@ -464,7 +465,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-19",
- "issue": "080",
- "updatedAt": "01:01 更新"
+ "date": "2026-12-20",
+ "issue": "081",
+ "updatedAt": "00:33 更新"
 }
