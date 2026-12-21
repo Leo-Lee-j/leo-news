@@ -1,120 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Anthropic 下一代 Opus 将封堵 LLM 预训练研究，公开模型被有意「限速」",
-     "summary": "Anthropic 12 月 18 日宣布扩大 Claude 的 AI 研究护栏：下一代 Opus 将拒绝涉及预训练数据、tokenizer、模型架构、优化器与 scaling 的请求，不分模型规模；同时调整公开模型的训练方式，使其在这类工作上进步更慢，目标是不远超 Claude Opus 5.5 的水平。金融、推荐、反欺诈等非 LLM 机器学习不在封堵范围。",
-     "url": "https://www.moneycontrol.com/news/business/anthropic-tightens-claude-safeguards-delays-next-major-ai-training-run-by-six-weeks-14107658.html",
-     "source": "Reuters（经 Moneycontrol）｜2026-12-19",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Meta 开源 Muse Glimmer 1.5：30B 多模态模型，Apache 2.0，单张消费级 GPU 可跑 Agent",
-     "summary": "Muse Glimmer 1.5 为 30B 稠密多模态模型（文本/图像/视频输入），Apache 2.0 许可，上下文超过 100 万 tokens；同步发布 INT4/NVFP4 量化权重与投机解码草稿模型，4-bit KV Cache 下 32GB 内存可容纳百万级上下文。Artificial Analysis 给其 Intelligence Index v5.1 为 31 分，称是 40B 以下开放权重模型最高。",
-     "url": "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/",
-     "source": "Meta 发布（AI Frontier Post 报道）｜2026-12-18 发布，12-19 进入 Ollama",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "英伟达开放 Nemotron-Labs Cascade-3：30B MoE 仅激活 3B，主打 Agent 编程",
-     "summary": "Cascade-3-30B-A3B 总参数约 30B、每 token 激活约 3B，混合 Mamba/MoE/注意力架构，上下文约 100 万 tokens，权重以 OpenMDW 1.1 许可发布于 Hugging Face。英伟达称其用近 100 万个软件工程、终端、安全等环境任务做 Cascade RL 与多域蒸馏；自测 SWE-bench Verified 75.7、Terminal-Bench 2.1 为 85.3。",
-     "url": "https://growthengineer.ai/news/nvidia-releases-nemotron-cascade-3-open-30b-coding-agent-model",
-     "source": "NVIDIA（GrowthEngineer 报道）｜2026-12-18 发布",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "04",
-     "title": "DeepSeek 开源 3FS vnext 并公开系统论文：1 EiB 存储，KV Cache 命中率最高 97.6%",
-     "summary": "DeepSeek 将分布式文件系统 3FS 的 vnext 分支以 MIT 许可开源，并发布 15 页系统论文：多集群总存储约 1 EiB，其中约 100 PiB SSD 专用于推理 KV Cache；新增纠删码与直连存储服务器的 KVCache chunk API。一周生产数据显示 V4-Flash 缓存命中率平均 95.0%、V4-Pro 平均 97.6%，聚合读带宽平均 6.3 TiB/s、单请求中位读延迟 14.7ms。",
-     "url": "https://tpsreport.news/news/deepseek-3fs-vnext-open-source-kvcache-erasure-coding",
-     "source": "DeepSeek GitHub 与系统论文（TPS Report 报道）｜2026-12-19",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Claude Code 2.1.353：MCP 服务器 Skills 正式可用，auto mode 2027 年 2 月起强制服务端检查",
-     "summary": "Claude Code 2.1.353 使 MCP 服务器提供的 Skills 进入 GA，`claude -p --output-format json` 新增 `earlier_results`（后台任务开启新一轮时返回此前轮次答案），并加入自托管 runner 公测与 Opus 4.1 退役警告（Bedrock 上 2027-01-08 退役）。另据文档变更，2027-02-16 起 auto mode 要求服务端安全检查，需升级",
-     "url": "https://www.megachangelog.com/changes/claude-code/claude-code-2-1-353-release-66e7e8d",
-     "source": "Anthropic 更新日志（MegaChangelog 汇总）｜2026-12-19",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Anthropic 更新 FlashProve：可验证推理效率最高提升 30 倍，可证明护栏已执行",
-     "summary": "开源研究原型 FlashProve 更新后，1k-token 请求的证明吞吐从 110 tokens/s 提升至每张 H100 最高 3,680 tokens/s，官方称效率最高提升 30 倍；新增隐藏模型架构的变体（2,900 tokens/s）与「护栏已在请求和回复上执行」的密码学证明。证明开销估计为 vLLM prefill 的 3–5 倍，隐藏架构时 4–7 倍。",
-     "url": "https://growthengineer.ai/news/anthropic-flashprove-update-proves-model-replies-30x-faster",
-     "source": "Anthropic（GrowthEngineer 报道）｜2026-12-18",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "Google 发布 Model Specializer：让领域专家用对话完成模型微调，审计 Agent 把关指标",
-     "summary": "Model Specializer 是实验性自主 Agent 系统：用户给出数据与自然语言目标后，系统自动做数据校验、方法学检查，并在监督微调（SFT）与提示优化（APO）之间路由，独立 Auditor Agent 核对每个指标是否来自沙箱执行记录。Google 模拟评测称平均约 5 轮对话、1.5 小时内完成，五个核心任务中 76% 运行取得提升，开放权重模型平均 +11.7 个百分点。",
-     "url": "https://ai.senel.tr/en/a/2026-12-18-google-model-specializer",
-     "source": "Google Research｜2026-12-18",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "08",
-     "title": "Anthropic 股价单日涨 12.78%，市值首次收于 2 万亿美元上方",
-     "summary": "Anthropic 股价 12 月 18 日收于纪录高位 155.07 美元，单日上涨 12.78%，按流通股计市值约 2.05–2.07 万亿美元，为首次收于 2 万亿美元上方；公司将于 12 月 21 日开盘前加入纳斯达克 100，摩根大通估计指数被动买入需求约 187–190 亿美元。",
-     "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19",
-     "source": "Business Today｜2026-12-19",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "英伟达要求 AI 云厂商审查「客户的客户」，出口合规负担下沉",
-     "summary": "据报道，美国 11 月收紧出口规则后，英伟达向 AI 云运营商下发合规文件，要求其不仅审查直接客户，还要审查通过客户购买算力的下游用户，保存审查记录并在英伟达要求时提供，同时报告已知或疑似违规。英伟达对此未予置评。",
-     "url": "https://siagentnews.com/articles/nvidia-orders-ai-cloud-partners-to-vet-customers-customers-over-china-cda897.html",
-     "source": "SI Agent News（引合规文件与知情人士）｜2026-12-19",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -393,6 +279,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "OpenAI 声称证明 BSD 秩猜想：896 页手稿加 Lean 形式化，MIT 独立重放 48 项检查全过",
+     "summary": "OpenAI 未发布内部模型生成四篇手稿共约 2569 页，主篇 896 页声称证明椭圆曲线 BSD 猜想的秩等式（弱形式），并附 23600 个 Lean 文件。MIT 数学家 Andrew Sutherland 在断网机器上独立重放，48 项检查全部通过；但首项系数公式未被宣称，OpenAI 自称手稿为「原始研究数据」。",
+     "url": "https://deeptechpost.com/story/openai-publishes-lean-verified-weak-bsd-rank-conjecture-proof",
+     "source": "Deep Tech Post｜2026-12-20（手稿日期 12 月 19 日）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "DeepMind 可解释性负责人 Neel Nanda 辞职转投 METR：安全研究跟不上模型速度",
+     "summary": "领导 DeepMind 机制可解释性团队三年的 Neel Nanda 宣布辞职，称该领域无法及时解决 AI 安全与可解释性，思维链监控的有效窗口可能只剩 3–12 个月（其个人估计）。他将加入独立评估机构 METR，谷歌拒绝置评。",
+     "url": "https://www.moneycontrol.com/news/india/who-is-neel-nanda-google-deepmind-researcher-who-quit-over-ai-safety-concerns-14107564.html",
+     "source": "Moneycontrol｜2026-12-19（12 月 18 日宣布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "OpenAI Skydive 登陆 Windows：Plus 用户每周可免费试用 1 小时至 1 月 2 日",
+     "summary": "ChatGPT 桌面应用的实时桌面操控功能 Skydive 从 Mac 扩展到 Windows 10 2004 及以上，Pro 与 Business Premium 席位可用；欧洲经济区、英国、瑞士以外的 Plus 用户及 Business Standard 席位每周可免费使用 60 分钟，至 2027 年 1 月 2 日。用量与 ChatGPT Work、Codex 共享额度。",
+     "url": "https://readkernel.com/artificial-intelligence/chatgpt-skydive-windows",
+     "source": "Kernel｜2026-12-20（Windows 版 12 月 18 日上线）",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "fork PR 攻击窃取 Gemini CLI 密钥，12 月 20 日出现第二波：CI 与预览构建成突破口",
+     "summary": "单一 GitHub 账号以 20 个 fork PR 在 9 个开源项目（Gemini CLI、Supabase、MUI、tRPC 等）的 CI 或 Vercel/Netlify 预览构建中执行窃密代码，Gemini CLI 的 API 密钥被加密后发布为公开 artifact。12 月 20 日又出现新账号的第二波 14 个 PR，尚无确认被盗密钥。",
+     "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+     "source": "SafeDep｜2026-12-19（攻击发生于 12 月 18–19 日）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Vite 严重漏洞 CVE-2026-140097 在野利用：专偷 Claude Code、Codex 与云凭据",
+     "summary": "CVSS 9.1 的 Vite 开发服务器漏洞被用于植入后门，搜集 Claude Code、Codex、Gemini CLI、Antigravity 登录及 AWS/GCP 凭据、SSH 私钥。Censys 在 12 月 15–16 日发现 40176 个面向互联网的 Vite 开发服务器（暴露面统计，非确认入侵数）。修复版已于 11 月 9 日发布，8.2 线须用 8.2.6 或更高。",
+     "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+     "source": "Cyber Security News｜2026-12-20",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Google 开源 SpannerCG：代码图谱 MCP 称可让编码 Agent 少用至多 50% token",
+     "summary": "SpannerCG 以 MIT 许可开源，把仓库的符号定义、调用路径与跨仓依赖索引进 Cloud Spanner，Agent 经 MCP 一次查询即可拿到相关代码切片。Google 内部 A/B 测试称 token 减少至多 50%、工具调用减少至多 65%，尚无第三方评测；共享部署需付费 Spanner Enterprise 实例。",
+     "url": "https://aitamer.news/posts/google-cloud-spannercg-open-source-code-graph-mcp-coding-agents/",
+     "source": "AI Tamer（引 Google Cloud 博客）｜2026-12-20（12 月 18 日发布）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Vercel Token Pass 降至每月 5 美元：Hobby 档可用，最高 100 美元开源模型额度",
+     "summary": "Token Pass 分两档：5 美元/月最高 100 美元牌价额度（每 5 小时窗口上限为月额度的 20%），20 美元/月 Plus 档最高 200 美元且无窗口限制；Hobby 与 Pro 团队均可订阅，全部请求零数据留存。实际额度按模型折算，GLM 5.3 可达全额，DeepSeek V4.1 Flash 为 50 美元，Kimi 等为 25 美元。",
+     "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+     "source": "Vercel 官方更新日志｜2026-12-18",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "北京人形发布天轶 3.0 量产级轮式人形机器人：单臂最高负载 11 公斤",
+     "summary": "北京人形机器人创新中心发布面向工业制造、物流仓储、电力运检与科研实验的天轶 3.0：单臂最高负载 11 公斤，作业覆盖地面至 2 米，平均无故障工作时间达千小时级，配套「开物」工具链与自主标定；同场启动五年 30 亿元生态资源的「共生计划」。价格与交付时间未公布。",
+     "url": "https://news.mydrivers.com/1/1174/1174653.htm",
+     "source": "快科技｜2026-12-19",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -418,19 +408,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。"
+     "text": "OpenAI 发布 BSD 秩猜想证明宣称，Lean 形式化经 MIT 研究者独立重放 48 项检查全过，但定义审计与同行评审未完成——今日最重要。"
     },
     {
-     "title": "Meta 与英伟达同日放",
-     "text": "Meta 与英伟达同日放出面向本地/单卡 Agent 的开放权重模型：30B 的 Muse Glimmer 1.5 与 30B-A3B 的 Nemotron-Labs Cascade-3。"
+     "title": "编程 Agent 凭据成",
+     "text": "编程 Agent 凭据成攻击目标：fork PR 窃取 Gemini CLI 密钥并出现第二波，Vite 漏洞在野利用专偷 Claude Code/Codex 登录。"
     },
     {
      "title": "速览",
-     "text": "DeepSeek 公开 3FS vnext 与生产级 KV Cache 数据，V4-Pro 命中率平均 97.6%；Anthropic 市值首次收于 2 万亿美元上方。"
+     "text": "Google 开源 SpannerCG 代码图谱 MCP，称可让编码 Agent 少用至多 50% token；Vercel Token Pass 降至每月 5 美元。"
     }
    ],
-   "highlight": "Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。",
-   "date": "2026-12-20"
+   "highlight": "OpenAI 发布 BSD 秩猜想证明宣称，Lean 形式化经 MIT 研究者独立重放 48 项检查全过，但定义审计与同行评审未完成——今日最重要。",
+   "date": "2026-12-21"
   }
  },
  "digest": [
@@ -440,10 +430,10 @@
   },
   {
    "title": "速览",
-   "text": "Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。"
+   "text": "OpenAI 发布 BSD 秩猜想证明宣称，Lean 形式化经 MIT 研究者独立重放 48 项检查全过，但定义审计与同行评审未完成——今日最重要。"
   }
  ],
- "intro": "Leonxlnx/cinetic 连续第二天登顶日榜（24h +1,369，7d +4,287，总数 6,852），google/GNM 单日从 +351 跳到 +1,240、总数冲到 4,209，12-17 发布的 GNM Prediction 正在发酵。 Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。",
+ "intro": "Leonxlnx/cinetic 连续第二天登顶日榜（24h +1,369，7d +4,287，总数 6,852），google/GNM 单日从 +351 跳到 +1,240、总数冲到 4,209，12-17 发布的 GNM Prediction 正在发酵。 OpenAI 发布 BSD 秩猜想证明宣称，Lean 形式化经 MIT 研究者独立重放 48 项检查全过，但定义审计与同行评审未完成——今日最重要。",
  "tasks": [
   {
    "icon": "GH",
@@ -460,5 +450,5 @@
  ],
  "date": "2026-12-21",
  "issue": "082",
- "updatedAt": "00:31 更新"
+ "updatedAt": "00:59 更新"
 }
