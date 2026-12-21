@@ -1,0 +1,464 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Anthropic 下一代 Opus 将封堵 LLM 预训练研究，公开模型被有意「限速」",
+     "summary": "Anthropic 12 月 18 日宣布扩大 Claude 的 AI 研究护栏：下一代 Opus 将拒绝涉及预训练数据、tokenizer、模型架构、优化器与 scaling 的请求，不分模型规模；同时调整公开模型的训练方式，使其在这类工作上进步更慢，目标是不远超 Claude Opus 5.5 的水平。金融、推荐、反欺诈等非 LLM 机器学习不在封堵范围。",
+     "url": "https://www.moneycontrol.com/news/business/anthropic-tightens-claude-safeguards-delays-next-major-ai-training-run-by-six-weeks-14107658.html",
+     "source": "Reuters（经 Moneycontrol）｜2026-12-19",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Meta 开源 Muse Glimmer 1.5：30B 多模态模型，Apache 2.0，单张消费级 GPU 可跑 Agent",
+     "summary": "Muse Glimmer 1.5 为 30B 稠密多模态模型（文本/图像/视频输入），Apache 2.0 许可，上下文超过 100 万 tokens；同步发布 INT4/NVFP4 量化权重与投机解码草稿模型，4-bit KV Cache 下 32GB 内存可容纳百万级上下文。Artificial Analysis 给其 Intelligence Index v5.1 为 31 分，称是 40B 以下开放权重模型最高。",
+     "url": "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/",
+     "source": "Meta 发布（AI Frontier Post 报道）｜2026-12-18 发布，12-19 进入 Ollama",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "英伟达开放 Nemotron-Labs Cascade-3：30B MoE 仅激活 3B，主打 Agent 编程",
+     "summary": "Cascade-3-30B-A3B 总参数约 30B、每 token 激活约 3B，混合 Mamba/MoE/注意力架构，上下文约 100 万 tokens，权重以 OpenMDW 1.1 许可发布于 Hugging Face。英伟达称其用近 100 万个软件工程、终端、安全等环境任务做 Cascade RL 与多域蒸馏；自测 SWE-bench Verified 75.7、Terminal-Bench 2.1 为 85.3。",
+     "url": "https://growthengineer.ai/news/nvidia-releases-nemotron-cascade-3-open-30b-coding-agent-model",
+     "source": "NVIDIA（GrowthEngineer 报道）｜2026-12-18 发布",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "DeepSeek 开源 3FS vnext 并公开系统论文：1 EiB 存储，KV Cache 命中率最高 97.6%",
+     "summary": "DeepSeek 将分布式文件系统 3FS 的 vnext 分支以 MIT 许可开源，并发布 15 页系统论文：多集群总存储约 1 EiB，其中约 100 PiB SSD 专用于推理 KV Cache；新增纠删码与直连存储服务器的 KVCache chunk API。一周生产数据显示 V4-Flash 缓存命中率平均 95.0%、V4-Pro 平均 97.6%，聚合读带宽平均 6.3 TiB/s、单请求中位读延迟 14.7ms。",
+     "url": "https://tpsreport.news/news/deepseek-3fs-vnext-open-source-kvcache-erasure-coding",
+     "source": "DeepSeek GitHub 与系统论文（TPS Report 报道）｜2026-12-19",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Claude Code 2.1.353：MCP 服务器 Skills 正式可用，auto mode 2027 年 2 月起强制服务端检查",
+     "summary": "Claude Code 2.1.353 使 MCP 服务器提供的 Skills 进入 GA，`claude -p --output-format json` 新增 `earlier_results`（后台任务开启新一轮时返回此前轮次答案），并加入自托管 runner 公测与 Opus 4.1 退役警告（Bedrock 上 2027-01-08 退役）。另据文档变更，2027-02-16 起 auto mode 要求服务端安全检查，需升级",
+     "url": "https://www.megachangelog.com/changes/claude-code/claude-code-2-1-353-release-66e7e8d",
+     "source": "Anthropic 更新日志（MegaChangelog 汇总）｜2026-12-19",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Anthropic 更新 FlashProve：可验证推理效率最高提升 30 倍，可证明护栏已执行",
+     "summary": "开源研究原型 FlashProve 更新后，1k-token 请求的证明吞吐从 110 tokens/s 提升至每张 H100 最高 3,680 tokens/s，官方称效率最高提升 30 倍；新增隐藏模型架构的变体（2,900 tokens/s）与「护栏已在请求和回复上执行」的密码学证明。证明开销估计为 vLLM prefill 的 3–5 倍，隐藏架构时 4–7 倍。",
+     "url": "https://growthengineer.ai/news/anthropic-flashprove-update-proves-model-replies-30x-faster",
+     "source": "Anthropic（GrowthEngineer 报道）｜2026-12-18",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Google 发布 Model Specializer：让领域专家用对话完成模型微调，审计 Agent 把关指标",
+     "summary": "Model Specializer 是实验性自主 Agent 系统：用户给出数据与自然语言目标后，系统自动做数据校验、方法学检查，并在监督微调（SFT）与提示优化（APO）之间路由，独立 Auditor Agent 核对每个指标是否来自沙箱执行记录。Google 模拟评测称平均约 5 轮对话、1.5 小时内完成，五个核心任务中 76% 运行取得提升，开放权重模型平均 +11.7 个百分点。",
+     "url": "https://ai.senel.tr/en/a/2026-12-18-google-model-specializer",
+     "source": "Google Research｜2026-12-18",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "Anthropic 股价单日涨 12.78%，市值首次收于 2 万亿美元上方",
+     "summary": "Anthropic 股价 12 月 18 日收于纪录高位 155.07 美元，单日上涨 12.78%，按流通股计市值约 2.05–2.07 万亿美元，为首次收于 2 万亿美元上方；公司将于 12 月 21 日开盘前加入纳斯达克 100，摩根大通估计指数被动买入需求约 187–190 亿美元。",
+     "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19",
+     "source": "Business Today｜2026-12-19",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "英伟达要求 AI 云厂商审查「客户的客户」，出口合规负担下沉",
+     "summary": "据报道，美国 11 月收紧出口规则后，英伟达向 AI 云运营商下发合规文件，要求其不仅审查直接客户，还要审查通过客户购买算力的下游用户，保存审查记录并在英伟达要求时提供，同时报告已知或疑似违规。英伟达对此未予置评。",
+     "url": "https://siagentnews.com/articles/nvidia-orders-ai-cloud-partners-to-vet-customers-customers-over-china-cda897.html",
+     "source": "SI Agent News（引合规文件与知情人士）｜2026-12-19",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Leonxlnx/cinetic",
+     "summary": "解决了\"独立开发者做产品发布短片要外包或硬学动效\"的问题；连续两天日榜第一（24h +1,369、7d +4,287），给 coding agent 一份简报就交回影片加可改代码；适合要发版、做功能演示的人装进现有 agent 试一次，值得亲自体验。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "trend": "+1,369",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "google/GNM",
+     "summary": "Google 开源的参数化人体模型生态，目标是做最准确完整的 3D 参数化人体模型。 GNM Head 高保真统计 3D 人头模型；12-17 新发布的 GNM Prediction 单目推理与拟合套件；Apache-2.0 协议，可商用。",
+     "url": "https://github.com/google/GNM",
+     "trend": "+1,240",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "immich-app/immich",
+     "summary": "高性能自托管照片与视频管理方案，Google Photos 的开源替代。 自托管相册与自动备份；人脸识别、智能搜索等本地 AI 功能；多端客户端齐全。",
+     "url": "https://github.com/immich-app/immich",
+     "trend": "+682",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "debpalash/VoiceStudio",
+     "summary": "全本地运行的开源 AI 语音工作室，定位 ElevenLabs 的本地替代。 语音克隆、音色设计、视频配音、听写转录与朗读；宣称支持 646 种语言；可跑在笔记本、桌面、服务器乃至手机平板。",
+     "url": "https://github.com/debpalash/VoiceStudio",
+     "trend": "+659",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "sickn33/agentic-awesome-skills",
+     "summary": "面向 Claude Code、Codex、Cursor、Gemini CLI 的可复用 agent skills 大合集。 宣称 3,823+ 个 skills；AAS Core 提供本地目录发现；跨多个 coding agent 复用同一套技能。",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "trend": "+613",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先的 AI 会议记事本，不用机器人入会，录音与笔记都留在本机。 本地 SQLite 存储；自带 API key（BYOK）；Rust/GPUI 原生应用，定位 Granola 类产品的开源替代。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "trend": "+533",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "google-research/harness2",
+     "summary": "Google Research 的递归 agent harness 框架，研究如何自动优化 agent 外围系统本身。 任务级递归优化执行 harness；模型权重固定、只调 prompts/工具/记忆/编排；附 JobBench 等基准与论文。",
+     "url": "https://github.com/google-research/harness2",
+     "trend": "+352",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "HiveForensics-AI/knolo-core",
+     "summary": "让 agent 之间以可验证文件形式共享知识的开源框架。 知识打包为可移植的 Knowledge Image 并以 digest 固定；本地挂载查询、返回 receipt 与 state root 做完整性校验；本地优先、确定性检索，不绑定模型。",
+     "url": "https://github.com/HiveForensics-AI/knolo-core",
+     "trend": "+327",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "antirez/ds4",
+     "summary": "Redis 作者 antirez 写的 DeepSeek 4 Flash/PRO 本地推理引擎。 支持 Metal、CUDA、ROCm 三种后端；C 语言实现、极简依赖；面向本地跑大模型的个人用户。",
+     "url": "https://github.com/antirez/ds4",
+     "trend": "+202",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "1jehuang/jcode",
+     "summary": "Rust 写的高速 coding agent harness，为重度多 agent 开发工作流而生。 Rust 原生性能；面向多 agent 并行开发场景优化；2026 年初创建、迭代活跃。",
+     "url": "https://github.com/1jehuang/jcode",
+     "trend": "+180",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "agent 编排断层领先，周增连续多日维持在 1.9 万量级、较昨日口径（+19,157）还在扩大。",
+     "url": "https://github.com/stablyai/orca",
+     "stars": "198.9k",
+     "trend": "+19,558",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增较昨日（+11,610）略降但仍居第二。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "29.1k",
+     "trend": "+11,319",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "21.1k",
+     "trend": "+9,491",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "mattpocock/skills",
+     "summary": "\"给真工程师的 skills\"长尾惊人，周增首次以完整口径进入本榜。",
+     "url": "https://github.com/mattpocock/skills",
+     "stars": "353.8k",
+     "trend": "+7,773",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "mksglu/context-mode",
+     "summary": "给 coding agent 省上下文，周增较昨日（+5,515）回落。",
+     "url": "https://github.com/mksglu/context-mode",
+     "stars": "43.2k",
+     "trend": "+4,725",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "magnitudedev/magnitude",
+     "summary": "把模型摊到 GPU/内存/SSD 的本地推理引擎，周增基本持平。",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "stars": "23.4k",
+     "trend": "+4,510",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，周增较昨日（+4,166）继续扩大。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "74.4k",
+     "trend": "+4,495",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Leonxlnx/cinetic",
+     "summary": "日周双榜同进，本周增量占总数六成以上。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "6.9k",
+     "trend": "+4,287",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "openai/plugins",
+     "summary": "官方 Codex 插件规范合集，周增较昨日（+3,634）继续扩大。",
+     "url": "https://github.com/openai/plugins",
+     "stars": "12.4k",
+     "trend": "+3,746",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "NousResearch/hermes-agent",
+     "summary": "\"与你一起成长\"的 agent，周增较昨日（+3,944）略降。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "stars": "274.9k",
+     "trend": "+3,706",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "the-shop/mitnc",
+     "summary": "一份\"MIT + NO CLAUDE\"许可证文本：对所有人宽松，唯独排除 Anthropic。 MIT 式授权（复制、修改、商用）但明确排除 Anthropic 及其关联方、爬虫与训练管线；保留文本与数据挖掘权利；起因是 Anthropic 12-18 宣布限制公众 LLM 预训练研究的声明（据仓库 README 引述）。",
+     "url": "https://github.com/the-shop/mitnc",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "jonathanmuller/NoModem",
+     "summary": "用 5 美元 ESP32-S3 的 Wi-Fi 射频做软件定义 LTE 手机，无基带芯片、无实体 SIM。 基于 esp-sdr 读取/发射原始 I/Q 采样；自研 LTE 信号处理与协议栈（部分借鉴 srsRAN）；SoftSIM + 真实 IP、UDP/TCP socket，附只收不发的基站扫描器。",
+     "url": "https://github.com/jonathanmuller/NoModem",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "skuza-oss/vodka",
+     "summary": "Windows 上的 Xbox Series 游戏兼容层（D3D12），主打高帧率与开箱即用。 独立 x64 兼容层 + 桌面启动器；手写/适配的替代 HLSL 着色器；仓库声明不含任何游戏文件，需自备游戏副本。",
+     "url": "https://github.com/skuza-oss/vodka",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "ACE-Music/ACE-Music-V1-Flash",
+     "summary": "本地文本生成完整歌曲的模型，宣称生成速度快于播放速度。 循环式 2B 语言模型 + DiT + 音频解码器；支持 MLX、PyTorch/vLLM 与 C++ 多种运行时；全本地运行。",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "gary23w/f-ck_data_brokers",
+     "summary": "一个帮你向数据经纪商批量发送 opt-out 与删除请求的免费 Python 脚本。 自动生成并发送退出/删除请求；开源可审计；面向个人隐私自助清理。",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "Leonxlnx/cinetic 连续第二天登顶日榜（24h +1,369，7d +4,287，总数 6,852），google/GNM 单日从 +351 跳到 +1,240、总数冲到 4,209，12-17 发布的 GNM Prediction 正在发酵。"
+    },
+    {
+     "title": "本地优先继续扩散",
+     "text": "本地优先继续扩散：debpalash/VoiceStudio（24h +659，总数 131,487）首次进入本报告视野，主打全本地语音克隆/配音；fastrepl/anarlog（+533）、immich-app/immich（+682）同步走高。"
+    },
+    {
+     "title": "新项目出现两个话题变量",
+     "text": "新项目出现两个话题变量：the-shop/mitnc 创建 2 天达 12,223 Star（一份排除 Anthropic 的 MIT 变体许可证），jonathanmuller/NoModem 创建 4 天达 7,607 Star（用 5 美元 ESP32-S3 的 Wi-Fi 射频做软件定义 LTE）；anthropics/rattle 净增约 +4,756 至 25,683、freefall 净增约 +2,311 至 36,113，热度未退。"
+    }
+   ],
+   "highlight": "Leonxlnx/cinetic 连续第二天登顶日榜（24h +1,369，7d +4,287，总数 6,852），google/GNM 单日从 +351 跳到 +1,240、总数冲到 4,209，12-17 发布的 GNM Prediction 正在发酵。",
+   "date": "2026-12-21"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。"
+    },
+    {
+     "title": "Meta 与英伟达同日放",
+     "text": "Meta 与英伟达同日放出面向本地/单卡 Agent 的开放权重模型：30B 的 Muse Glimmer 1.5 与 30B-A3B 的 Nemotron-Labs Cascade-3。"
+    },
+    {
+     "title": "速览",
+     "text": "DeepSeek 公开 3FS vnext 与生产级 KV Cache 数据，V4-Pro 命中率平均 97.6%；Anthropic 市值首次收于 2 万亿美元上方。"
+    }
+   ],
+   "highlight": "Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。",
+   "date": "2026-12-20"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "Leonxlnx/cinetic 连续第二天登顶日榜（24h +1,369，7d +4,287，总数 6,852），google/GNM 单日从 +351 跳到 +1,240、总数冲到 4,209，12-17 发布的 GNM Prediction 正在发酵。"
+  },
+  {
+   "title": "速览",
+   "text": "Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。"
+  }
+ ],
+ "intro": "Leonxlnx/cinetic 连续第二天登顶日榜（24h +1,369，7d +4,287，总数 6,852），google/GNM 单日从 +351 跳到 +1,240、总数冲到 4,209，12-17 发布的 GNM Prediction 正在发酵。 Anthropic 宣布下一代 Opus 将拒绝 LLM 预训练研究，并有意让公开模型在这类能力上变慢——这是今天最重要的一条。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-21",
+ "issue": "082",
+ "updatedAt": "00:31 更新"
+}
