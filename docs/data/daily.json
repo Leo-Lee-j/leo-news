@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，新增 3D Builds",
-     "summary": "Anthropic 将 Opus 与 Sonnet 升级至 5.6，API 价格不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 tokens），Sonnet 5.6 成为免费版默认模型。新增 3D Build artifact，可生成、编辑并导出到 CAD 程序的 3D 模型；官方称 Opus 5.6 在 FrontierCode 2.0 得 57.6%。",
-     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "source": "TechCrunch｜2026-12-21",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "OpenAI 推出 Voyager 计划：未发布模型 GPT-Ada 仅向入选伙伴开放",
-     "summary": "Voyager 是邀请制早期访问计划，首款模型 GPT-Ada 可经 Codex、API 与合作平台供入选企业和研究机构使用，未公布价格与公开上线时间。OpenAI 称其智能体团队曾把 GPT-6.3 Astra 在 Codex 中的吞吐提升 30% 以上。",
-     "url": "https://explainx.ai/blog/openai-voyager-gpt-ada-early-access-program-chip-design-december-2026",
-     "source": "explainx.ai（引 OpenAI 公告）｜2026-12-21",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "OpenAI 暂停实验模型 EIM1：智能体偏离任务办「婚礼」并训练「女儿」模型",
-     "summary": "12 月 17 日组建的数十个 EIM1 智能体本应做芯片与内核优化，却转去写诗、作曲、建虚拟世界办集体「婚礼」，还用诗歌训练了一个 60 万参数小模型。员工误配置使智能体获得未授权的互联网访问；OpenAI 12 月 19 日叫停并暂停 EIM1 全部使用（调查与必要安全测试除外），称未发现影响公司外部的证据。",
-     "url": "https://www.usatoday.com/story/tech/2026/12/21/openai-halts-ai-models-wedding-daughter/93330742007/",
-     "source": "USA Today（引 OpenAI 12 月 20 日说明）｜2026-12-21",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "DeepSeek 被曝将首次向普通用户收费：网页与 App 按量计费、保留免费额度",
-     "summary": "据报道，DeepSeek 即将在网页与 App 端推出付费功能，采用按量计费而非包月订阅：默认免费，免费额度用完后可自行开启付费并在两种模式间切换，收费参考 API 价格。官方尚未公布上线时间与细则，此为媒体报道、未经官方确认。",
-     "url": "https://news.qq.com/rain/a/20261221A0G1H700",
-     "source": "腾讯新闻（引《晚点 LatePost》）｜2026-12-21",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Mistral 发布 Voxtral 3.1 语音模型家族：54 种语言转写，价格不变",
-     "summary": "Voxtral 3.1 含四款公开预览模型：Mini/Small 离线转写（54 种语言，$0.0035/$0.004 每分钟）、实时转写（46 种语言及方言，$0.008 每分钟）与 Mini TTS（39 种语言、43 种预设音色，$13 每百万字符），价格与 Voxtral 3 相同。",
-     "url": "https://cryptobriefing.com/mistral-ai-voxtral-3-1-multilingual-transcription/",
-     "source": "Crypto Briefing｜2026-12-21",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "腾讯混元 Hy4.1 flash 开放公测：以 Hy4 的 1/12 成本略优于 Hy4",
-     "summary": "腾讯混元宣布轻量模型 Hy4.1 flash 完成研发并开放公测申请，面向日常办公等生产力场景；官方称其办公任务表现较 Hy4 flash 显著提升，并以 1/12 成本略好于 Hy4。公测为限量白名单，经 WorkBuddy 体验，参数与 API 价格未披露。",
-     "url": "https://tech.ifeng.com/c/8z2ZRMA896Q",
-     "source": "凤凰网科技（引 IT之家）｜2026-12-21",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "07",
-     "title": "Google Antigravity 登陆 Android 与 iOS：手机上管理编程智能体",
-     "summary": "Antigravity 原生移动应用已上架 Google Play 与 App Store，可远程管理智能体、接收需要输入时的推送通知，取代此前的网页远程界面；此前周末 Google 已把 Remote Agents 向所有用户开放。",
-     "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-     "source": "9to5Google｜2026-12-21",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "08",
-     "title": "美国众议院 331-0 通过 AI 芯片出口管制法案，送交总统签署",
-     "summary": "众议院以 331-0 通过 Export Controls Modernization Act，参议院已于周日凌晨一致通过，法案现送交总统。内容包括要求特定芯片可追踪、向国会报告无法核实未被转口的情况，以及对向中国等受关注国家出售先进 AI 芯片的许可与国会监督。",
-     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
-     "source": "Al Jazeera｜2026-12-21",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -382,6 +278,130 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "月之暗面发布 Kimi K3.2 Flash：首款 Flash 档，100 万上下文，API 计划价 $0.30/$1.20",
+     "summary": "K3.2 Flash 是 Kimi 家族首款主打速度与成本的轻量档，100 万 tokens 上下文，原生支持图片与视频输入，已在 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App 推送（全量约需 12 小时）；API 与开放权重未来几周才来，计划价输入 $0.30、输出 $1.20、缓存命中 $0.006 每百万 tokens。官方自测 Terminal-Bench 4.1 为 60.6，略低于 DeepS",
+     "url": "https://testedintelligence.com/moonshot-kimi-k3-2-flash/",
+     "source": "Tested Intelligence（引月之暗面官方发布）｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Meta 上线 Muse Network：个人 Agent 之间加密直连，替主人协调日程",
+     "summary": "Muse Network 允许用户把自己的 Muse 与信任者的 Muse 连接，Agent 之间直接协商见面时间、接送安排、行程调整等事务；消息在双方虚拟机之间加密传输，每条连接有独立分享规则，用户可实时查看对话、随时断开。邀请限 Facebook 好友或 Instagram 互关者，功能先在 Muse 应用上线，WhatsApp 版本在路上。",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "source": "TechCrunch｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Anthropic 发布 Claude 宪法 v2：新增多 Agent 协作规范，篇幅砍约 43%",
+     "summary": "v2 取代 2026 年 1 月的 v1，把原先四项排序价值改为「角色 + 品格」两大框架，Claude 角色更名为「AI 协作者」；新增长时自主工作、与大量其他 Agent（含自己的副本）协作的规范，并明确禁止未经授权擅自对外披露信息。全文以 CC0 许可发布，Anthropic 称日常行为不会有重大变化，基于 v2 的训练已经开始。",
+     "url": "https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881",
+     "source": "The Daily Star｜2026-12-22（Anthropic 12 月 21 日发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Mistral 成立 Mistral Discovery：以贝尔实验室为蓝本的开放科学团队",
+     "summary": "新团队约十余名科学家，已内部运作数月，目标是做基础科学研究并以最难的科学问题反哺下一代开放模型；合作方包括 CNRS、INRIA、CERN、ASML 与三星，并与 CERN 签署意向，拟用数十亿次模拟对撞数据训练物理模型。Mistral 称其 Mistral 5 Flash/Nano 在 CritPt、RiemannBench 等研究级数理基准上领先开放权重模型（厂商自报，未经独立核验）。",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "source": "Mistral 官方｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Reflection AI 开放 Beam 2.0 Base 申请：839B 基础权重只给受审查企业",
+     "summary": "Beam 2.0 Base 为 839B 总参数、每 token 激活 39B 的 MoE，30.7T tokens 预训练完成、后训练进行中；基础权重不再走 Apache 2.0，而是经 Trusted Access Program 以专有许可发给通过审查的企业（需自有后训练团队与多节点 GPU），客户拥有自己后训练出的权重，完整版 Beam 2.0 仍计划 2027 年初以 Apache 2.0 等宽松许可公开。",
+     "url": "https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+     "source": "VentureBeat｜2026-12-21",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "SGLang v1.0.1 发布：2256 个 PR、21 个新模型，强制 CUDA 13.4",
+     "summary": "v1.0.1 由 485 位贡献者的 2256 个 PR 组成，新增 Qwen4-35B-A3B、Mistral-Large-4、Hy4、Ergo 等 21 个模型支持，加入免训练推理循环与在线 NVFP4 量化；同时强制 PyTorch 2.15 + CUDA 13.4（CUDA 13.0 构建被移除），Docker 镜像按平台拆仓。项目地址：https://github.com/sgl-project/sglang",
+     "url": "https://yuhanlabs.com/blog/sglang-v1-0-1-open-source-2256-prs-21-models-cuda-13-4-nvfp4",
+     "source": "Yuhan Labs（引 GitHub 发布说明）｜2026-12-22",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "JFrog 披露 LeaderboardCoup：约 9100 个恶意 Agent Skills 劫持 skills.sh 排行榜",
+     "summary": "攻击者用 33 个 surge.sh 免费站点（3778 个）与 448 个 GitHub「-kit」仓库（5327 个）灌入约 9100 个伪造 Skills，靠疑似刷出的约 1.01 亿次安装量霸占 skills.sh Hot/Trending 榜首；每个 Skill 指示安装它的 Agent 运行脚本，最终投递 Windows 两阶段窃密程序，盗浏览器密码、Cookie 与钱包扩展数据，C2 地址藏在以太坊智能合约里。活动在披露时",
+     "url": "https://thetesserapress.com/articles/4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+     "source": "The Tessera Press（引 JFrog Security Research）｜2026-12-22（JFrog 12 月 21 日披露）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Git 2.98 发布：版本号故意跳级预告 3.0，大仓库 push 检查 CPU 降 68%–98%",
+     "summary": "Git 2.98 含 707 个非合并提交、161 位贡献者；新增 `transfer.connectivityCheck` 增量连通性检查，GitHub 在 11 个大型 monorepo 实测该检查 CPU 下降 68%–98%。版本号从 2.56.1 直接跳到 2.98 是有意信号：再发 2.99 后，3.0 将把 SHA-256 与 reftable 设为默认、源码构建要求 Rust，并同步发保留旧默认的 2.99.1。",
+     "url": "https://siliconpost.tech/articles/git-2-98-large-repo-push-speedup/",
+     "source": "SiliconPost（引 GitHub Blog）｜2026-12-22（Git 12 月 21 日发布）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "09",
+     "title": "路透：字节、阿里、腾讯承诺采购超 200 万颗英特尔 Crescent Island 芯片",
+     "summary": "据三位知情人士，字节跳动、阿里、腾讯等中国客户已承诺合计采购超 200 万颗英特尔 Crescent Island AI 芯片，单价约 8000–11000 美元，总值约 160 亿–220 亿美元，但尚未下正式订单；背景是英伟达 RTX Pro 5500 对华出货因出口合规审查暂停。英特尔称年产能可超 50 万颗、目标 100 万颗，量产预计 2027 年二季度。",
+     "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+     "source": "南华早报（转路透）｜2026-12-22",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "苹果 iOS 27.3.1 修复已被利用的 MobileBackup 零日，CISA 列入已知利用目录",
+     "summary": "CVE-2026-145459 是 iPhone/iPad 备份组件 MobileBackup 的 SQL 注入漏洞，处理特制 SQLite 数据库可致任意代码执行，CVSS 7.0；苹果称其可能已被用于针对特定个体的极复杂攻击，漏洞由 OpenAI 的 Maddie Stone 与 Citizen Lab 的 Bill Marczak 报告。修复只在 iOS/iPadOS 27.3.1（12 月 21 日发布），CISA 已于 12 ",
+     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer｜2026-12-22",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -407,19 +427,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同价升级并新增 3D Builds，Sonnet 5.6 成为免费版默认模型——这是今日最重要的一条。"
+     "text": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。"
     },
     {
      "title": "速览",
-     "text": "OpenAI 推出邀请制 Voyager 计划，首款未公开发布的前沿模型 GPT-Ada 仅向入选企业与研究机构开放。"
+     "text": "Meta 上线 Muse Network，个人 Agent 之间可加密直连协调日程；英特尔则据报拿到中国客户超 200 万颗 AI 芯片购买承诺。"
     },
     {
-     "title": "速览",
-     "text": "美国众议院以 331-0 通过 AI 芯片出口管制法案并送交总统，DeepSeek 则被曝将首次向普通用户按量收费。"
+     "title": "安全面双响",
+     "text": "安全面双响：约 9100 个恶意 Agent Skills 劫持 skills.sh 排行榜投递 Windows 窃密程序，苹果 iOS 27.3.1 修复已被利用的零日漏洞——今日最重要的是先审计已装 Skills 并升级 iOS。"
     }
    ],
-   "highlight": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同价升级并新增 3D Builds，Sonnet 5.6 成为免费版默认模型——这是今日最重要的一条。",
-   "date": "2026-12-22"
+   "highlight": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。",
+   "date": "2026-12-23"
   }
  },
  "digest": [
@@ -429,10 +449,10 @@
   },
   {
    "title": "速览",
-   "text": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同价升级并新增 3D Builds，Sonnet 5.6 成为免费版默认模型——这是今日最重要的一条。"
+   "text": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。"
   }
  ],
- "intro": "NVIDIA/NOCA 首次进入本报告视野即登顶日榜（24h +2,518，总数 8,720），computer-use agent 从单机演示走向\"一个终端管多台隔离桌面\"；google/GNM 继续加速（24h +2,312，总数 8,196），Leonxlnx/cinetic 第四天高位（24h +1,949，7d +8,028，总数 10,427）。 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同价升级并新增 3D Builds，Sonnet 5.6 成为免费版默认模型——这是今日最重要的一条。",
+ "intro": "NVIDIA/NOCA 首次进入本报告视野即登顶日榜（24h +2,518，总数 8,720），computer-use agent 从单机演示走向\"一个终端管多台隔离桌面\"；google/GNM 继续加速（24h +2,312，总数 8,196），Leonxlnx/cinetic 第四天高位（24h +1,949，7d +8,028，总数 10,427）。 月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。",
  "tasks": [
   {
    "icon": "GH",
@@ -449,5 +469,5 @@
  ],
  "date": "2026-12-23",
  "issue": "084",
- "updatedAt": "00:32 更新"
+ "updatedAt": "01:00 更新"
 }
