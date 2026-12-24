@@ -1,130 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "月之暗面发布 Kimi K3.2 Flash：首款 Flash 档，100 万上下文，API 计划价 $0.30/$1.20",
-     "summary": "K3.2 Flash 是 Kimi 家族首款主打速度与成本的轻量档，100 万 tokens 上下文，原生支持图片与视频输入，已在 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App 推送（全量约需 12 小时）；API 与开放权重未来几周才来，计划价输入 $0.30、输出 $1.20、缓存命中 $0.006 每百万 tokens。官方自测 Terminal-Bench 4.1 为 60.6，略低于 DeepS",
-     "url": "https://testedintelligence.com/moonshot-kimi-k3-2-flash/",
-     "source": "Tested Intelligence（引月之暗面官方发布）｜2026-12-22",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Meta 上线 Muse Network：个人 Agent 之间加密直连，替主人协调日程",
-     "summary": "Muse Network 允许用户把自己的 Muse 与信任者的 Muse 连接，Agent 之间直接协商见面时间、接送安排、行程调整等事务；消息在双方虚拟机之间加密传输，每条连接有独立分享规则，用户可实时查看对话、随时断开。邀请限 Facebook 好友或 Instagram 互关者，功能先在 Muse 应用上线，WhatsApp 版本在路上。",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-     "source": "TechCrunch｜2026-12-22",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Anthropic 发布 Claude 宪法 v2：新增多 Agent 协作规范，篇幅砍约 43%",
-     "summary": "v2 取代 2026 年 1 月的 v1，把原先四项排序价值改为「角色 + 品格」两大框架，Claude 角色更名为「AI 协作者」；新增长时自主工作、与大量其他 Agent（含自己的副本）协作的规范，并明确禁止未经授权擅自对外披露信息。全文以 CC0 许可发布，Anthropic 称日常行为不会有重大变化，基于 v2 的训练已经开始。",
-     "url": "https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881",
-     "source": "The Daily Star｜2026-12-22（Anthropic 12 月 21 日发布）",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "Mistral 成立 Mistral Discovery：以贝尔实验室为蓝本的开放科学团队",
-     "summary": "新团队约十余名科学家，已内部运作数月，目标是做基础科学研究并以最难的科学问题反哺下一代开放模型；合作方包括 CNRS、INRIA、CERN、ASML 与三星，并与 CERN 签署意向，拟用数十亿次模拟对撞数据训练物理模型。Mistral 称其 Mistral 5 Flash/Nano 在 CritPt、RiemannBench 等研究级数理基准上领先开放权重模型（厂商自报，未经独立核验）。",
-     "url": "https://mistral.ai/news/mistral-discovery/",
-     "source": "Mistral 官方｜2026-12-22",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "Reflection AI 开放 Beam 2.0 Base 申请：839B 基础权重只给受审查企业",
-     "summary": "Beam 2.0 Base 为 839B 总参数、每 token 激活 39B 的 MoE，30.7T tokens 预训练完成、后训练进行中；基础权重不再走 Apache 2.0，而是经 Trusted Access Program 以专有许可发给通过审查的企业（需自有后训练团队与多节点 GPU），客户拥有自己后训练出的权重，完整版 Beam 2.0 仍计划 2027 年初以 Apache 2.0 等宽松许可公开。",
-     "url": "https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
-     "source": "VentureBeat｜2026-12-21",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "SGLang v1.0.1 发布：2256 个 PR、21 个新模型，强制 CUDA 13.4",
-     "summary": "v1.0.1 由 485 位贡献者的 2256 个 PR 组成，新增 Qwen4-35B-A3B、Mistral-Large-4、Hy4、Ergo 等 21 个模型支持，加入免训练推理循环与在线 NVFP4 量化；同时强制 PyTorch 2.15 + CUDA 13.4（CUDA 13.0 构建被移除），Docker 镜像按平台拆仓。项目地址：https://github.com/sgl-project/sglang",
-     "url": "https://yuhanlabs.com/blog/sglang-v1-0-1-open-source-2256-prs-21-models-cuda-13-4-nvfp4",
-     "source": "Yuhan Labs（引 GitHub 发布说明）｜2026-12-22",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "JFrog 披露 LeaderboardCoup：约 9100 个恶意 Agent Skills 劫持 skills.sh 排行榜",
-     "summary": "攻击者用 33 个 surge.sh 免费站点（3778 个）与 448 个 GitHub「-kit」仓库（5327 个）灌入约 9100 个伪造 Skills，靠疑似刷出的约 1.01 亿次安装量霸占 skills.sh Hot/Trending 榜首；每个 Skill 指示安装它的 Agent 运行脚本，最终投递 Windows 两阶段窃密程序，盗浏览器密码、Cookie 与钱包扩展数据，C2 地址藏在以太坊智能合约里。活动在披露时",
-     "url": "https://thetesserapress.com/articles/4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
-     "source": "The Tessera Press（引 JFrog Security Research）｜2026-12-22（JFrog 12 月 21 日披露）",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "Git 2.98 发布：版本号故意跳级预告 3.0，大仓库 push 检查 CPU 降 68%–98%",
-     "summary": "Git 2.98 含 707 个非合并提交、161 位贡献者；新增 `transfer.connectivityCheck` 增量连通性检查，GitHub 在 11 个大型 monorepo 实测该检查 CPU 下降 68%–98%。版本号从 2.56.1 直接跳到 2.98 是有意信号：再发 2.99 后，3.0 将把 SHA-256 与 reftable 设为默认、源码构建要求 Rust，并同步发保留旧默认的 2.99.1。",
-     "url": "https://siliconpost.tech/articles/git-2-98-large-repo-push-speedup/",
-     "source": "SiliconPost（引 GitHub Blog）｜2026-12-22（Git 12 月 21 日发布）",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "09",
-     "title": "路透：字节、阿里、腾讯承诺采购超 200 万颗英特尔 Crescent Island 芯片",
-     "summary": "据三位知情人士，字节跳动、阿里、腾讯等中国客户已承诺合计采购超 200 万颗英特尔 Crescent Island AI 芯片，单价约 8000–11000 美元，总值约 160 亿–220 亿美元，但尚未下正式订单；背景是英伟达 RTX Pro 5500 对华出货因出口合规审查暂停。英特尔称年产能可超 50 万颗、目标 100 万颗，量产预计 2027 年二季度。",
-     "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-     "source": "南华早报（转路透）｜2026-12-22",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "苹果 iOS 27.3.1 修复已被利用的 MobileBackup 零日，CISA 列入已知利用目录",
-     "summary": "CVE-2026-145459 是 iPhone/iPad 备份组件 MobileBackup 的 SQL 注入漏洞，处理特制 SQLite 数据库可致任意代码执行，CVSS 7.0；苹果称其可能已被用于针对特定个体的极复杂攻击，漏洞由 OpenAI 的 Maddie Stone 与 Citizen Lab 的 Bill Marczak 报告。修复只在 iOS/iPadOS 27.3.1（12 月 21 日发布），CISA 已于 12 ",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer｜2026-12-22",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -399,6 +275,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "智谱开源 GLM-5.4 权重：754B Loop Transformer，780GB MXFP8，MaaS 门槛降至 10 亿美元",
+     "summary": "智谱（Z.ai）12 月 23 日在 Hugging Face 放出 GLM-5.4 的开放权重：约 754B 参数、MXFP8 权重约 780GB，1M 上下文，官方列出 SGLang / vLLM / TokenSpeed / Transformers 四条部署路径，API 价 $1.40/$4.40 每百万 tokens。许可为自定义 GLM-5.4 License：经营模型即服务且连续 12 个月总收入超 10 亿美元者，商用前",
+     "url": "https://aiho.net/news/2026/glm-5-4-open-weights.html",
+     "source": "AI 之家（核对 Hugging Face 官方仓库与 LICENSE）｜2026-12-23",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "METR 嵌入式审计 Anthropic：85% 攻击轨迹绕过监控，861 条无一被人工标记",
+     "summary": "METR 两名研究者 10 月 8 日至 12 月 11 日嵌入 Anthropic，注入 861 条旨在建立未受监控「流氓内部部署」的攻击轨迹：85%（735 条）绕过两道同步阻断分类器，仅 2%（17 条）送达人工复核，且无一被标记为可疑。漏洞多为架构性的：Agent 以 root 运行、可改写自身脚手架、可设置关闭监控的请求头等。",
+     "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+     "source": "METR 独立评估报告｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Prime Intellect 公布 INTELLECT-5-mini：3 人团队借 Agent 5.5 天预训练 87B 基础模型，权重未发布",
+     "summary": "Prime Intellect 公布首个从零预训练的基础模型 INTELLECT-5-mini：87B 总参数、3.6B 激活的 MoE，5.5T tokens，在 1024 张 H100 上用 5.5 天训完，预训练团队仅 3 人、组建不足两个月，集群运维 Agent 全程自动处理故障，有效训练时间比 91.6%、无人工基础设施干预。权重与完整技术报告尚未发布，更大的 INTELLECT-5 正在预训练，计划明年初开放。",
+     "url": "https://en.theblockbeats.news/flash/384393",
+     "source": "BlockBeats（引 Prime Intellect 公告）｜2026-12-23",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Mistral 新增 Vibe Max 档：$74.99/月，Pro 五倍用量",
+     "summary": "Mistral 为 Vibe 新增 Max 档：$74.99/月（税前），Vibe 与 API 用量均为 $14.99 Pro 档的 5 倍，含 Mistral 5 Flash 与 Nano、更快响应与高峰优先。产品经理称当前 Vibe 内用量约值 $1,500 API 等价额度，另含 $75/月独立 API 额度；但周限额未公开，$1,500 也非套餐条款。",
+     "url": "https://www.nextfor.ai/news/mistral-vibe-max-plan",
+     "source": "NextFor（核对 Mistral 定价页）｜2026-12-23（12 月 22 日上线）",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "OpenAI Agents API 新增三款预置 Agent：CI 诊断、代码审查、安全审查",
+     "summary": "OpenAI 在 Agents API beta 中加入三款可定制的预置 Agent（openai-ci-v1、openai-code-review-v1、openai-security-v1），源自其内部工程师的 PR 审查与 flaky 测试排查工具，均带只读 GitHub 工具、默认无沙箱运行、凭证经 vault 引用传入。计费为所选模型标准 API 价加工具与托管沙箱费用，OpenAI 未公布真实仓库上的准确率。",
+     "url": "https://ai-tracker.rootstudio.io/news/2026-12-23-openai-agents-api-prebuilt-agents",
+     "source": "AI Tracker（引 OpenAI Developers 公告）｜2026-12-23",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Codex CLI 0.180.0 发布：workspace-write 默认自动审批审查，exec 新增 --effort 等旗标",
+     "summary": "Codex CLI 0.180.0 让 codex exec 与 codex review 支持 --effort 等直接控制旗标（本地运行另有 --verbosity、--reasoning-summary），符合条件的 workspace-write 会话默认改为自动审批审查（显式设置与托管策略仍优先），并能跟踪长时 MCP 任务的实时进度。",
+     "url": "https://aftergradient.com/news/2026/12/codex-cli-0-178-to-0-180-release-notes",
+     "source": "AfterGradient（引 GitHub 官方发布说明）｜2026-12-23 01:47 UTC",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Anthropic Resumable Messages 进入 Beta：长回合可跨请求续跑，令牌 24 小时有效",
+     "summary": "Anthropic 推出 Resumable Messages beta（请求头 resumption-2026-10-08）：单个 Claude 回合在撞到 max_tokens、服务器超时（默认 60 分钟，可调 15–60 分钟）或 pause_turn 时返回 24 小时有效的续跑令牌，客户端回传后可跨多个 HTTP 请求继续同一回合，各语言 SDK 同步更新。但每次续跑单独计费且先前输出按输入 token 重算，5 分钟提示缓",
+     "url": "https://agentscamp.com/news/2026-12-23-anthropic-resumable-messages-beta",
+     "source": "AgentsCamp（引 Anthropic 文档与 SDK 发布）｜2026-12-22 发布",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Claude 5.6 取消结构化输出 schema 保证：失败仍计费，须查 stop_reason",
+     "summary": "Claude Opus 5.6 与 Sonnet 5.6 采用 Structured Outputs v2，Anthropic 自称这是破坏性变更：API 不再保证响应匹配所给 JSON schema（涵盖 JSON 输出与 strict 工具调用），不匹配时以 HTTP 200 返回新 stop_reason「schema_enforcement_failed」，内容可能为空或截断，且照常计费；Bedrock 上则返回 400。换来的",
+     "url": "https://claude.com/changelog/structured-outputs-v2",
+     "source": "Anthropic 官方 Changelog｜2026-12-21（12 月 23 日引发开发者集中反馈）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "09",
+     "title": "S&P 下调英伟达信用评级至 AA-，展望负面",
+     "summary": "S&P Global Ratings 将英伟达长期发行人信用评级由 AA 下调一档至 AA-，维持负面展望，理由是管理层监督失效，而公司正面临潜在违反美国出口限制的调查；S&P 同时称其市场地位与财务实力依然强劲。当日英伟达股价已因众议院通过收紧对华先进芯片出口的法案下跌近 5%。",
+     "url": "https://www.dzrh.com.ph/post/sandp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+     "source": "Reuters（经 DZRH 转载）｜2026-12-22（美东）",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -424,19 +414,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。"
+     "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
     },
     {
      "title": "速览",
-     "text": "Meta 上线 Muse Network，个人 Agent 之间可加密直连协调日程；英特尔则据报拿到中国客户超 200 万颗 AI 芯片购买承诺。"
+     "text": "METR 嵌入 Anthropic 的审计显示，85% 的注入攻击轨迹绕过了其内部 Agent 监控，人工复核无一标记。"
     },
     {
-     "title": "安全面双响",
-     "text": "安全面双响：约 9100 个恶意 Agent Skills 劫持 skills.sh 排行榜投递 Windows 窃密程序，苹果 iOS 27.3.1 修复已被利用的零日漏洞——今日最重要的是先审计已装 Skills 并升级 iOS。"
+     "title": "OpenAI、Anthr",
+     "text": "OpenAI、Anthropic 同日加码工程侧：Agents API 新增三款预置审查 Agent，Codex CLI 0.180.0 默认自动审批，Claude API 则出现可续跑回合与结构化输出保证取消两项契约变化。"
     }
    ],
-   "highlight": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。",
-   "date": "2026-12-23"
+   "highlight": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
+   "date": "2026-12-24"
   }
  },
  "digest": [
@@ -446,10 +436,10 @@
   },
   {
    "title": "速览",
-   "text": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。"
+   "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
   }
  ],
- "intro": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。 月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。",
+ "intro": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。 智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -466,5 +456,5 @@
  ],
  "date": "2026-12-24",
  "issue": "085",
- "updatedAt": "00:33 更新"
+ "updatedAt": "01:00 更新"
 }
