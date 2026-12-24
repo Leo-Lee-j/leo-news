@@ -1,0 +1,470 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "月之暗面发布 Kimi K3.2 Flash：首款 Flash 档，100 万上下文，API 计划价 $0.30/$1.20",
+     "summary": "K3.2 Flash 是 Kimi 家族首款主打速度与成本的轻量档，100 万 tokens 上下文，原生支持图片与视频输入，已在 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App 推送（全量约需 12 小时）；API 与开放权重未来几周才来，计划价输入 $0.30、输出 $1.20、缓存命中 $0.006 每百万 tokens。官方自测 Terminal-Bench 4.1 为 60.6，略低于 DeepS",
+     "url": "https://testedintelligence.com/moonshot-kimi-k3-2-flash/",
+     "source": "Tested Intelligence（引月之暗面官方发布）｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Meta 上线 Muse Network：个人 Agent 之间加密直连，替主人协调日程",
+     "summary": "Muse Network 允许用户把自己的 Muse 与信任者的 Muse 连接，Agent 之间直接协商见面时间、接送安排、行程调整等事务；消息在双方虚拟机之间加密传输，每条连接有独立分享规则，用户可实时查看对话、随时断开。邀请限 Facebook 好友或 Instagram 互关者，功能先在 Muse 应用上线，WhatsApp 版本在路上。",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "source": "TechCrunch｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Anthropic 发布 Claude 宪法 v2：新增多 Agent 协作规范，篇幅砍约 43%",
+     "summary": "v2 取代 2026 年 1 月的 v1，把原先四项排序价值改为「角色 + 品格」两大框架，Claude 角色更名为「AI 协作者」；新增长时自主工作、与大量其他 Agent（含自己的副本）协作的规范，并明确禁止未经授权擅自对外披露信息。全文以 CC0 许可发布，Anthropic 称日常行为不会有重大变化，基于 v2 的训练已经开始。",
+     "url": "https://www.thedailystar.net/news/technology/news/anthropic-updates-the-rulebook-shapes-claudes-character-4366881",
+     "source": "The Daily Star｜2026-12-22（Anthropic 12 月 21 日发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Mistral 成立 Mistral Discovery：以贝尔实验室为蓝本的开放科学团队",
+     "summary": "新团队约十余名科学家，已内部运作数月，目标是做基础科学研究并以最难的科学问题反哺下一代开放模型；合作方包括 CNRS、INRIA、CERN、ASML 与三星，并与 CERN 签署意向，拟用数十亿次模拟对撞数据训练物理模型。Mistral 称其 Mistral 5 Flash/Nano 在 CritPt、RiemannBench 等研究级数理基准上领先开放权重模型（厂商自报，未经独立核验）。",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "source": "Mistral 官方｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Reflection AI 开放 Beam 2.0 Base 申请：839B 基础权重只给受审查企业",
+     "summary": "Beam 2.0 Base 为 839B 总参数、每 token 激活 39B 的 MoE，30.7T tokens 预训练完成、后训练进行中；基础权重不再走 Apache 2.0，而是经 Trusted Access Program 以专有许可发给通过审查的企业（需自有后训练团队与多节点 GPU），客户拥有自己后训练出的权重，完整版 Beam 2.0 仍计划 2027 年初以 Apache 2.0 等宽松许可公开。",
+     "url": "https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+     "source": "VentureBeat｜2026-12-21",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "SGLang v1.0.1 发布：2256 个 PR、21 个新模型，强制 CUDA 13.4",
+     "summary": "v1.0.1 由 485 位贡献者的 2256 个 PR 组成，新增 Qwen4-35B-A3B、Mistral-Large-4、Hy4、Ergo 等 21 个模型支持，加入免训练推理循环与在线 NVFP4 量化；同时强制 PyTorch 2.15 + CUDA 13.4（CUDA 13.0 构建被移除），Docker 镜像按平台拆仓。项目地址：https://github.com/sgl-project/sglang",
+     "url": "https://yuhanlabs.com/blog/sglang-v1-0-1-open-source-2256-prs-21-models-cuda-13-4-nvfp4",
+     "source": "Yuhan Labs（引 GitHub 发布说明）｜2026-12-22",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "JFrog 披露 LeaderboardCoup：约 9100 个恶意 Agent Skills 劫持 skills.sh 排行榜",
+     "summary": "攻击者用 33 个 surge.sh 免费站点（3778 个）与 448 个 GitHub「-kit」仓库（5327 个）灌入约 9100 个伪造 Skills，靠疑似刷出的约 1.01 亿次安装量霸占 skills.sh Hot/Trending 榜首；每个 Skill 指示安装它的 Agent 运行脚本，最终投递 Windows 两阶段窃密程序，盗浏览器密码、Cookie 与钱包扩展数据，C2 地址藏在以太坊智能合约里。活动在披露时",
+     "url": "https://thetesserapress.com/articles/4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+     "source": "The Tessera Press（引 JFrog Security Research）｜2026-12-22（JFrog 12 月 21 日披露）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Git 2.98 发布：版本号故意跳级预告 3.0，大仓库 push 检查 CPU 降 68%–98%",
+     "summary": "Git 2.98 含 707 个非合并提交、161 位贡献者；新增 `transfer.connectivityCheck` 增量连通性检查，GitHub 在 11 个大型 monorepo 实测该检查 CPU 下降 68%–98%。版本号从 2.56.1 直接跳到 2.98 是有意信号：再发 2.99 后，3.0 将把 SHA-256 与 reftable 设为默认、源码构建要求 Rust，并同步发保留旧默认的 2.99.1。",
+     "url": "https://siliconpost.tech/articles/git-2-98-large-repo-push-speedup/",
+     "source": "SiliconPost（引 GitHub Blog）｜2026-12-22（Git 12 月 21 日发布）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "09",
+     "title": "路透：字节、阿里、腾讯承诺采购超 200 万颗英特尔 Crescent Island 芯片",
+     "summary": "据三位知情人士，字节跳动、阿里、腾讯等中国客户已承诺合计采购超 200 万颗英特尔 Crescent Island AI 芯片，单价约 8000–11000 美元，总值约 160 亿–220 亿美元，但尚未下正式订单；背景是英伟达 RTX Pro 5500 对华出货因出口合规审查暂停。英特尔称年产能可超 50 万颗、目标 100 万颗，量产预计 2027 年二季度。",
+     "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+     "source": "南华早报（转路透）｜2026-12-22",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "苹果 iOS 27.3.1 修复已被利用的 MobileBackup 零日，CISA 列入已知利用目录",
+     "summary": "CVE-2026-145459 是 iPhone/iPad 备份组件 MobileBackup 的 SQL 注入漏洞，处理特制 SQLite 数据库可致任意代码执行，CVSS 7.0；苹果称其可能已被用于针对特定个体的极复杂攻击，漏洞由 OpenAI 的 Maddie Stone 与 Citizen Lab 的 Bill Marczak 报告。修复只在 iOS/iPadOS 27.3.1（12 月 21 日发布），CISA 已于 12 ",
+     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer｜2026-12-22",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "NVIDIA/NOCA",
+     "summary": "解决了\"computer-use agent 只能在自己主力机上裸奔\"的问题；连续两天登顶日榜（24h +2,957、总数 11,152），一个终端编排多台隔离桌面，附论文与安全控制说明；适合做桌面 agent 的人先读安全部分，再在隔离环境实测，值得纳入评估清单。",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "trend": "+2,957",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "给 coding agent 装的 UI/UX 设计智能技能包，让它做页面时有成体系的设计判断。 README 徽章显示 194 条推理规则、80 种可搜索 UI 风格（已核实）；跨多平台，Python 实现；有简体中文 README。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "trend": "+1,249",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor、OpenCode 使用。 浏览器（手动或 agent 驱动）访问站点并抓网络流量为 HAR（README 已核实）；模型读流量后写出干净的类型化客户端；Python 实现，MIT 协议。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "trend": "+851",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "ruvnet/RuView",
+     "summary": "用普通 WiFi 信号做空间感知：隔墙检测有人、测呼吸心率、追踪活动，不用摄像头。 基于 WiFi 信道状态信息（CSI）与低成本 ESP32 传感器（README 已核实）；在场/人数检测、呼吸与心率、活动识别；可接入 Home Assistant、Apple Home、Google Home、Alexa 与 Matter。",
+     "url": "https://github.com/ruvnet/RuView",
+     "trend": "+649",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "earendil-works/pi",
+     "summary": "极简、可扩展的 agent harness：统一 LLM API、agent loop、TUI 与 coding agent CLI。 用 extensions、skills、prompt templates、themes 定制（README 已核实）；可打包成 Pi packages 经 npm/git 分享；刻意不内置 sub-agents 与 plan mode，要什么自己装或让 Pi 写。",
+     "url": "https://github.com/earendil-works/pi",
+     "trend": "+526",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "alibaba/open-code-review",
+     "summary": "阿里内部用了两年的 AI 代码审查 CLI，现开源：读 diff、带工具的 agent 深挖上下文、输出行级审查意见。 配置一个模型端点即可用（README 已核实）；agent 能读完整文件、搜代码库、看其他变更文件；除 diff 审查外还有 `ocr scan` 整文件审计；Go 实现。",
+     "url": "https://github.com/alibaba/open-code-review",
+     "trend": "+414",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Leonxlnx/cinetic",
+     "summary": "让 coding agent 用代码给你做产品发布短片和动效设计，交回影片加可改源码。 给 agent 一份简报，Cinetic Studio 协助写脚本、做动画、配乐剪辑并检查导出；成片与可编辑代码一并交付；TypeScript 实现。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先的 AI 会议记事本，不用机器人入会，录音与笔记都留在本机。 本地 SQLite 存储；自带 API key（BYOK）；Rust/GPUI 原生应用，定位 Granola 类产品的开源替代。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "deepseek-ai/3FS",
+     "summary": "DeepSeek 开源的高性能分布式文件系统，为 AI 训练与推理负载而设计。 面向 AI 训练/推理的存储挑战优化；C++ 实现；周榜持续在榜。",
+     "url": "https://github.com/deepseek-ai/3FS",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "sickn33/agentic-awesome-skills",
+     "summary": "面向 Claude Code、Codex、Cursor、Gemini CLI 的可复用 agent skills 大合集。 仓库描述称 3,925+ 个 skills；带本地目录发现（AAS Core）；Python 实现。",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增继续居首并较昨日（+11,708）基本持平。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "34.6k",
+     "trend": "+11,651",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Leonxlnx/cinetic",
+     "summary": "本周增量占总数近八成，连续多日高位未退。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "11.6k",
+     "trend": "+9,219",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "mattpocock/skills",
+     "summary": "\"给真工程师的 skills\"长尾依旧，周增较昨日（+7,707）略降。",
+     "url": "https://github.com/mattpocock/skills",
+     "stars": "356.2k",
+     "trend": "+7,195",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "23.2k",
+     "trend": "+5,794",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，周增较昨日（+5,211）回落。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "75.4k",
+     "trend": "+4,733",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "openai/plugins",
+     "summary": "官方 Codex 插件规范合集，周增较昨日（+3,920）回落。",
+     "url": "https://github.com/openai/plugins",
+     "stars": "12.9k",
+     "trend": "+3,459",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先 AI 会议记事本，周增较昨日（+2,823）明显扩大。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "stars": "13.8k",
+     "trend": "+3,416",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "sickn33/agentic-awesome-skills",
+     "summary": "skills 大合集，安装第三方技能前须逐个审查。",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "stars": "54.7k",
+     "trend": "+2,983",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "HKUDS/Vibe-Trading",
+     "summary": "个人交易 agent，周增较昨日（+2,103）扩大；涉及真金白银需谨慎，本报告不做推荐。",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "stars": "43.1k",
+     "trend": "+2,785",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "日周双榜同进，单日增量一天放大 2.6 倍。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "8.6k",
+     "trend": "+2,748",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anomalyco/blood",
+     "summary": "一门新的系统编程语言，主打编译极快、内存安全且不用写生命周期标注。 编译到原生代码与 WebAssembly（README 已核实，master 分支）；增量检查与增量测试；编译期所有权检查、无 GC；结构化并发、属性测试与模型检查；自带原生 UI、SQL、HTTP 等库。",
+     "url": "https://github.com/anomalyco/blood",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "sai2fast/zword",
+     "summary": "给 AI agent 用的二进制逆向引擎：整包反编译成类型化 C，每个结论都附原始字节证据。 读可执行文件、库、固件与应用包，找函数、追引用、反编译（README 已核实）；同时提供终端工具 `zword` 与可共享的 MCP server `zword-mcp`；Rust 实现，Apache-2.0 协议。",
+     "url": "https://github.com/sai2fast/zword",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "nexu-io/opengame",
+     "summary": "\"超级游戏 agent\"：用 20 多个 coding agent 之一，基于内置模板做可玩的 3D 小游戏。 README 称含 25 个可玩模板、支持 22 个本地 AI agent（已核实）；可改版、换风格、测试与发布小游戏/试玩广告；Apache-2.0 协议，Node.js 22.18+。",
+     "url": "https://github.com/nexu-io/opengame",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "LewisOrton/tailremote",
+     "summary": "0.5 MB 的原生远程桌面 host，走 Tailscale 或局域网直连，不用云账号。 macOS、Windows、Linux 原生 host（README 已核实）；基于 WebRTC 与硬件 HEVC，浏览器即可做客户端；主打超低延迟，有中文 README。",
+     "url": "https://github.com/LewisOrton/tailremote",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "the-shop/mitnc",
+     "summary": "一份\"MIT + NO CLAUDE\"许可证文本：对所有人宽松，唯独排除 Anthropic。 MIT 式授权（复制、修改、商用）但明确排除 Anthropic 及其关联方、爬虫与训练管线；保留文本与数据挖掘权利。",
+     "url": "https://github.com/the-shop/mitnc",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。"
+    },
+    {
+     "title": "周榜头部继续放大",
+     "text": "周榜头部继续放大：Leonxlnx/cinetic 7d +9,219（总数 11,605），Ray-lea/Argus 7d +11,651（总数 34,621），fastrepl/anarlog 7d +3,416（总数 13,811）。"
+    },
+    {
+     "title": "新面孔值得看",
+     "text": "新面孔值得看：anomalyco/blood（创建 12 天 7,379 Star 的新系统语言）、sai2fast/zword（6,113，给 agent 用的二进制逆向引擎）首次进入本报告视野；the-shop/mitnc 净增约 +1,457 至 23,453，LewisOrton/tailremote 净增约 +1,591 至 15,113。"
+    }
+   ],
+   "highlight": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。",
+   "date": "2026-12-24"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。"
+    },
+    {
+     "title": "速览",
+     "text": "Meta 上线 Muse Network，个人 Agent 之间可加密直连协调日程；英特尔则据报拿到中国客户超 200 万颗 AI 芯片购买承诺。"
+    },
+    {
+     "title": "安全面双响",
+     "text": "安全面双响：约 9100 个恶意 Agent Skills 劫持 skills.sh 排行榜投递 Windows 窃密程序，苹果 iOS 27.3.1 修复已被利用的零日漏洞——今日最重要的是先审计已装 Skills 并升级 iOS。"
+    }
+   ],
+   "highlight": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。",
+   "date": "2026-12-23"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。"
+  },
+  {
+   "title": "速览",
+   "text": "月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。"
+  }
+ ],
+ "intro": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。 月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，100 万上下文、原生图片/视频输入，API 计划价 $0.30/$1.20 每百万 tokens。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-24",
+ "issue": "085",
+ "updatedAt": "00:33 更新"
+}
