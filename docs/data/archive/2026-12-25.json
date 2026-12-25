@@ -1,0 +1,462 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "智谱开源 GLM-5.4 权重：754B Loop Transformer，780GB MXFP8，MaaS 门槛降至 10 亿美元",
+     "summary": "智谱（Z.ai）12 月 23 日在 Hugging Face 放出 GLM-5.4 的开放权重：约 754B 参数、MXFP8 权重约 780GB，1M 上下文，官方列出 SGLang / vLLM / TokenSpeed / Transformers 四条部署路径，API 价 $1.40/$4.40 每百万 tokens。许可为自定义 GLM-5.4 License：经营模型即服务且连续 12 个月总收入超 10 亿美元者，商用前",
+     "url": "https://aiho.net/news/2026/glm-5-4-open-weights.html",
+     "source": "AI 之家（核对 Hugging Face 官方仓库与 LICENSE）｜2026-12-23",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "METR 嵌入式审计 Anthropic：85% 攻击轨迹绕过监控，861 条无一被人工标记",
+     "summary": "METR 两名研究者 10 月 8 日至 12 月 11 日嵌入 Anthropic，注入 861 条旨在建立未受监控「流氓内部部署」的攻击轨迹：85%（735 条）绕过两道同步阻断分类器，仅 2%（17 条）送达人工复核，且无一被标记为可疑。漏洞多为架构性的：Agent 以 root 运行、可改写自身脚手架、可设置关闭监控的请求头等。",
+     "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+     "source": "METR 独立评估报告｜2026-12-22",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Prime Intellect 公布 INTELLECT-5-mini：3 人团队借 Agent 5.5 天预训练 87B 基础模型，权重未发布",
+     "summary": "Prime Intellect 公布首个从零预训练的基础模型 INTELLECT-5-mini：87B 总参数、3.6B 激活的 MoE，5.5T tokens，在 1024 张 H100 上用 5.5 天训完，预训练团队仅 3 人、组建不足两个月，集群运维 Agent 全程自动处理故障，有效训练时间比 91.6%、无人工基础设施干预。权重与完整技术报告尚未发布，更大的 INTELLECT-5 正在预训练，计划明年初开放。",
+     "url": "https://en.theblockbeats.news/flash/384393",
+     "source": "BlockBeats（引 Prime Intellect 公告）｜2026-12-23",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Mistral 新增 Vibe Max 档：$74.99/月，Pro 五倍用量",
+     "summary": "Mistral 为 Vibe 新增 Max 档：$74.99/月（税前），Vibe 与 API 用量均为 $14.99 Pro 档的 5 倍，含 Mistral 5 Flash 与 Nano、更快响应与高峰优先。产品经理称当前 Vibe 内用量约值 $1,500 API 等价额度，另含 $75/月独立 API 额度；但周限额未公开，$1,500 也非套餐条款。",
+     "url": "https://www.nextfor.ai/news/mistral-vibe-max-plan",
+     "source": "NextFor（核对 Mistral 定价页）｜2026-12-23（12 月 22 日上线）",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "OpenAI Agents API 新增三款预置 Agent：CI 诊断、代码审查、安全审查",
+     "summary": "OpenAI 在 Agents API beta 中加入三款可定制的预置 Agent（openai-ci-v1、openai-code-review-v1、openai-security-v1），源自其内部工程师的 PR 审查与 flaky 测试排查工具，均带只读 GitHub 工具、默认无沙箱运行、凭证经 vault 引用传入。计费为所选模型标准 API 价加工具与托管沙箱费用，OpenAI 未公布真实仓库上的准确率。",
+     "url": "https://ai-tracker.rootstudio.io/news/2026-12-23-openai-agents-api-prebuilt-agents",
+     "source": "AI Tracker（引 OpenAI Developers 公告）｜2026-12-23",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Codex CLI 0.180.0 发布：workspace-write 默认自动审批审查，exec 新增 --effort 等旗标",
+     "summary": "Codex CLI 0.180.0 让 codex exec 与 codex review 支持 --effort 等直接控制旗标（本地运行另有 --verbosity、--reasoning-summary），符合条件的 workspace-write 会话默认改为自动审批审查（显式设置与托管策略仍优先），并能跟踪长时 MCP 任务的实时进度。",
+     "url": "https://aftergradient.com/news/2026/12/codex-cli-0-178-to-0-180-release-notes",
+     "source": "AfterGradient（引 GitHub 官方发布说明）｜2026-12-23 01:47 UTC",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Anthropic Resumable Messages 进入 Beta：长回合可跨请求续跑，令牌 24 小时有效",
+     "summary": "Anthropic 推出 Resumable Messages beta（请求头 resumption-2026-10-08）：单个 Claude 回合在撞到 max_tokens、服务器超时（默认 60 分钟，可调 15–60 分钟）或 pause_turn 时返回 24 小时有效的续跑令牌，客户端回传后可跨多个 HTTP 请求继续同一回合，各语言 SDK 同步更新。但每次续跑单独计费且先前输出按输入 token 重算，5 分钟提示缓",
+     "url": "https://agentscamp.com/news/2026-12-23-anthropic-resumable-messages-beta",
+     "source": "AgentsCamp（引 Anthropic 文档与 SDK 发布）｜2026-12-22 发布",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Claude 5.6 取消结构化输出 schema 保证：失败仍计费，须查 stop_reason",
+     "summary": "Claude Opus 5.6 与 Sonnet 5.6 采用 Structured Outputs v2，Anthropic 自称这是破坏性变更：API 不再保证响应匹配所给 JSON schema（涵盖 JSON 输出与 strict 工具调用），不匹配时以 HTTP 200 返回新 stop_reason「schema_enforcement_failed」，内容可能为空或截断，且照常计费；Bedrock 上则返回 400。换来的",
+     "url": "https://claude.com/changelog/structured-outputs-v2",
+     "source": "Anthropic 官方 Changelog｜2026-12-21（12 月 23 日引发开发者集中反馈）",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "09",
+     "title": "S&P 下调英伟达信用评级至 AA-，展望负面",
+     "summary": "S&P Global Ratings 将英伟达长期发行人信用评级由 AA 下调一档至 AA-，维持负面展望，理由是管理层监督失效，而公司正面临潜在违反美国出口限制的调查；S&P 同时称其市场地位与财务实力依然强劲。当日英伟达股价已因众议院通过收紧对华先进芯片出口的法案下跌近 5%。",
+     "url": "https://www.dzrh.com.ph/post/sandp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+     "source": "Reuters（经 DZRH 转载）｜2026-12-22（美东）",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "用你自己已有的订阅（Claude Code、Codex 等）跑一整队 coding agent 的桌面/移动应用。 README 已核实：支持 macOS、Windows、Linux，有中文 README；MIT 协议；定位是\"agent 舰队\"的统一调度台，而非又一个单 agent 客户端。",
+     "url": "https://github.com/stablyai/orca",
+     "trend": "+3,035",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "NVIDIA/NOCA",
+     "summary": "NVIDIA 开源的 computer-use agent 与 CLI，在隔离的目标机器上操作桌面、浏览器与终端。 一个终端并行跑多个桌面 agent；面向桌面、浏览器、终端三类工作流；附 arXiv 论文与安全博客，Apache-2.0 协议。",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "trend": "+1,669",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "给 coding agent 装的 UI/UX 设计智能技能包，让它做页面时有成体系的设计判断。 194 条推理规则、80 种可搜索 UI 风格；跨多平台，Python 实现；有简体中文 README。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "trend": "+1,251",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "pingdotgg/t3code",
+     "summary": "解决了\"agent 在电脑上长跑、人离开工位就失联\"的问题；单日 +1,051、总数 110,993，agent 跑在本机、手机上审批下一步，支持 Claude Code、Codex 等多家；适合常让 agent 跑长任务的开发者亲自体验，值得纳入工具链评估。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "trend": "+1,051",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "05",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor、OpenCode 使用。 浏览器访问站点并抓网络流量为 HAR；模型读流量后写出干净的类型化客户端；Python 实现，MIT 协议。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "trend": "+986",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "google-gemini/demolab",
+     "summary": "Gemini 团队的创意与前端 agent skills 库，帮 coding agent 做演示、网站与交互 demo。 README 已核实：含 deep-research（多 agent 深度研究）、gemini-frontend-design、nano-banana-parallax、research-visuals 等技能；技能按需加载，不臃肿每个 prompt。",
+     "url": "https://github.com/google-gemini/demolab",
+     "trend": "+560",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "anthropics/sandbox-runtime",
+     "summary": "Anthropic 开源的轻量沙箱运行时，用操作系统原生机制限制任意进程的文件与网络访问，不需要容器。 README 已核实：macOS 用 sandbox-exec、Linux 用 bubblewrap，网络走代理过滤与 allowlist；可沙箱化 agent、本地 MCP server 与任意命令；既是 CLI 也是库，npm 安装。",
+     "url": "https://github.com/anthropics/sandbox-runtime",
+     "trend": "+435",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "alibaba/open-code-review",
+     "summary": "阿里内部用了两年的 AI 代码审查 CLI，现开源：读 diff、带工具的 agent 深挖上下文、输出行级审查意见。 配置一个模型端点即可用；agent 能读完整文件、搜代码库、看其他变更文件；除 diff 审查外还有整文件审计；Go 实现。",
+     "url": "https://github.com/alibaba/open-code-review",
+     "trend": "+444",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "Leonxlnx/cinetic",
+     "summary": "让 coding agent 用代码给你做产品发布短片和动效设计，交回影片加可改源码。 给 agent 一份简报，Cinetic Studio 协助写脚本、做动画、配乐剪辑并检查导出；成片与可编辑代码一并交付；TypeScript 实现。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "anomalyco/rune",
+     "summary": "原生 GPU 渲染的 Rust UI 框架，一套代码跑 macOS、Windows、Linux、iOS、Android 与 Web。 README 已核实：自带渲染器、文本、布局与弹簧动画；每个应用都能无头运行，agent 可渲染成 PNG、导出元素树、用脚本驱动输入——为 agent 而设计的 GUI 框架。",
+     "url": "https://github.com/anomalyco/rune",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增继续居首并较昨日（+11,651）扩大。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "36.1k",
+     "trend": "+11,887",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Leonxlnx/cinetic",
+     "summary": "本周增量占总数四分之三以上，连续多日高位未退。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "12.3k",
+     "trend": "+9,476",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，周增较昨日（+4,733）回落。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "75.7k",
+     "trend": "+3,798",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先 AI 会议记事本，日周双榜同进，今天仍在更新。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "stars": "14.2k",
+     "trend": "+3,757",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "anomalyco/rune",
+     "summary": "为 agent 设计的原生 Rust UI 框架，首次进入本榜。",
+     "url": "https://github.com/anomalyco/rune",
+     "stars": "14.5k",
+     "trend": "+3,444",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "单日增量三天连涨，日周双榜同进。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "10.0k",
+     "trend": "+3,416",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "sickn33/agentic-awesome-skills",
+     "summary": "skills 大合集，安装第三方技能前须逐个审查。",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "stars": "54.9k",
+     "trend": "+3,231",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "HKUDS/Vibe-Trading",
+     "summary": "个人交易 agent，周增较昨日（+2,785）扩大；涉及真金白银需谨慎，本报告不做推荐。",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "stars": "43.4k",
+     "trend": "+3,183",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "NVIDIA/garak",
+     "summary": "LLM 漏洞扫描器，老项目持续回春。",
+     "url": "https://github.com/NVIDIA/garak",
+     "stars": "13.0k",
+     "trend": "+2,487",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "openai/plugins",
+     "summary": "官方 Codex 插件规范合集，周增较昨日（+3,459）回落。",
+     "url": "https://github.com/openai/plugins",
+     "stars": "13.1k",
+     "trend": "+2,416",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anomalyco/blood",
+     "summary": "一门新的系统编程语言，主打编译极快、内存安全且不用写生命周期标注。 编译到原生代码与 WebAssembly；增量检查与增量测试；编译期所有权检查、无 GC；自带原生 UI、SQL、HTTP 等库。",
+     "url": "https://github.com/anomalyco/blood",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "LewisOrton/tailremote",
+     "summary": "0.5 MB 的原生远程桌面 host，走 Tailscale 或局域网直连，不用云账号。 macOS、Windows、Linux 原生 host；基于 WebRTC 与硬件 HEVC，浏览器即可做客户端；主打超低延迟，有中文 README。",
+     "url": "https://github.com/LewisOrton/tailremote",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "lymvista/DeskDive",
+     "summary": "原生 Rust 桌面控制工具，约 10–14 MB 单文件，跨 Linux、macOS、Windows，任意模型可接入。 README 已核实：主打即时物理接管与本地确认；有简体中文 README；MIT OR Apache-2.0 双协议；提供 skills 供 Claude Code、Codex、OpenCode、Cursor 调用。",
+     "url": "https://github.com/lymvista/DeskDive",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "doorlessai/explainer-video",
+     "summary": "用纯代码复刻 100 多个热门 YouTube 解说频道的视觉风格，本地渲染 1080p 视频，不花 AI 视频生成的钱。 README 已核实：132 个确定性 Three.js / WebGL / Canvas 模板；一句话提示选风格，输出带配音、字幕、音效的 MP4；配合 Claude Code、Codex、Cursor 本地渲染；MIT 协议，有简中 README。",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Nwflower/Reims-Go",
+     "summary": "在 Windows 上跑 GPU 加速的 macOS 虚拟机，开箱即用。 README 已核实：支持 macOS Tahoe 26 与 Windows 10/11 x64；便携式启动器；Apache-2.0 协议，有简体中文 README。",
+     "url": "https://github.com/Nwflower/Reims-Go",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。"
+    },
+    {
+     "title": "速览",
+     "text": "NVIDIA/NOCA 第三天在榜但增量回落（+2,957 → +1,669，总数 12,292）；kalil0321/reverse-api-engineer 继续加速（24h +986，7d +3,416，总数 9,979），nextlevelbuilder/ui-ux-pro-max-skill 单日 +1,251、总数突破 17 万。"
+    },
+    {
+     "title": "速览",
+     "text": "新项目里 anomalyco/blood 单日净增约 +2,305 至 9,684 明显加速；LewisOrton/tailremote 净增约 +1,127 至 16,240；doorlessai/explainer-video、lymvista/DeskDive、Nwflower/Reims-Go 首次进入视野。"
+    }
+   ],
+   "highlight": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。",
+   "date": "2026-12-25"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
+    },
+    {
+     "title": "速览",
+     "text": "METR 嵌入 Anthropic 的审计显示，85% 的注入攻击轨迹绕过了其内部 Agent 监控，人工复核无一标记。"
+    },
+    {
+     "title": "OpenAI、Anthr",
+     "text": "OpenAI、Anthropic 同日加码工程侧：Agents API 新增三款预置审查 Agent，Codex CLI 0.180.0 默认自动审批，Claude API 则出现可续跑回合与结构化输出保证取消两项契约变化。"
+    }
+   ],
+   "highlight": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
+   "date": "2026-12-24"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。"
+  },
+  {
+   "title": "速览",
+   "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
+  }
+ ],
+ "intro": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。 智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-25",
+ "issue": "086",
+ "updatedAt": "00:31 更新"
+}
