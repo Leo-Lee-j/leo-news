@@ -1,282 +1,6 @@
 {
  "sections": [
   {
-   "id": "github-hot",
-   "title": "GitHub 今日热门",
-   "shortTitle": "GitHub 热榜",
-   "description": "综合热度、活跃度与实用价值排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "NVIDIA/NOCA",
-     "summary": "解决了\"computer-use agent 只能在自己主力机上裸奔\"的问题；连续两天登顶日榜（24h +2,957、总数 11,152），一个终端编排多台隔离桌面，附论文与安全控制说明；适合做桌面 agent 的人先读安全部分，再在隔离环境实测，值得纳入评估清单。",
-     "url": "https://github.com/NVIDIA/NOCA",
-     "trend": "+2,957",
-     "tags": [
-      "强烈推荐"
-     ],
-     "featured": true
-    },
-    {
-     "rank": "02",
-     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-     "summary": "给 coding agent 装的 UI/UX 设计智能技能包，让它做页面时有成体系的设计判断。 README 徽章显示 194 条推理规则、80 种可搜索 UI 风格（已核实）；跨多平台，Python 实现；有简体中文 README。",
-     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-     "trend": "+1,249",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "kalil0321/reverse-api-engineer",
-     "summary": "把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor、OpenCode 使用。 浏览器（手动或 agent 驱动）访问站点并抓网络流量为 HAR（README 已核实）；模型读流量后写出干净的类型化客户端；Python 实现，MIT 协议。",
-     "url": "https://github.com/kalil0321/reverse-api-engineer",
-     "trend": "+851",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "ruvnet/RuView",
-     "summary": "用普通 WiFi 信号做空间感知：隔墙检测有人、测呼吸心率、追踪活动，不用摄像头。 基于 WiFi 信道状态信息（CSI）与低成本 ESP32 传感器（README 已核实）；在场/人数检测、呼吸与心率、活动识别；可接入 Home Assistant、Apple Home、Google Home、Alexa 与 Matter。",
-     "url": "https://github.com/ruvnet/RuView",
-     "trend": "+649",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "earendil-works/pi",
-     "summary": "极简、可扩展的 agent harness：统一 LLM API、agent loop、TUI 与 coding agent CLI。 用 extensions、skills、prompt templates、themes 定制（README 已核实）；可打包成 Pi packages 经 npm/git 分享；刻意不内置 sub-agents 与 plan mode，要什么自己装或让 Pi 写。",
-     "url": "https://github.com/earendil-works/pi",
-     "trend": "+526",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "alibaba/open-code-review",
-     "summary": "阿里内部用了两年的 AI 代码审查 CLI，现开源：读 diff、带工具的 agent 深挖上下文、输出行级审查意见。 配置一个模型端点即可用（README 已核实）；agent 能读完整文件、搜代码库、看其他变更文件；除 diff 审查外还有 `ocr scan` 整文件审计；Go 实现。",
-     "url": "https://github.com/alibaba/open-code-review",
-     "trend": "+414",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "Leonxlnx/cinetic",
-     "summary": "让 coding agent 用代码给你做产品发布短片和动效设计，交回影片加可改源码。 给 agent 一份简报，Cinetic Studio 协助写脚本、做动画、配乐剪辑并检查导出；成片与可编辑代码一并交付；TypeScript 实现。",
-     "url": "https://github.com/Leonxlnx/cinetic",
-     "tags": [
-      "强烈推荐"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "fastrepl/anarlog",
-     "summary": "本地优先的 AI 会议记事本，不用机器人入会，录音与笔记都留在本机。 本地 SQLite 存储；自带 API key（BYOK）；Rust/GPUI 原生应用，定位 Granola 类产品的开源替代。",
-     "url": "https://github.com/fastrepl/anarlog",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "deepseek-ai/3FS",
-     "summary": "DeepSeek 开源的高性能分布式文件系统，为 AI 训练与推理负载而设计。 面向 AI 训练/推理的存储挑战优化；C++ 实现；周榜持续在榜。",
-     "url": "https://github.com/deepseek-ai/3FS",
-     "tags": [
-      "了解即可"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "sickn33/agentic-awesome-skills",
-     "summary": "面向 Claude Code、Codex、Cursor、Gemini CLI 的可复用 agent skills 大合集。 仓库描述称 3,925+ 个 skills；带本地目录发现（AAS Core）；Python 实现。",
-     "url": "https://github.com/sickn33/agentic-awesome-skills",
-     "tags": [
-      "了解即可"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-rising",
-   "title": "Star 增长最快",
-   "shortTitle": "增长最快",
-   "description": "按实际 Star 增量排序",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Ray-lea/Argus",
-     "summary": "Rust 原生 Windows 任务管理器，周增继续居首并较昨日（+11,708）基本持平。",
-     "url": "https://github.com/Ray-lea/Argus",
-     "stars": "34.6k",
-     "trend": "+11,651",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Leonxlnx/cinetic",
-     "summary": "本周增量占总数近八成，连续多日高位未退。",
-     "url": "https://github.com/Leonxlnx/cinetic",
-     "stars": "11.6k",
-     "trend": "+9,219",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "mattpocock/skills",
-     "summary": "\"给真工程师的 skills\"长尾依旧，周增较昨日（+7,707）略降。",
-     "url": "https://github.com/mattpocock/skills",
-     "stars": "356.2k",
-     "trend": "+7,195",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "BitterSecurity/Decepticon",
-     "summary": "自主红队 Hacking Agent，属进攻性安全工具，本报告不做推荐，仅作观察记录。",
-     "url": "https://github.com/BitterSecurity/Decepticon",
-     "stars": "23.2k",
-     "trend": "+5,794",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "shanraisshan/claude-code-best-practice",
-     "summary": "Claude Code 方法论合集，周增较昨日（+5,211）回落。",
-     "url": "https://github.com/shanraisshan/claude-code-best-practice",
-     "stars": "75.4k",
-     "trend": "+4,733",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "openai/plugins",
-     "summary": "官方 Codex 插件规范合集，周增较昨日（+3,920）回落。",
-     "url": "https://github.com/openai/plugins",
-     "stars": "12.9k",
-     "trend": "+3,459",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "fastrepl/anarlog",
-     "summary": "本地优先 AI 会议记事本，周增较昨日（+2,823）明显扩大。",
-     "url": "https://github.com/fastrepl/anarlog",
-     "stars": "13.8k",
-     "trend": "+3,416",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "sickn33/agentic-awesome-skills",
-     "summary": "skills 大合集，安装第三方技能前须逐个审查。",
-     "url": "https://github.com/sickn33/agentic-awesome-skills",
-     "stars": "54.7k",
-     "trend": "+2,983",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "HKUDS/Vibe-Trading",
-     "summary": "个人交易 agent，周增较昨日（+2,103）扩大；涉及真金白银需谨慎，本报告不做推荐。",
-     "url": "https://github.com/HKUDS/Vibe-Trading",
-     "stars": "43.1k",
-     "trend": "+2,785",
-     "tags": [
-      "高增长"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "kalil0321/reverse-api-engineer",
-     "summary": "日周双榜同进，单日增量一天放大 2.6 倍。",
-     "url": "https://github.com/kalil0321/reverse-api-engineer",
-     "stars": "8.6k",
-     "trend": "+2,748",
-     "tags": [
-      "高增长"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github-new",
-   "title": "值得关注的新项目",
-   "shortTitle": "新项目",
-   "description": "近期创建、增长迅速的有潜力项目",
-   "items": [
-    {
-     "rank": "01",
-     "title": "anomalyco/blood",
-     "summary": "一门新的系统编程语言，主打编译极快、内存安全且不用写生命周期标注。 编译到原生代码与 WebAssembly（README 已核实，master 分支）；增量检查与增量测试；编译期所有权检查、无 GC；结构化并发、属性测试与模型检查；自带原生 UI、SQL、HTTP 等库。",
-     "url": "https://github.com/anomalyco/blood",
-     "tags": [
-      "了解即可"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "sai2fast/zword",
-     "summary": "给 AI agent 用的二进制逆向引擎：整包反编译成类型化 C，每个结论都附原始字节证据。 读可执行文件、库、固件与应用包，找函数、追引用、反编译（README 已核实）；同时提供终端工具 `zword` 与可共享的 MCP server `zword-mcp`；Rust 实现，Apache-2.0 协议。",
-     "url": "https://github.com/sai2fast/zword",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "nexu-io/opengame",
-     "summary": "\"超级游戏 agent\"：用 20 多个 coding agent 之一，基于内置模板做可玩的 3D 小游戏。 README 称含 25 个可玩模板、支持 22 个本地 AI agent（已核实）；可改版、换风格、测试与发布小游戏/试玩广告；Apache-2.0 协议，Node.js 22.18+。",
-     "url": "https://github.com/nexu-io/opengame",
-     "tags": [
-      "了解即可"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "LewisOrton/tailremote",
-     "summary": "0.5 MB 的原生远程桌面 host，走 Tailscale 或局域网直连，不用云账号。 macOS、Windows、Linux 原生 host（README 已核实）；基于 WebRTC 与硬件 HEVC，浏览器即可做客户端；主打超低延迟，有中文 README。",
-     "url": "https://github.com/LewisOrton/tailremote",
-     "tags": [
-      "值得关注"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "the-shop/mitnc",
-     "summary": "一份\"MIT + NO CLAUDE\"许可证文本：对所有人宽松，唯独排除 Anthropic。 MIT 式授权（复制、修改、商用）但明确排除 Anthropic 及其关联方、爬虫与训练管线；保留文本与数据挖掘权利。",
-     "url": "https://github.com/the-shop/mitnc",
-     "tags": [
-      "了解即可"
-     ]
-    }
-   ]
-  },
-  {
    "id": "tech-ai",
    "title": "AI 与大模型",
    "shortTitle": "AI 大模型",
@@ -389,6 +113,284 @@
      ]
     }
    ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "stablyai/orca",
+     "summary": "用你自己已有的订阅（Claude Code、Codex 等）跑一整队 coding agent 的桌面/移动应用。 README 已核实：支持 macOS、Windows、Linux，有中文 README；MIT 协议；定位是\"agent 舰队\"的统一调度台，而非又一个单 agent 客户端。",
+     "url": "https://github.com/stablyai/orca",
+     "trend": "+3,035",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "NVIDIA/NOCA",
+     "summary": "NVIDIA 开源的 computer-use agent 与 CLI，在隔离的目标机器上操作桌面、浏览器与终端。 一个终端并行跑多个桌面 agent；面向桌面、浏览器、终端三类工作流；附 arXiv 论文与安全博客，Apache-2.0 协议。",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "trend": "+1,669",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "给 coding agent 装的 UI/UX 设计智能技能包，让它做页面时有成体系的设计判断。 194 条推理规则、80 种可搜索 UI 风格；跨多平台，Python 实现；有简体中文 README。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "trend": "+1,251",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "pingdotgg/t3code",
+     "summary": "解决了\"agent 在电脑上长跑、人离开工位就失联\"的问题；单日 +1,051、总数 110,993，agent 跑在本机、手机上审批下一步，支持 Claude Code、Codex 等多家；适合常让 agent 跑长任务的开发者亲自体验，值得纳入工具链评估。",
+     "url": "https://github.com/pingdotgg/t3code",
+     "trend": "+1,051",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "05",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor、OpenCode 使用。 浏览器访问站点并抓网络流量为 HAR；模型读流量后写出干净的类型化客户端；Python 实现，MIT 协议。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "trend": "+986",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "google-gemini/demolab",
+     "summary": "Gemini 团队的创意与前端 agent skills 库，帮 coding agent 做演示、网站与交互 demo。 README 已核实：含 deep-research（多 agent 深度研究）、gemini-frontend-design、nano-banana-parallax、research-visuals 等技能；技能按需加载，不臃肿每个 prompt。",
+     "url": "https://github.com/google-gemini/demolab",
+     "trend": "+560",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "anthropics/sandbox-runtime",
+     "summary": "Anthropic 开源的轻量沙箱运行时，用操作系统原生机制限制任意进程的文件与网络访问，不需要容器。 README 已核实：macOS 用 sandbox-exec、Linux 用 bubblewrap，网络走代理过滤与 allowlist；可沙箱化 agent、本地 MCP server 与任意命令；既是 CLI 也是库，npm 安装。",
+     "url": "https://github.com/anthropics/sandbox-runtime",
+     "trend": "+435",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "alibaba/open-code-review",
+     "summary": "阿里内部用了两年的 AI 代码审查 CLI，现开源：读 diff、带工具的 agent 深挖上下文、输出行级审查意见。 配置一个模型端点即可用；agent 能读完整文件、搜代码库、看其他变更文件；除 diff 审查外还有整文件审计；Go 实现。",
+     "url": "https://github.com/alibaba/open-code-review",
+     "trend": "+444",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "Leonxlnx/cinetic",
+     "summary": "让 coding agent 用代码给你做产品发布短片和动效设计，交回影片加可改源码。 给 agent 一份简报，Cinetic Studio 协助写脚本、做动画、配乐剪辑并检查导出；成片与可编辑代码一并交付；TypeScript 实现。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "anomalyco/rune",
+     "summary": "原生 GPU 渲染的 Rust UI 框架，一套代码跑 macOS、Windows、Linux、iOS、Android 与 Web。 README 已核实：自带渲染器、文本、布局与弹簧动画；每个应用都能无头运行，agent 可渲染成 PNG、导出元素树、用脚本驱动输入——为 agent 而设计的 GUI 框架。",
+     "url": "https://github.com/anomalyco/rune",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增继续居首并较昨日（+11,651）扩大。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "36.1k",
+     "trend": "+11,887",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Leonxlnx/cinetic",
+     "summary": "本周增量占总数四分之三以上，连续多日高位未退。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "12.3k",
+     "trend": "+9,476",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "shanraisshan/claude-code-best-practice",
+     "summary": "Claude Code 方法论合集，周增较昨日（+4,733）回落。",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "stars": "75.7k",
+     "trend": "+3,798",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先 AI 会议记事本，日周双榜同进，今天仍在更新。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "stars": "14.2k",
+     "trend": "+3,757",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "anomalyco/rune",
+     "summary": "为 agent 设计的原生 Rust UI 框架，首次进入本榜。",
+     "url": "https://github.com/anomalyco/rune",
+     "stars": "14.5k",
+     "trend": "+3,444",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "单日增量三天连涨，日周双榜同进。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "10.0k",
+     "trend": "+3,416",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "sickn33/agentic-awesome-skills",
+     "summary": "skills 大合集，安装第三方技能前须逐个审查。",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "stars": "54.9k",
+     "trend": "+3,231",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "HKUDS/Vibe-Trading",
+     "summary": "个人交易 agent，周增较昨日（+2,785）扩大；涉及真金白银需谨慎，本报告不做推荐。",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "stars": "43.4k",
+     "trend": "+3,183",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "NVIDIA/garak",
+     "summary": "LLM 漏洞扫描器，老项目持续回春。",
+     "url": "https://github.com/NVIDIA/garak",
+     "stars": "13.0k",
+     "trend": "+2,487",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "openai/plugins",
+     "summary": "官方 Codex 插件规范合集，周增较昨日（+3,459）回落。",
+     "url": "https://github.com/openai/plugins",
+     "stars": "13.1k",
+     "trend": "+2,416",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anomalyco/blood",
+     "summary": "一门新的系统编程语言，主打编译极快、内存安全且不用写生命周期标注。 编译到原生代码与 WebAssembly；增量检查与增量测试；编译期所有权检查、无 GC；自带原生 UI、SQL、HTTP 等库。",
+     "url": "https://github.com/anomalyco/blood",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "LewisOrton/tailremote",
+     "summary": "0.5 MB 的原生远程桌面 host，走 Tailscale 或局域网直连，不用云账号。 macOS、Windows、Linux 原生 host；基于 WebRTC 与硬件 HEVC，浏览器即可做客户端；主打超低延迟，有中文 README。",
+     "url": "https://github.com/LewisOrton/tailremote",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "lymvista/DeskDive",
+     "summary": "原生 Rust 桌面控制工具，约 10–14 MB 单文件，跨 Linux、macOS、Windows，任意模型可接入。 README 已核实：主打即时物理接管与本地确认；有简体中文 README；MIT OR Apache-2.0 双协议；提供 skills 供 Claude Code、Codex、OpenCode、Cursor 调用。",
+     "url": "https://github.com/lymvista/DeskDive",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "doorlessai/explainer-video",
+     "summary": "用纯代码复刻 100 多个热门 YouTube 解说频道的视觉风格，本地渲染 1080p 视频，不花 AI 视频生成的钱。 README 已核实：132 个确定性 Three.js / WebGL / Canvas 模板；一句话提示选风格，输出带配音、字幕、音效的 MP4；配合 Claude Code、Codex、Cursor 本地渲染；MIT 协议，有简中 README。",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Nwflower/Reims-Go",
+     "summary": "在 Windows 上跑 GPU 加速的 macOS 虚拟机，开箱即用。 README 已核实：支持 macOS Tahoe 26 与 Windows 10/11 x64；便携式启动器；Apache-2.0 协议，有简体中文 README。",
+     "url": "https://github.com/Nwflower/Reims-Go",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -396,19 +398,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。"
+     "text": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。"
     },
     {
-     "title": "周榜头部继续放大",
-     "text": "周榜头部继续放大：Leonxlnx/cinetic 7d +9,219（总数 11,605），Ray-lea/Argus 7d +11,651（总数 34,621），fastrepl/anarlog 7d +3,416（总数 13,811）。"
+     "title": "速览",
+     "text": "NVIDIA/NOCA 第三天在榜但增量回落（+2,957 → +1,669，总数 12,292）；kalil0321/reverse-api-engineer 继续加速（24h +986，7d +3,416，总数 9,979），nextlevelbuilder/ui-ux-pro-max-skill 单日 +1,251、总数突破 17 万。"
     },
     {
-     "title": "新面孔值得看",
-     "text": "新面孔值得看：anomalyco/blood（创建 12 天 7,379 Star 的新系统语言）、sai2fast/zword（6,113，给 agent 用的二进制逆向引擎）首次进入本报告视野；the-shop/mitnc 净增约 +1,457 至 23,453，LewisOrton/tailremote 净增约 +1,591 至 15,113。"
+     "title": "速览",
+     "text": "新项目里 anomalyco/blood 单日净增约 +2,305 至 9,684 明显加速；LewisOrton/tailremote 净增约 +1,127 至 16,240；doorlessai/explainer-video、lymvista/DeskDive、Nwflower/Reims-Go 首次进入视野。"
     }
    ],
-   "highlight": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。",
-   "date": "2026-12-24"
+   "highlight": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。",
+   "date": "2026-12-25"
   },
   "tech-news": {
    "digest": [
@@ -432,14 +434,14 @@
  "digest": [
   {
    "title": "速览",
-   "text": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。"
+   "text": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。"
   },
   {
    "title": "速览",
    "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
   }
  ],
- "intro": "NVIDIA/NOCA 第二天继续加速登顶日榜（24h +2,957，总数 11,152）；kalil0321/reverse-api-engineer 单日增量从昨日的 +324 跳到 +851 并进入周榜（7d +2,748），nextlevelbuilder/ui-ux-pro-max-skill 从 +432 跳到 +1,249，\"给 agent 装技能/造工具\"仍是主线。 智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
+ "intro": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。 智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -454,7 +456,7 @@
    "time": "09:00"
   }
  ],
- "date": "2026-12-24",
- "issue": "085",
- "updatedAt": "01:00 更新"
+ "date": "2026-12-25",
+ "issue": "086",
+ "updatedAt": "00:31 更新"
 }
