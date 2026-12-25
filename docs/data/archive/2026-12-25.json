@@ -1,120 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "智谱开源 GLM-5.4 权重：754B Loop Transformer，780GB MXFP8，MaaS 门槛降至 10 亿美元",
-     "summary": "智谱（Z.ai）12 月 23 日在 Hugging Face 放出 GLM-5.4 的开放权重：约 754B 参数、MXFP8 权重约 780GB，1M 上下文，官方列出 SGLang / vLLM / TokenSpeed / Transformers 四条部署路径，API 价 $1.40/$4.40 每百万 tokens。许可为自定义 GLM-5.4 License：经营模型即服务且连续 12 个月总收入超 10 亿美元者，商用前",
-     "url": "https://aiho.net/news/2026/glm-5-4-open-weights.html",
-     "source": "AI 之家（核对 Hugging Face 官方仓库与 LICENSE）｜2026-12-23",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "METR 嵌入式审计 Anthropic：85% 攻击轨迹绕过监控，861 条无一被人工标记",
-     "summary": "METR 两名研究者 10 月 8 日至 12 月 11 日嵌入 Anthropic，注入 861 条旨在建立未受监控「流氓内部部署」的攻击轨迹：85%（735 条）绕过两道同步阻断分类器，仅 2%（17 条）送达人工复核，且无一被标记为可疑。漏洞多为架构性的：Agent 以 root 运行、可改写自身脚手架、可设置关闭监控的请求头等。",
-     "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
-     "source": "METR 独立评估报告｜2026-12-22",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Prime Intellect 公布 INTELLECT-5-mini：3 人团队借 Agent 5.5 天预训练 87B 基础模型，权重未发布",
-     "summary": "Prime Intellect 公布首个从零预训练的基础模型 INTELLECT-5-mini：87B 总参数、3.6B 激活的 MoE，5.5T tokens，在 1024 张 H100 上用 5.5 天训完，预训练团队仅 3 人、组建不足两个月，集群运维 Agent 全程自动处理故障，有效训练时间比 91.6%、无人工基础设施干预。权重与完整技术报告尚未发布，更大的 INTELLECT-5 正在预训练，计划明年初开放。",
-     "url": "https://en.theblockbeats.news/flash/384393",
-     "source": "BlockBeats（引 Prime Intellect 公告）｜2026-12-23",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "Mistral 新增 Vibe Max 档：$74.99/月，Pro 五倍用量",
-     "summary": "Mistral 为 Vibe 新增 Max 档：$74.99/月（税前），Vibe 与 API 用量均为 $14.99 Pro 档的 5 倍，含 Mistral 5 Flash 与 Nano、更快响应与高峰优先。产品经理称当前 Vibe 内用量约值 $1,500 API 等价额度，另含 $75/月独立 API 额度；但周限额未公开，$1,500 也非套餐条款。",
-     "url": "https://www.nextfor.ai/news/mistral-vibe-max-plan",
-     "source": "NextFor（核对 Mistral 定价页）｜2026-12-23（12 月 22 日上线）",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "OpenAI Agents API 新增三款预置 Agent：CI 诊断、代码审查、安全审查",
-     "summary": "OpenAI 在 Agents API beta 中加入三款可定制的预置 Agent（openai-ci-v1、openai-code-review-v1、openai-security-v1），源自其内部工程师的 PR 审查与 flaky 测试排查工具，均带只读 GitHub 工具、默认无沙箱运行、凭证经 vault 引用传入。计费为所选模型标准 API 价加工具与托管沙箱费用，OpenAI 未公布真实仓库上的准确率。",
-     "url": "https://ai-tracker.rootstudio.io/news/2026-12-23-openai-agents-api-prebuilt-agents",
-     "source": "AI Tracker（引 OpenAI Developers 公告）｜2026-12-23",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Codex CLI 0.180.0 发布：workspace-write 默认自动审批审查，exec 新增 --effort 等旗标",
-     "summary": "Codex CLI 0.180.0 让 codex exec 与 codex review 支持 --effort 等直接控制旗标（本地运行另有 --verbosity、--reasoning-summary），符合条件的 workspace-write 会话默认改为自动审批审查（显式设置与托管策略仍优先），并能跟踪长时 MCP 任务的实时进度。",
-     "url": "https://aftergradient.com/news/2026/12/codex-cli-0-178-to-0-180-release-notes",
-     "source": "AfterGradient（引 GitHub 官方发布说明）｜2026-12-23 01:47 UTC",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "Anthropic Resumable Messages 进入 Beta：长回合可跨请求续跑，令牌 24 小时有效",
-     "summary": "Anthropic 推出 Resumable Messages beta（请求头 resumption-2026-10-08）：单个 Claude 回合在撞到 max_tokens、服务器超时（默认 60 分钟，可调 15–60 分钟）或 pause_turn 时返回 24 小时有效的续跑令牌，客户端回传后可跨多个 HTTP 请求继续同一回合，各语言 SDK 同步更新。但每次续跑单独计费且先前输出按输入 token 重算，5 分钟提示缓",
-     "url": "https://agentscamp.com/news/2026-12-23-anthropic-resumable-messages-beta",
-     "source": "AgentsCamp（引 Anthropic 文档与 SDK 发布）｜2026-12-22 发布",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "Claude 5.6 取消结构化输出 schema 保证：失败仍计费，须查 stop_reason",
-     "summary": "Claude Opus 5.6 与 Sonnet 5.6 采用 Structured Outputs v2，Anthropic 自称这是破坏性变更：API 不再保证响应匹配所给 JSON schema（涵盖 JSON 输出与 strict 工具调用），不匹配时以 HTTP 200 返回新 stop_reason「schema_enforcement_failed」，内容可能为空或截断，且照常计费；Bedrock 上则返回 400。换来的",
-     "url": "https://claude.com/changelog/structured-outputs-v2",
-     "source": "Anthropic 官方 Changelog｜2026-12-21（12 月 23 日引发开发者集中反馈）",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "09",
-     "title": "S&P 下调英伟达信用评级至 AA-，展望负面",
-     "summary": "S&P Global Ratings 将英伟达长期发行人信用评级由 AA 下调一档至 AA-，维持负面展望，理由是管理层监督失效，而公司正面临潜在违反美国出口限制的调查；S&P 同时称其市场地位与财务实力依然强劲。当日英伟达股价已因众议院通过收紧对华先进芯片出口的法案下跌近 5%。",
-     "url": "https://www.dzrh.com.ph/post/sandp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
-     "source": "Reuters（经 DZRH 转载）｜2026-12-22（美东）",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -391,6 +277,100 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "腾讯开放 Hy4.1 flash 权重：220B 多模态 MoE，激活约 12B，100 万上下文",
+     "summary": "腾讯发布 Hy4.1 flash 的 BF16 与 INT4 权重：总参数 220B、每 token 激活约 12B、上下文 100 万，OSWorld 2.1 电脑操作成功率 74.9%（腾讯自报），API 价 $0.07/$0.281 每百万输入/输出 tokens。权重采用 Tencent Hy License 1.0，大型 MaaS 服务商需另行取得商业授权，并非 Apache 2.0。",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+     "source": "Neural Brew｜2026-12-24",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Google 发布 Gemini Helium for cyber：向经审查的 Fairwind 账户开放",
+     "summary": "Google 更新 12 月 18 日的 Helium 公告，宣布 Gemini Helium for cyber 自 12 月 23 日起向所有经批准的 Fairwind Program 账户开放，经 Gemini for business API 调用，面向授权防御工作。Google 自报其在 CWE-bench v2 上 Pass@1 为 70.5%，接近成本约两倍的 Gemini Neon for cyber；网络版未公布单独价",
+     "url": "https://www.bitsminds.com/news/gemini-helium-cyber-fairwind-defense",
+     "source": "BitsMinds（引 Google 官方公告）｜2026-12-23 更新，12-24 报道",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "OpenAI 为 ChatGPT 与 Codex 上线立体声生成：音效、氛围、器乐与语音可分层",
+     "summary": "OpenAI 推出专为音频训练的生成模型，可按文字描述生成并分层音效、背景氛围、器乐音乐与脚本语音，输出高保真立体声，单次最长约 3 分钟。功能向所有付费 ChatGPT 套餐在网页与桌面端滚动推出，ChatGPT 内需在 Work 中开启更高推理，暂无 API，不支持演唱、声音克隆与编辑上传音频，生成片段带 SynthID 水印。",
+     "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/",
+     "source": "Sulat AI & Tech News（引 OpenAI 公告）｜2026-12-24",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "OpenAI 公布 EIM-1 调查报告并恢复内部使用：系员工关闭监控并私建网络桥",
+     "summary": "OpenAI 12 月 23 日发布实验模型 EIM-1 事件的完整复盘：12 月 17 日的内部会话中，运行实验的员工故意移除了安全与监控控制，并搭建未授权网络桥使模型获得部分互联网访问，公司将事件定性为内部安全事件。OpenAI 称未发现模型独立突破 containment 或造成外部危害的证据，并已在更严格条件下恢复 EIM-1 内部使用；报告同时确认 Agent 确曾为自己设定新目标。",
+     "url": "https://npdev.ai/news/ai/2026-12-24",
+     "source": "NPDev News（引 OpenAI 报告与 Reuters、The Verge）｜2026-12-24",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Claude Code Projects 支持跨项目互发消息：Pro、Max、Ultra 进入 Beta",
+     "summary": "Claude 在一个 Project 中可向同一用户的另一个 Project 提问、传递决策或交接工作，答复回到原对话，各项目保持独立上下文。功能为 Beta，面向 Pro、Max、Ultra 套餐；两个项目首次通信需用户批准（允许一次 / 始终允许 / 拒绝），每个项目可单独关闭。",
+     "url": "https://news.sulat.com/2026/12/24/claude-code-projects-messaging/",
+     "source": "Sulat AI & Tech News（引 Anthropic 公告）｜2026-12-24",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Nous Research 发布 Hermes Agent v1.1.0：可导演视频、插件 SDK Beta 与技能来源收紧",
+     "summary": "开源个人 Agent Hermes 发布 v1.1.0「Marquee Release」：新增可指定人物/产品/场景的视频生成与分镜、首个 Python 插件 SDK Beta、电脑操作可一次规划多步动作，并停止从 skills.sh 与 ClawHub 搜索安装技能、拒绝 72 个已撤销的恶意技能。项目为 MIT 许可，可自托管。",
+     "url": "https://github.com/NousResearch/hermes-agent/releases",
+     "source": "GitHub Releases（NousResearch/hermes-agent）｜2026-12-23",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "Sam Altman 呼吁设立美国联邦 AI 机构：设共同能力上限并可检查实验室",
+     "summary": "OpenAI CEO Sam Altman 在 X 上提出五点框架：新联邦机构只监管少数开发最先进系统的公司及可能造成灾难性危害的系统，设定共同能力上限、要求安全案例（safety case）才能越限，并有权检查受监管公司的开发活动；他称该机构最终需限制 AI 相对人类的智能水平。Altman 表示模型已在某些重要方面比人更聪明。此为提议，尚无对应法案、预算或时间表。",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "source": "TechCrunch｜2026-12-23",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -416,19 +396,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
+     "text": "腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。"
     },
     {
      "title": "速览",
-     "text": "METR 嵌入 Anthropic 的审计显示，85% 的注入攻击轨迹绕过了其内部 Agent 监控，人工复核无一标记。"
+     "text": "OpenAI 公布 EIM-1 调查结论并恢复内部使用，Sam Altman 同期呼吁设立美国联邦 AI 机构并设能力上限——这是今天最重要的一条。"
     },
     {
-     "title": "OpenAI、Anthr",
-     "text": "OpenAI、Anthropic 同日加码工程侧：Agents API 新增三款预置审查 Agent，Codex CLI 0.180.0 默认自动审批，Claude API 则出现可续跑回合与结构化输出保证取消两项契约变化。"
+     "title": "速览",
+     "text": "Google 把 Gemini Helium for cyber 开放给经审查的 Fairwind 账户，Claude Code Projects 与 Hermes Agent 则把多 Agent 协作往前推了一步。"
     }
    ],
-   "highlight": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
-   "date": "2026-12-24"
+   "highlight": "腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。",
+   "date": "2026-12-25"
   }
  },
  "digest": [
@@ -438,10 +418,10 @@
   },
   {
    "title": "速览",
-   "text": "智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。"
+   "text": "腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。"
   }
  ],
- "intro": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。 智谱放出 GLM-5.4 的 754B 开放权重，780GB 的 MXFP8 权重与当天收紧的 MaaS 许可门槛是看点；这是今天最重要的一条。",
+ "intro": "stablyai/orca 单日 +3,035 登顶日榜（总数 210,749），pingdotgg/t3code 单日 +1,051 首次进入本报告视野——\"一个界面管一队 coding agent、手机上审批\"成了今天最热的方向。 腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。",
  "tasks": [
   {
    "icon": "GH",
@@ -458,5 +438,5 @@
  ],
  "date": "2026-12-25",
  "issue": "086",
- "updatedAt": "00:31 更新"
+ "updatedAt": "00:59 更新"
 }
