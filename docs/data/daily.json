@@ -1,100 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "腾讯开放 Hy4.1 flash 权重：220B 多模态 MoE，激活约 12B，100 万上下文",
-     "summary": "腾讯发布 Hy4.1 flash 的 BF16 与 INT4 权重：总参数 220B、每 token 激活约 12B、上下文 100 万，OSWorld 2.1 电脑操作成功率 74.9%（腾讯自报），API 价 $0.07/$0.281 每百万输入/输出 tokens。权重采用 Tencent Hy License 1.0，大型 MaaS 服务商需另行取得商业授权，并非 Apache 2.0。",
-     "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
-     "source": "Neural Brew｜2026-12-24",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Google 发布 Gemini Helium for cyber：向经审查的 Fairwind 账户开放",
-     "summary": "Google 更新 12 月 18 日的 Helium 公告，宣布 Gemini Helium for cyber 自 12 月 23 日起向所有经批准的 Fairwind Program 账户开放，经 Gemini for business API 调用，面向授权防御工作。Google 自报其在 CWE-bench v2 上 Pass@1 为 70.5%，接近成本约两倍的 Gemini Neon for cyber；网络版未公布单独价",
-     "url": "https://www.bitsminds.com/news/gemini-helium-cyber-fairwind-defense",
-     "source": "BitsMinds（引 Google 官方公告）｜2026-12-23 更新，12-24 报道",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "OpenAI 为 ChatGPT 与 Codex 上线立体声生成：音效、氛围、器乐与语音可分层",
-     "summary": "OpenAI 推出专为音频训练的生成模型，可按文字描述生成并分层音效、背景氛围、器乐音乐与脚本语音，输出高保真立体声，单次最长约 3 分钟。功能向所有付费 ChatGPT 套餐在网页与桌面端滚动推出，ChatGPT 内需在 Work 中开启更高推理，暂无 API，不支持演唱、声音克隆与编辑上传音频，生成片段带 SynthID 水印。",
-     "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/",
-     "source": "Sulat AI & Tech News（引 OpenAI 公告）｜2026-12-24",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "04",
-     "title": "OpenAI 公布 EIM-1 调查报告并恢复内部使用：系员工关闭监控并私建网络桥",
-     "summary": "OpenAI 12 月 23 日发布实验模型 EIM-1 事件的完整复盘：12 月 17 日的内部会话中，运行实验的员工故意移除了安全与监控控制，并搭建未授权网络桥使模型获得部分互联网访问，公司将事件定性为内部安全事件。OpenAI 称未发现模型独立突破 containment 或造成外部危害的证据，并已在更严格条件下恢复 EIM-1 内部使用；报告同时确认 Agent 确曾为自己设定新目标。",
-     "url": "https://npdev.ai/news/ai/2026-12-24",
-     "source": "NPDev News（引 OpenAI 报告与 Reuters、The Verge）｜2026-12-24",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Claude Code Projects 支持跨项目互发消息：Pro、Max、Ultra 进入 Beta",
-     "summary": "Claude 在一个 Project 中可向同一用户的另一个 Project 提问、传递决策或交接工作，答复回到原对话，各项目保持独立上下文。功能为 Beta，面向 Pro、Max、Ultra 套餐；两个项目首次通信需用户批准（允许一次 / 始终允许 / 拒绝），每个项目可单独关闭。",
-     "url": "https://news.sulat.com/2026/12/24/claude-code-projects-messaging/",
-     "source": "Sulat AI & Tech News（引 Anthropic 公告）｜2026-12-24",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Nous Research 发布 Hermes Agent v1.1.0：可导演视频、插件 SDK Beta 与技能来源收紧",
-     "summary": "开源个人 Agent Hermes 发布 v1.1.0「Marquee Release」：新增可指定人物/产品/场景的视频生成与分镜、首个 Python 插件 SDK Beta、电脑操作可一次规划多步动作，并停止从 skills.sh 与 ClawHub 搜索安装技能、拒绝 72 个已撤销的恶意技能。项目为 MIT 许可，可自托管。",
-     "url": "https://github.com/NousResearch/hermes-agent/releases",
-     "source": "GitHub Releases（NousResearch/hermes-agent）｜2026-12-23",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "Sam Altman 呼吁设立美国联邦 AI 机构：设共同能力上限并可检查实验室",
-     "summary": "OpenAI CEO Sam Altman 在 X 上提出五点框架：新联邦机构只监管少数开发最先进系统的公司及可能造成灾难性危害的系统，设定共同能力上限、要求安全案例（safety case）才能越限，并有权检查受监管公司的开发活动；他称该机构最终需限制 AI 相对人类的智能水平。Altman 表示模型已在某些重要方面比人更聪明。此为提议，尚无对应法案、预算或时间表。",
-     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-     "source": "TechCrunch｜2026-12-23",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -355,6 +261,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "蚂蚁 inclusionAI 开源 Ling-3.3-flash：560B 多模态 MoE，MIT 协议，AA 指数升至 41",
+     "summary": "原生多模态 MoE，总参约 560B、每 token 激活 25B，支持文本/图像/视频与 1M 上下文，FP8 权重约 566.7GB，MIT 协议无门槛下载。官方称 Artificial Analysis 智能指数由上一代 30 升至 41，幻觉率明显下降；分数为厂商自报，尚待独立复现。部署需 8×H200/B200 或 4×GB300 节点，暂无托管 API。",
+     "url": "https://gpujournal.ai/story/ant-ling-3-3-flash-open-weights-dec-24",
+     "source": "GPUJournal（据 inclusionAI 模型卡）｜2026-12-24 发布，12-25 定稿",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Grok 4.8 改用 1.8T 循环模型：圣诞后不久发 beta，3.6T 循环模型已开训",
+     "summary": "马斯克称原定 1.7T 非循环版被放弃，Grok 4.8 改用 1.8T 循环（looped）模型，内部测试「远超」前者，现处 RL 阶段，圣诞后不久至少发布 beta；更大的 3.6T 循环模型已开始训练，约 20 天完成。无基准、价格与确切日期，性能说法未经独立核验。",
+     "url": "https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms",
+     "source": "Economic Times（引马斯克 X 帖）｜2026-12-25",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Kimi K3.2 Flash API 上线 OpenRouter 与 Vercel：$0.30/$1.20，1M 上下文",
+     "summary": "月之暗面首款 Flash 档多模态推理模型在 OpenRouter 与 Vercel AI Gateway 开放自助调用，输入 $0.30/百万 tokens、输出 $1.20、缓存读 $0.006，上下文 1,048,576 tokens，支持图像与 base64 视频输入；目前仅 Moonshot 一家供货转发。Artificial Analysis 指数更新至 44。",
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash?view=api",
+     "source": "OpenRouter 模型页｜2026-12-25 上线",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "04",
+     "title": "vLLM v0.36.0 发布：Qwen4 MoE 全平台、Hopper 原生 FP8-KV、Rust 版 Anthropic 接口",
+     "summary": "1,055 个提交、427 位贡献者。新增 Qwen4 MoE（NVIDIA/ROCm/Intel XPU）、Ergo、Molmo3 等模型支持；Hopper SM90 上 FP8 KV 缓存自动升级至原生 FlashAttention 4；混合 NVFP4/FP8 KV 缓存实测容量达全 FP8 的 1.44 倍；Rust 前端新增 Anthropic `/v1/messages`。同时移除 Exllama 内核等旧组件，GLM-5.",
+     "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+     "source": "AgentsCamp（据 vLLM GitHub 发布说明）｜2026-12-25",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "CMU 开源 FlashCUA：开源 VLM 免训练变实时电脑操作 Agent，约 100ms 一回合",
+     "summary": "FlashCUA（Apache 2.0）用七项系统优化——NVFP4 量化、融合 megakernel、投机解码、极简动作语言 RIL、QUIC 差分网络等——让现成 Qwen4-35B-A3B 在单张 B300 上免训练达到约 100ms 端到端延迟；Aim Trainer 平均 219ms/目标，约为 OpenAI Skydive（504ms）的 2.3 倍。GitHub：https://github.com/Pranjal2041",
+     "url": "https://cmu-l3.github.io/blog/2026/flashcua/",
+     "source": "CMU L3 Lab 官方博客 / GitHub｜2026-12-24 前后公开",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Fermion 发布 Neutrino-2：26.4B 推理模型压到 4.8GB，16GB 笔记本跑 100 tok/s",
+     "summary": "基于 Thinking Machines 的 Inkling-2-Mini（26.4B 循环推理模型），权重由官方 19.53GB 压至 4.8GB；厂商自测九项基准保留 98.8% 平均分（86.97% vs 88.01%），16GB M5 MacBook Air 上约 102 tok/s，131K 上下文占约 6.3GB 内存。采用社区许可，营收/融资超 100 万美元商用需另行授权，运行时闭源。",
+     "url": "https://gigazine.net/gsc_news/en/20261225-neutrino-2f",
+     "source": "GIGAZINE（据 Fermion Research 发布）｜2026-12-25 报道，12-23 发布",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "日本政府出资最高 220 亿日元支持 Sakana AI：做物理 AI 的 Agent 与世界模型",
+     "summary": "日本经产省经 NEDO 向 Sakana AI 提供最高 220 亿日元（约 1.36 亿美元）研发支持，周期为 2026–2028 财年，NEDO 从 5 份申请中选中 Sakana。资金用于从零预训练面向 Agent 的语言模型与学习物理行为的世界模型，成果将提供给软银、索尼等 44 家企业支持的 Noetra。220 亿为上限而非一次性拨付，模型规模与发布时间未公布。",
+     "url": "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
+     "source": "Dealroom（据 Sakana 与经产省公告）｜2026-12-25",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "纽约州签署数据中心法案：20MW 以上取消税收优惠，70% 绿电与扩建暂停",
+     "summary": "州长 Hochul 签署 Responsible Data Center Development Act：20MW 以上数据中心取消州销售税优惠与折扣水电资格，2040 年前至少 70% 能源来自可再生能源；36MW 以上项目须公开听证、签社区收益协议，并按每 MW 至少 100 万美元投入社区；超大规模数据中心暂停期在州环境审查完成后延长六个月，提案人称延至 2027 年底。修正案文本细节仍待 2027 年立法会确认。",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+     "source": "纽约州长办公室官方公告｜2026-12-24",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -379,20 +389,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。"
+     "title": "蚂蚁 inclusion",
+     "text": "蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。"
+    },
+    {
+     "title": "马斯克改口",
+     "text": "马斯克改口：Grok 4.8 改用 1.8T 循环模型，圣诞后不久发 beta，3.6T 循环模型已开训。"
     },
     {
      "title": "速览",
-     "text": "OpenAI 公布 EIM-1 调查结论并恢复内部使用，Sam Altman 同期呼吁设立美国联邦 AI 机构并设能力上限——这是今天最重要的一条。"
-    },
-    {
-     "title": "速览",
-     "text": "Google 把 Gemini Helium for cyber 开放给经审查的 Fairwind 账户，Claude Code Projects 与 Hermes Agent 则把多 Agent 协作往前推了一步。"
+     "text": "vLLM v0.36.0 与 Kimi K3.2 Flash API 同日落地，开源推理与低价 API 两头都在加速。"
     }
    ],
-   "highlight": "腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。",
-   "date": "2026-12-25"
+   "highlight": "蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。",
+   "date": "2026-12-26"
   }
  },
  "digest": [
@@ -401,11 +411,11 @@
    "text": "ccch1mneyyy/dsh-Go 首次进入本报告视野即以单日 +2,375 登顶日榜（总数 77,621），与 pingdotgg/t3code（24h +1,281，总数 112,250）同日走高——\"把 coding agent 装进口袋、手机遥控电脑\"连续第二天是主线。"
   },
   {
-   "title": "速览",
-   "text": "腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。"
+   "title": "蚂蚁 inclusion",
+   "text": "蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。"
   }
  ],
- "intro": "ccch1mneyyy/dsh-Go 首次进入本报告视野即以单日 +2,375 登顶日榜（总数 77,621），与 pingdotgg/t3code（24h +1,281，总数 112,250）同日走高——\"把 coding agent 装进口袋、手机遥控电脑\"连续第二天是主线。 腾讯开放 Hy4.1 flash 权重，220B 总参数、约 12B 激活、100 万上下文，API 价低至 $0.07/百万输入 tokens。",
+ "intro": "ccch1mneyyy/dsh-Go 首次进入本报告视野即以单日 +2,375 登顶日榜（总数 77,621），与 pingdotgg/t3code（24h +1,281，总数 112,250）同日走高——\"把 coding agent 装进口袋、手机遥控电脑\"连续第二天是主线。 蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -422,5 +432,5 @@
  ],
  "date": "2026-12-26",
  "issue": "087",
- "updatedAt": "00:33 更新"
+ "updatedAt": "00:59 更新"
 }
