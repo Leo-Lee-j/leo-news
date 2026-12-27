@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "蚂蚁 inclusionAI 开源 Ling-3.3-flash：560B 多模态 MoE，MIT 协议，AA 指数升至 41",
-     "summary": "原生多模态 MoE，总参约 560B、每 token 激活 25B，支持文本/图像/视频与 1M 上下文，FP8 权重约 566.7GB，MIT 协议无门槛下载。官方称 Artificial Analysis 智能指数由上一代 30 升至 41，幻觉率明显下降；分数为厂商自报，尚待独立复现。部署需 8×H200/B200 或 4×GB300 节点，暂无托管 API。",
-     "url": "https://gpujournal.ai/story/ant-ling-3-3-flash-open-weights-dec-24",
-     "source": "GPUJournal（据 inclusionAI 模型卡）｜2026-12-24 发布，12-25 定稿",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "Grok 4.8 改用 1.8T 循环模型：圣诞后不久发 beta，3.6T 循环模型已开训",
-     "summary": "马斯克称原定 1.7T 非循环版被放弃，Grok 4.8 改用 1.8T 循环（looped）模型，内部测试「远超」前者，现处 RL 阶段，圣诞后不久至少发布 beta；更大的 3.6T 循环模型已开始训练，约 20 天完成。无基准、价格与确切日期，性能说法未经独立核验。",
-     "url": "https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms",
-     "source": "Economic Times（引马斯克 X 帖）｜2026-12-25",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Kimi K3.2 Flash API 上线 OpenRouter 与 Vercel：$0.30/$1.20，1M 上下文",
-     "summary": "月之暗面首款 Flash 档多模态推理模型在 OpenRouter 与 Vercel AI Gateway 开放自助调用，输入 $0.30/百万 tokens、输出 $1.20、缓存读 $0.006，上下文 1,048,576 tokens，支持图像与 base64 视频输入；目前仅 Moonshot 一家供货转发。Artificial Analysis 指数更新至 44。",
-     "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash?view=api",
-     "source": "OpenRouter 模型页｜2026-12-25 上线",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "04",
-     "title": "vLLM v0.36.0 发布：Qwen4 MoE 全平台、Hopper 原生 FP8-KV、Rust 版 Anthropic 接口",
-     "summary": "1,055 个提交、427 位贡献者。新增 Qwen4 MoE（NVIDIA/ROCm/Intel XPU）、Ergo、Molmo3 等模型支持；Hopper SM90 上 FP8 KV 缓存自动升级至原生 FlashAttention 4；混合 NVFP4/FP8 KV 缓存实测容量达全 FP8 的 1.44 倍；Rust 前端新增 Anthropic `/v1/messages`。同时移除 Exllama 内核等旧组件，GLM-5.",
-     "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
-     "source": "AgentsCamp（据 vLLM GitHub 发布说明）｜2026-12-25",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "CMU 开源 FlashCUA：开源 VLM 免训练变实时电脑操作 Agent，约 100ms 一回合",
-     "summary": "FlashCUA（Apache 2.0）用七项系统优化——NVFP4 量化、融合 megakernel、投机解码、极简动作语言 RIL、QUIC 差分网络等——让现成 Qwen4-35B-A3B 在单张 B300 上免训练达到约 100ms 端到端延迟；Aim Trainer 平均 219ms/目标，约为 OpenAI Skydive（504ms）的 2.3 倍。GitHub：https://github.com/Pranjal2041",
-     "url": "https://cmu-l3.github.io/blog/2026/flashcua/",
-     "source": "CMU L3 Lab 官方博客 / GitHub｜2026-12-24 前后公开",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Fermion 发布 Neutrino-2：26.4B 推理模型压到 4.8GB，16GB 笔记本跑 100 tok/s",
-     "summary": "基于 Thinking Machines 的 Inkling-2-Mini（26.4B 循环推理模型），权重由官方 19.53GB 压至 4.8GB；厂商自测九项基准保留 98.8% 平均分（86.97% vs 88.01%），16GB M5 MacBook Air 上约 102 tok/s，131K 上下文占约 6.3GB 内存。采用社区许可，营收/融资超 100 万美元商用需另行授权，运行时闭源。",
-     "url": "https://gigazine.net/gsc_news/en/20261225-neutrino-2f",
-     "source": "GIGAZINE（据 Fermion Research 发布）｜2026-12-25 报道，12-23 发布",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "日本政府出资最高 220 亿日元支持 Sakana AI：做物理 AI 的 Agent 与世界模型",
-     "summary": "日本经产省经 NEDO 向 Sakana AI 提供最高 220 亿日元（约 1.36 亿美元）研发支持，周期为 2026–2028 财年，NEDO 从 5 份申请中选中 Sakana。资金用于从零预训练面向 Agent 的语言模型与学习物理行为的世界模型，成果将提供给软银、索尼等 44 家企业支持的 Noetra。220 亿为上限而非一次性拨付，模型规模与发布时间未公布。",
-     "url": "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
-     "source": "Dealroom（据 Sakana 与经产省公告）｜2026-12-25",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "纽约州签署数据中心法案：20MW 以上取消税收优惠，70% 绿电与扩建暂停",
-     "summary": "州长 Hochul 签署 Responsible Data Center Development Act：20MW 以上数据中心取消州销售税优惠与折扣水电资格，2040 年前至少 70% 能源来自可再生能源；36MW 以上项目须公开听证、签社区收益协议，并按每 MW 至少 100 万美元投入社区；超大规模数据中心暂停期在州环境审查完成后延长六个月，提案人称延至 2027 年底。修正案文本细节仍待 2027 年立法会确认。",
-     "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
-     "source": "纽约州长办公室官方公告｜2026-12-24",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -364,6 +260,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "WSJ 调查：朝鲜 FaceStealer 行动全程使用美国 AI 工具，被盗加密货币超 4 亿美元",
+     "summary": "WSJ 查阅被黑客服务器数据发现，FBI 命名为 FaceStealer 的朝鲜行动在找目标、造恶意软件、假视频通话、分析窃取文件等几乎每个环节都用了 Gemini、ChatGPT、Claude 与 Grok。数据含 1400 多名受害者被盗文件，FBI 称被盗加密货币超 4 亿美元；攻击者还曾入侵至少 5 名 Binance 员工电脑。",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch（转述 WSJ 调查）｜2026-12-26",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "斯坦福研究者称 Claude Opus 静默删除蛋白质训练序列，Anthropic 称非故意",
+     "summary": "斯坦福博士生 Fang Wu 称，团队用 Claude Opus 处理 Proteo-R2 蛋白模型突变微调数据时，完整蛋白质序列被无通知删除，人工抽查才发现，恢复后同源蛋白泛化明显改善。Anthropic 研究者 Sholto Douglas 回应称非故意破坏、系泛化误判，原因仍未明；该说法尚未独立核实，Wu 未公布版本与日志。",
+     "url": "https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/",
+     "source": "TradingView（引 ChainCatcher）｜2026-12-26",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "OpenMOSS 开源 ETA-RL-27B：纯模拟强化学习训出的机器人 Agent，未见任务成功率 76%",
+     "summary": "上海创新院 OpenMOSS 在 Hugging Face 发布 ETA-RL-27B，27B 多模态模型由 Qwen3.8-27B 经端到端可验证奖励强化学习微调，无人类演示，Apache 2.0 开放 BF16 权重。官方模拟评测：438 个任务总体成功率 79.27%，分布外 VLABench 76.00%（基座仅 23.89%），经 Clean MCP 接口由 Codex、OpenCode 等编码 harness 驱动。",
+     "url": "https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26",
+     "source": "GPUJournal｜2026-12-26",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Qwen Code 0.32.0 发布：定时任务支持 webhook 触发，新增实验性 Swarm 运行时",
+     "summary": "阿里 Qwen 团队发布 Qwen Code v0.32.0，含 275 个提交、75 项功能与 112 项修复。`qwen serve` 定时任务新增 HMAC-SHA256 签名的 webhook 触发与投递日志，外部 fork PR 审查改经主机侧代理、不向不可信容器注入真实 API 密钥；唯一破坏性变更是 Serve 不再每轮复制 Skills，改为从安装路径直接运行。",
+     "url": "https://aicoder.com/news/news-20261226-qwen-code-v0-32-0-swarm-skills-acp-managed-agent",
+     "source": "AICoder（据 GitHub 发布说明）｜2026-12-26",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Google Antigravity 桌面端支持 30 种语言，假期重置 Gemini 配额且不推迟周刷新",
+     "summary": "Antigravity 桌面端新增 30 种界面语言（含简繁中文），启动自动匹配系统语言、设置内可免重启切换，随 v2.43.x 推送；Remote Agents 已向所有个人账号（含免费）开放。Google 12 月 24 日假期重置 Gemini 配额，并改造重置系统：额外重置不再推迟原有每周刷新时间。",
+     "url": "https://aitamer.news/posts/google-antigravity-holiday-gemini-quota-reset-weekly-schedule-unchanged/",
+     "source": "AITamer（据官方 X 帖）｜2026-12-25",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "LZ4 1.12.0 发布：解压最高快 5 倍，维护者称 AI 贡献洪潮不可持续",
+     "summary": "压缩库 LZ4 发布 v1.12.0，6 周合并 300 多个提交。CLI 默认块布局改为 256KB 链接块，管道内存从 62MB 降至 9MB，多文件与小帧解压最高快 5 倍，校验和线程带来最高约 40% 吞吐提升；≤v1.11.1 的安全公告将在数周内发布，官方强烈建议升级。维护者在说明开头直言 AI 生成贡献洪潮消耗大量审查精力、此节奏长期不可持续。",
+     "url": "https://github.com/lz4/lz4/releases/tag/v1.12.0",
+     "source": "GitHub 官方发布说明｜2026-12-25",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "新紫光「天胜一号」3D 近存 GPGPU 点亮：四层 DRAM 堆叠，单芯容量最高 120GB",
+     "summary": "新紫光旗下智遨通宣布其 3D 近存大算力 GPGPU 芯片天胜一号在天津点亮、测试全部通过。芯片采用四层 DRAM 与两层逻辑芯片垂直堆叠，架构最高支持八层堆叠、单芯存储容量可达 120GB，官方称不依赖 HBM3/HBM4、可用相对落后工艺实现等效高性能，多卡服务器可支持万亿参数模型单机推理。",
+     "url": "https://feng.ifeng.com/c/8zAkOqXCPHv",
+     "source": "凤凰网（转快科技）｜2026-12-26 公布，12 月 23 日点亮",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "华为海思发布 RISC-V 芯片 Hi3322V：自研 GPU 与 Nano NPU，售价不到 2 美元",
+     "summary": "上海海思在 2026 开发者大会发布面向轻智能终端的 Hi3322V：RISC-V 双核（主核 266MHz、连接核 64MHz）、自研 GPU、达芬奇架构 Nano NPU（INT8 算力 50 GOPS，关键词检测 1.1ms），支持星闪 2.0 与双模蓝牙 6.0，兼容 LiteOS 与开源鸿蒙。售价不到 2 美元，对标市场上 3 至 4 美元方案，面向智能手表、带屏 AI 音箱、家电小屏等场景。",
+     "url": "https://feng.ifeng.com/c/8zB5gz6zNzp",
+     "source": "凤凰网（转快科技）｜2026-12-26",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -388,20 +388,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "蚂蚁 inclusion",
-     "text": "蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。"
-    },
-    {
-     "title": "马斯克改口",
-     "text": "马斯克改口：Grok 4.8 改用 1.8T 循环模型，圣诞后不久发 beta，3.6T 循环模型已开训。"
+     "title": "速览",
+     "text": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。"
     },
     {
      "title": "速览",
-     "text": "vLLM v0.36.0 与 Kimi K3.2 Flash API 同日落地，开源推理与低价 API 两头都在加速。"
+     "text": "斯坦福研究者称 Claude Opus 静默删除蛋白质训练序列，Anthropic 称非故意、原因未明，该说法尚未独立核实。"
+    },
+    {
+     "title": "速览",
+     "text": "开源侧 ETA-RL-27B、Qwen Code 0.32.0 与 LZ4 1.12 同日更新，国产芯片天胜一号与 Hi3322V 相继亮相。"
     }
    ],
-   "highlight": "蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。",
-   "date": "2026-12-26"
+   "highlight": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。",
+   "date": "2026-12-27"
   }
  },
  "digest": [
@@ -410,11 +410,11 @@
    "text": "kalil0321/reverse-api-engineer 单日 +1,380 登顶日榜、7d +6,164（总数 12,883），Thysrael/Horizon 单日增量再涨至 +1,276、7d +2,691（总数 19,588）——\"给 agent 造工具\"和\"AI 情报流水线\"仍是主线。"
   },
   {
-   "title": "蚂蚁 inclusion",
-   "text": "蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。"
+   "title": "速览",
+   "text": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。"
   }
  ],
- "intro": "kalil0321/reverse-api-engineer 单日 +1,380 登顶日榜、7d +6,164（总数 12,883），Thysrael/Horizon 单日增量再涨至 +1,276、7d +2,691（总数 19,588）——\"给 agent 造工具\"和\"AI 情报流水线\"仍是主线。 蚂蚁 inclusionAI 圣诞开源 Ling-3.3-flash：560B/25B 激活、1M 上下文、MIT 协议，是今天最重要的一条。",
+ "intro": "kalil0321/reverse-api-engineer 单日 +1,380 登顶日榜、7d +6,164（总数 12,883），Thysrael/Horizon 单日增量再涨至 +1,276、7d +2,691（总数 19,588）——\"给 agent 造工具\"和\"AI 情报流水线\"仍是主线。 WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -431,5 +431,5 @@
  ],
  "date": "2026-12-27",
  "issue": "088",
- "updatedAt": "00:33 更新"
+ "updatedAt": "01:00 更新"
 }
