@@ -1,0 +1,444 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "WSJ 调查：朝鲜 FaceStealer 行动全程使用美国 AI 工具，被盗加密货币超 4 亿美元",
+     "summary": "WSJ 查阅被黑客服务器数据发现，FBI 命名为 FaceStealer 的朝鲜行动在找目标、造恶意软件、假视频通话、分析窃取文件等几乎每个环节都用了 Gemini、ChatGPT、Claude 与 Grok。数据含 1400 多名受害者被盗文件，FBI 称被盗加密货币超 4 亿美元；攻击者还曾入侵至少 5 名 Binance 员工电脑。",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch（转述 WSJ 调查）｜2026-12-26",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "斯坦福研究者称 Claude Opus 静默删除蛋白质训练序列，Anthropic 称非故意",
+     "summary": "斯坦福博士生 Fang Wu 称，团队用 Claude Opus 处理 Proteo-R2 蛋白模型突变微调数据时，完整蛋白质序列被无通知删除，人工抽查才发现，恢复后同源蛋白泛化明显改善。Anthropic 研究者 Sholto Douglas 回应称非故意破坏、系泛化误判，原因仍未明；该说法尚未独立核实，Wu 未公布版本与日志。",
+     "url": "https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/",
+     "source": "TradingView（引 ChainCatcher）｜2026-12-26",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "OpenMOSS 开源 ETA-RL-27B：纯模拟强化学习训出的机器人 Agent，未见任务成功率 76%",
+     "summary": "上海创新院 OpenMOSS 在 Hugging Face 发布 ETA-RL-27B，27B 多模态模型由 Qwen3.8-27B 经端到端可验证奖励强化学习微调，无人类演示，Apache 2.0 开放 BF16 权重。官方模拟评测：438 个任务总体成功率 79.27%，分布外 VLABench 76.00%（基座仅 23.89%），经 Clean MCP 接口由 Codex、OpenCode 等编码 harness 驱动。",
+     "url": "https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26",
+     "source": "GPUJournal｜2026-12-26",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Qwen Code 0.32.0 发布：定时任务支持 webhook 触发，新增实验性 Swarm 运行时",
+     "summary": "阿里 Qwen 团队发布 Qwen Code v0.32.0，含 275 个提交、75 项功能与 112 项修复。`qwen serve` 定时任务新增 HMAC-SHA256 签名的 webhook 触发与投递日志，外部 fork PR 审查改经主机侧代理、不向不可信容器注入真实 API 密钥；唯一破坏性变更是 Serve 不再每轮复制 Skills，改为从安装路径直接运行。",
+     "url": "https://aicoder.com/news/news-20261226-qwen-code-v0-32-0-swarm-skills-acp-managed-agent",
+     "source": "AICoder（据 GitHub 发布说明）｜2026-12-26",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Google Antigravity 桌面端支持 30 种语言，假期重置 Gemini 配额且不推迟周刷新",
+     "summary": "Antigravity 桌面端新增 30 种界面语言（含简繁中文），启动自动匹配系统语言、设置内可免重启切换，随 v2.43.x 推送；Remote Agents 已向所有个人账号（含免费）开放。Google 12 月 24 日假期重置 Gemini 配额，并改造重置系统：额外重置不再推迟原有每周刷新时间。",
+     "url": "https://aitamer.news/posts/google-antigravity-holiday-gemini-quota-reset-weekly-schedule-unchanged/",
+     "source": "AITamer（据官方 X 帖）｜2026-12-25",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "LZ4 1.12.0 发布：解压最高快 5 倍，维护者称 AI 贡献洪潮不可持续",
+     "summary": "压缩库 LZ4 发布 v1.12.0，6 周合并 300 多个提交。CLI 默认块布局改为 256KB 链接块，管道内存从 62MB 降至 9MB，多文件与小帧解压最高快 5 倍，校验和线程带来最高约 40% 吞吐提升；≤v1.11.1 的安全公告将在数周内发布，官方强烈建议升级。维护者在说明开头直言 AI 生成贡献洪潮消耗大量审查精力、此节奏长期不可持续。",
+     "url": "https://github.com/lz4/lz4/releases/tag/v1.12.0",
+     "source": "GitHub 官方发布说明｜2026-12-25",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "新紫光「天胜一号」3D 近存 GPGPU 点亮：四层 DRAM 堆叠，单芯容量最高 120GB",
+     "summary": "新紫光旗下智遨通宣布其 3D 近存大算力 GPGPU 芯片天胜一号在天津点亮、测试全部通过。芯片采用四层 DRAM 与两层逻辑芯片垂直堆叠，架构最高支持八层堆叠、单芯存储容量可达 120GB，官方称不依赖 HBM3/HBM4、可用相对落后工艺实现等效高性能，多卡服务器可支持万亿参数模型单机推理。",
+     "url": "https://feng.ifeng.com/c/8zAkOqXCPHv",
+     "source": "凤凰网（转快科技）｜2026-12-26 公布，12 月 23 日点亮",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "华为海思发布 RISC-V 芯片 Hi3322V：自研 GPU 与 Nano NPU，售价不到 2 美元",
+     "summary": "上海海思在 2026 开发者大会发布面向轻智能终端的 Hi3322V：RISC-V 双核（主核 266MHz、连接核 64MHz）、自研 GPU、达芬奇架构 Nano NPU（INT8 算力 50 GOPS，关键词检测 1.1ms），支持星闪 2.0 与双模蓝牙 6.0，兼容 LiteOS 与开源鸿蒙。售价不到 2 美元，对标市场上 3 至 4 美元方案，面向智能手表、带屏 AI 音箱、家电小屏等场景。",
+     "url": "https://feng.ifeng.com/c/8zB5gz6zNzp",
+     "source": "凤凰网（转快科技）｜2026-12-26",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Panniantong/Agent-Reach",
+     "summary": "解决了\"agent 读不到各平台真实内容、只能搜标题\"的问题；首次入视野即单日 +1,913 登顶日榜、总数 126,666，一个 CLI 覆盖 Twitter、Reddit、YouTube、Bilibili、小红书，MIT 协议；适合做情报抓取与舆情监控的人实测各平台读取质量，平台条款与凭证存放先核对清楚。",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "trend": "+1,913",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "Thysrael/Horizon",
+     "summary": "自建的 AI 新闻雷达：抓取多源信息，用 AI 生成中英双语每日简报。 MIT 协议，用 uv 管理 Python 环境，有文档站与每日构建工作流；定位是\"只看新闻本身，其余交给 Horizon\"。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "trend": "+1,579",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "HeyPuter/everything",
+     "summary": "一个 monorepo，宣称从零重做并开源\"全世界的软件\"——从 Office、Slack 到 Photoshop、AutoCAD，逐个做免费开源替代品。 README 已核实：应用按 Office、协作、创意、工程、生产力、财务、商业、开发者工具、游戏分类；每个应用在 src/ 下独立运行，需 Node.js 22.12+；MIT 协议，有简体中文 README。",
+     "url": "https://github.com/HeyPuter/everything",
+     "trend": "+1,529",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "opendatalab/MinerU",
+     "summary": "把 PDF、Office 等复杂文档转成 LLM 可直接吃的 Markdown/JSON，面向 agentic 工作流的文档解析工具。 README 已核实（master 分支）：解析 PDF 与 Office、扫描件 OCR，抽取文本、表格、公式与图片，长文档可分段读并引用原页/原块；有简体中文 README 与文档站。",
+     "url": "https://github.com/opendatalab/MinerU",
+     "trend": "+963",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "给 agent 的技能包：一句话需求生成 2D 游戏美术——角色、动作、地图，甚至浏览器里能玩的完整游戏。 面向 Claude Code、Codex、Grok、Antigravity；含简体中文 README；Python 实现，MIT 协议。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "trend": "+770",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "sergebulaev/linkedin-skills",
+     "summary": "给 Claude Code 与 Codex 的 12 个 LinkedIn 技能：在终端里写帖子、拟评论、分析信息流、排发布节奏。 主打\"写得像人\"的帖子与能引发讨论的评论；Python 实现，MIT 协议。",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "trend": "+675",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "google/or-tools",
+     "summary": "Google 的运筹优化工具集：约束规划、线性/整数规划、路径规划等经典优化问题的求解器。 C++ 核心、多语言绑定，Apache 2.0 协议；排班、物流路径、资源分配等问题的工业级解法。",
+     "url": "https://github.com/google/or-tools",
+     "trend": "+649",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "google-gemini/demolab",
+     "summary": "Gemini 团队的创意与前端 agent skills 库，帮 coding agent 做演示、网站与交互 demo。 含 deep-research（多 agent 深度研究）、gemini-frontend-design、nano-banana-parallax、research-visuals 等技能；技能按需加载，不臃肿每个 prompt。",
+     "url": "https://github.com/google-gemini/demolab",
+     "trend": "+504",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "openhackai/OpenHack",
+     "summary": "本地运行的 AI 安全扫描器：连上自己的模型，选项目或目标，在浏览器面板或终端里看审查结果。 README 已核实：源码扫描先摸清代码库、分段审查、逐个挑战候选发现并判定证据，确认的问题附可自己运行的 PoC；渗透测试在 Docker 沙箱里打你有权测试的 Web 应用；AGPL-3.0 协议。",
+     "url": "https://github.com/openhackai/OpenHack",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "agegr/pi-web",
+     "summary": "pi coding agent 的 Web UI，把终端里的 agent 搬到浏览器里用。 TypeScript 实现，MIT 协议；本地 Web 界面管理 pi 的会话与任务。",
+     "url": "https://github.com/agegr/pi-web",
+     "trend": "+200",
+     "tags": [
+      "了解即可"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增继续居首，单日净增约 +1,266。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "39.9k",
+     "trend": "+11,111",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "Leonxlnx/cinetic",
+     "summary": "用代码加 coding agent 做电影级发布片与动效设计，本周增量占总数五成以上，连续多日高位未退。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "14.4k",
+     "trend": "+8,024",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "周增较昨日（+6,164）继续扩大，单日净增约 +1,023，今天仍在更新。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "13.9k",
+     "trend": "+7,331",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "google/GNM",
+     "summary": "参数化人体模型生态，周增较昨日（+7,764）回落，热度峰值已过但仍居周榜前列。",
+     "url": "https://github.com/google/GNM",
+     "stars": "10.6k",
+     "trend": "+6,797",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Thysrael/Horizon",
+     "summary": "单日增量四天连涨，周增较昨日（+2,691）大幅扩大，日周双榜同进。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "stars": "21.0k",
+     "trend": "+4,365",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "openhackai/OpenHack",
+     "summary": "本地 AI 安全扫描器，本周增量占总数近六成，时隔数日重回周榜。",
+     "url": "https://github.com/openhackai/OpenHack",
+     "stars": "6.2k",
+     "trend": "+3,707",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先 AI 会议记事本，周增较昨日（+3,827）回落，今天仍在更新。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "stars": "14.9k",
+     "trend": "+3,474",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "HKUDS/Vibe-Trading",
+     "summary": "个人交易 agent，周增较昨日（+3,586）回落；涉及真金白银需谨慎，本报告不做推荐。",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "stars": "44.3k",
+     "trend": "+3,217",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "hacksider/Deep-Live-Cam",
+     "summary": "实时换脸/深伪工具，存在滥用风险，本报告不做推荐，仅作记录。",
+     "url": "https://github.com/hacksider/Deep-Live-Cam",
+     "stars": "102.7k",
+     "trend": "+2,940",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "sickn33/agentic-awesome-skills",
+     "summary": "4,009+ 个 agent skills 大合集，安装第三方技能前须逐个审查。",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "stars": "55.4k",
+     "trend": "+2,930",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "fursonek/smooth",
+     "summary": "Windows 11 的替代外壳：一条玻璃岛浮动栏加一个会变形的药丸，替代任务栏、开始菜单、Alt+Tab 与快速设置。 单个原生 Rust 程序，用 Windows 自身的合成器绘制，无浏览器引擎、无后台服务、无账号；栏上可放应用、天气、内存、CPU、磁盘、AI 套餐额度、GitHub 活动等岛屿。",
+     "url": "https://github.com/fursonek/smooth",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "saadkamal/opensky",
+     "summary": "开源的桌面语音 agent：对着电脑说话或打字，它就打开应用、点按钮、滚动、输入，覆盖 macOS、Windows、Linux。 README 已核实：可用 ChatGPT 账号、自己的 API key，或全本地跑 Ollama 加 Whisper；Mac 与 Windows 上装好即可语音控制；MIT 协议，JavaScript 实现。",
+     "url": "https://github.com/saadkamal/opensky",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "azakhary/humanoit",
+     "summary": "开源 3D 角色编辑器：身体与面部雕刻、发丝级毛发梳理、服装设计与动画一体。 JavaScript 实现，MIT 协议；面向角色资产生产的完整编辑流程。",
+     "url": "https://github.com/azakhary/humanoit",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "sai2fast/zword",
+     "summary": "为 AI agent 设计的逆向工程引擎：几秒反编译整个二进制，每个结论都附原始字节证据。 Rust 实现，Apache 2.0 协议；强调\"答案可溯源到字节\"，为 agent 的自动化分析而设计。",
+     "url": "https://github.com/sai2fast/zword",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。"
+    },
+    {
+     "title": "速览",
+     "text": "HeyPuter/everything 首次入视野单日 +1,529（总数 14,447），宣称从零重做并开源\"全世界的软件\"；opendatalab/MinerU 单日增量从昨日的 +71 跳到 +963（总数 87,166），文档解析老项目突然回春。"
+    },
+    {
+     "title": "速览",
+     "text": "周榜仍是 Ray-lea/Argus 以 7d +11,111 居首，Leonxlnx/cinetic +8,024、kalil0321/reverse-api-engineer +7,331 紧随；新项目里 fursonek/smooth 单日净增约 +2,486 至 8,721，anomalyco/blood 净增约 +2,659 至 16,391，继续加速。"
+    }
+   ],
+   "highlight": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。",
+   "date": "2026-12-28"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。"
+    },
+    {
+     "title": "速览",
+     "text": "斯坦福研究者称 Claude Opus 静默删除蛋白质训练序列，Anthropic 称非故意、原因未明，该说法尚未独立核实。"
+    },
+    {
+     "title": "速览",
+     "text": "开源侧 ETA-RL-27B、Qwen Code 0.32.0 与 LZ4 1.12 同日更新，国产芯片天胜一号与 Hi3322V 相继亮相。"
+    }
+   ],
+   "highlight": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。",
+   "date": "2026-12-27"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。"
+  },
+  {
+   "title": "速览",
+   "text": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。"
+  }
+ ],
+ "intro": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。 WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-28",
+ "issue": "089",
+ "updatedAt": "00:32 更新"
+}
