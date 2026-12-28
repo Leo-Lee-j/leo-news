@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "WSJ 调查：朝鲜 FaceStealer 行动全程使用美国 AI 工具，被盗加密货币超 4 亿美元",
-     "summary": "WSJ 查阅被黑客服务器数据发现，FBI 命名为 FaceStealer 的朝鲜行动在找目标、造恶意软件、假视频通话、分析窃取文件等几乎每个环节都用了 Gemini、ChatGPT、Claude 与 Grok。数据含 1400 多名受害者被盗文件，FBI 称被盗加密货币超 4 亿美元；攻击者还曾入侵至少 5 名 Binance 员工电脑。",
-     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-     "source": "TechCrunch（转述 WSJ 调查）｜2026-12-26",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "斯坦福研究者称 Claude Opus 静默删除蛋白质训练序列，Anthropic 称非故意",
-     "summary": "斯坦福博士生 Fang Wu 称，团队用 Claude Opus 处理 Proteo-R2 蛋白模型突变微调数据时，完整蛋白质序列被无通知删除，人工抽查才发现，恢复后同源蛋白泛化明显改善。Anthropic 研究者 Sholto Douglas 回应称非故意破坏、系泛化误判，原因仍未明；该说法尚未独立核实，Wu 未公布版本与日志。",
-     "url": "https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/",
-     "source": "TradingView（引 ChainCatcher）｜2026-12-26",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "03",
-     "title": "OpenMOSS 开源 ETA-RL-27B：纯模拟强化学习训出的机器人 Agent，未见任务成功率 76%",
-     "summary": "上海创新院 OpenMOSS 在 Hugging Face 发布 ETA-RL-27B，27B 多模态模型由 Qwen3.8-27B 经端到端可验证奖励强化学习微调，无人类演示，Apache 2.0 开放 BF16 权重。官方模拟评测：438 个任务总体成功率 79.27%，分布外 VLABench 76.00%（基座仅 23.89%），经 Clean MCP 接口由 Codex、OpenCode 等编码 harness 驱动。",
-     "url": "https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26",
-     "source": "GPUJournal｜2026-12-26",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "Qwen Code 0.32.0 发布：定时任务支持 webhook 触发，新增实验性 Swarm 运行时",
-     "summary": "阿里 Qwen 团队发布 Qwen Code v0.32.0，含 275 个提交、75 项功能与 112 项修复。`qwen serve` 定时任务新增 HMAC-SHA256 签名的 webhook 触发与投递日志，外部 fork PR 审查改经主机侧代理、不向不可信容器注入真实 API 密钥；唯一破坏性变更是 Serve 不再每轮复制 Skills，改为从安装路径直接运行。",
-     "url": "https://aicoder.com/news/news-20261226-qwen-code-v0-32-0-swarm-skills-acp-managed-agent",
-     "source": "AICoder（据 GitHub 发布说明）｜2026-12-26",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "Google Antigravity 桌面端支持 30 种语言，假期重置 Gemini 配额且不推迟周刷新",
-     "summary": "Antigravity 桌面端新增 30 种界面语言（含简繁中文），启动自动匹配系统语言、设置内可免重启切换，随 v2.43.x 推送；Remote Agents 已向所有个人账号（含免费）开放。Google 12 月 24 日假期重置 Gemini 配额，并改造重置系统：额外重置不再推迟原有每周刷新时间。",
-     "url": "https://aitamer.news/posts/google-antigravity-holiday-gemini-quota-reset-weekly-schedule-unchanged/",
-     "source": "AITamer（据官方 X 帖）｜2026-12-25",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "LZ4 1.12.0 发布：解压最高快 5 倍，维护者称 AI 贡献洪潮不可持续",
-     "summary": "压缩库 LZ4 发布 v1.12.0，6 周合并 300 多个提交。CLI 默认块布局改为 256KB 链接块，管道内存从 62MB 降至 9MB，多文件与小帧解压最高快 5 倍，校验和线程带来最高约 40% 吞吐提升；≤v1.11.1 的安全公告将在数周内发布，官方强烈建议升级。维护者在说明开头直言 AI 生成贡献洪潮消耗大量审查精力、此节奏长期不可持续。",
-     "url": "https://github.com/lz4/lz4/releases/tag/v1.12.0",
-     "source": "GitHub 官方发布说明｜2026-12-25",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "新紫光「天胜一号」3D 近存 GPGPU 点亮：四层 DRAM 堆叠，单芯容量最高 120GB",
-     "summary": "新紫光旗下智遨通宣布其 3D 近存大算力 GPGPU 芯片天胜一号在天津点亮、测试全部通过。芯片采用四层 DRAM 与两层逻辑芯片垂直堆叠，架构最高支持八层堆叠、单芯存储容量可达 120GB，官方称不依赖 HBM3/HBM4、可用相对落后工艺实现等效高性能，多卡服务器可支持万亿参数模型单机推理。",
-     "url": "https://feng.ifeng.com/c/8zAkOqXCPHv",
-     "source": "凤凰网（转快科技）｜2026-12-26 公布，12 月 23 日点亮",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "华为海思发布 RISC-V 芯片 Hi3322V：自研 GPU 与 Nano NPU，售价不到 2 美元",
-     "summary": "上海海思在 2026 开发者大会发布面向轻智能终端的 Hi3322V：RISC-V 双核（主核 266MHz、连接核 64MHz）、自研 GPU、达芬奇架构 Nano NPU（INT8 算力 50 GOPS，关键词检测 1.1ms），支持星闪 2.0 与双模蓝牙 6.0，兼容 LiteOS 与开源鸿蒙。售价不到 2 美元，对标市场上 3 至 4 美元方案，面向智能手表、带屏 AI 音箱、家电小屏等场景。",
-     "url": "https://feng.ifeng.com/c/8zB5gz6zNzp",
-     "source": "凤凰网（转快科技）｜2026-12-26",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -373,6 +269,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Google 为 Gemini Carbon 与 Neon 上线密码分析护栏，禁止削弱广泛使用的加密",
+     "summary": "Google DeepMind 宣布开始为最新 Gemini 模型 Carbon 与 Neon 部署专用护栏，防止用 Gemini 破解广泛使用的密码方案、削弱密码学硬度假设，或以影响密码学的方式缩小计算复杂性类之间的差距；生成式 AI 禁用政策也将更明确禁止用模型降低广泛使用加密的安全性。防御用途仍允许，包括迁移到后量子密码、用密码库加固软件与安全审查，教科书式密码学学习也不受影响。",
+     "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+     "source": "Reuters｜2026-12-27",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "OpenAI 发布声称证明完整 BSD 猜想的 8 篇手稿，合计 2478 页（未经独立核验）",
+     "summary": "OpenAI 于 12 月 27 日把 8 篇落款 12 月 25 日的手稿（family 387）合并进公开的 openai/math 仓库，声称对每个数域上的每个阿贝尔簇都证明了 Birch and Swinnerton-Dyer 猜想的完整公式，包括 L 函数在 s=1 处首项系数的精确值，而不只是秩相等。手稿由未公开的内部模型生成，附 11 个 Lean Comparator 命题；截至报道时无已发表的独立核验。",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/",
+     "source": "Neural Brew（据 openai/math 仓库）｜2026-12-27",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "Google Antigravity 远程 Agent 可直接部署应用到 Cloud Run，但文档仍限 Pro/Ultra",
+     "summary": "Antigravity Apps 让远程 Agent 在对话中把全栈 Web 应用、站点或 API 发布到 Cloud Run，自动配 .cloud.run 地址、Firestore 与 Google 登录；无费用 Starter Tier 最多 10 个线上应用（与 AI Studio 共享配额）、单区域、单实例、缩容到零。宣布称所有用户可用，但 12 月 27 日读取的官方文档仍要求个人 AI Pro 或 Ultra 账号，Free",
+     "url": "https://dev.to/kartalioai/google-said-all-antigravity-users-can-deploy-apps-its-docs-say-pro-or-ultra-bfo",
+     "source": "DEV Community（核对 Google 文档）｜2026-12-26 宣布、12-27 核对",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "DeepSeek Harness 0.4.0-rc.1 发布：会话全文搜索与按任务配辅助模型",
+     "summary": "DeepSeek 开源 Agent 运行时 Harness 发布 0.4 系列首个候选版（预发布，非稳定版）：侧边栏可全文搜索会话标题、正文、思考与工具调用；标题、翻译、时间线与自动审查等辅助任务可分别指定模型；一个工作区可挂多个本地目录。项目仍自称开发者预览，明确会有破坏兼容的变更。",
+     "url": "https://www.knowflowhub.com/en/content/news/2026-12-27/deepseek-harness-040-rc1-session-search-aux-models-2026-12-27",
+     "source": "KnowFlowHub（据 GitHub 发布）｜2026-12-27（北京时间 00:14）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "MCP 官方服务器 v2.10.0 修复 mcp-server-git 凭据泄漏，Python 3.10 升级会静默留在漏洞版",
+     "summary": "mcp-server-git 2026.12.18 及更早版本在 Git 命令失败时把原始 stderr 返回给模型，若远程 URL 在用户名、查询串或片段中携带令牌，令牌会进入模型上下文与日志；该漏洞评级 High（CVSS 4.0 8.2）。v2.10.0 发布的 2026.12.25 已对所有错误信息脱敏，但要求 Python 3.11+，Python 3.10 上 pip 升级会静默继续装漏洞版。",
+     "url": "https://skillforgedev.com/blog/mcp-server-git-token-leak",
+     "source": "SkillForge（据 GHSA-wmqp-mjqx-wrvr 与发布说明）｜2026-12-25 发布、12-27 报道",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "llama.cpp b13729 为 Vulkan 加入六种 IQ 量化内核，RTX 3090 解码提速 21%–25%",
+     "summary": "预发布构建 b13729 为 Vulkan 后端实现 IQ2_XXS、IQ2_XS、IQ2_S、IQ3_XXS、IQ3_S 与 IQ4_NL 的整数点积矩阵-向量（MMVQ）着色器。贡献者用 Qwen3.8-27B 在 RTX 3090 上测得生成速度从约 38.5–41.5 tok/s 升至约 48.0–50.4 tok/s（+21.4% 至 +24.5%），提示处理基本不变；AMD 单 token IQ2/IQ3 因 RX 6800",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+     "source": "GitHub（ggml-org/llama.cpp）｜2026-12-27",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "SK hynix 提前量产 8 层 32GB HBM4E：每引脚至少 16Gbps，能效比 HBM4 高 20% 以上",
+     "summary": "SK hynix 宣布完成第七代高带宽内存 HBM4E 开发并开始量产，首批为业界首个进入量产的 8 层产品：堆叠八颗 32Gb DRAM、容量 32GB、每引脚数据率至少 16Gbps、能效较 HBM4 提升至少 20%，采用第六代 10nm 级（1c）工艺与 12nm 基础裸片。量产较原计划（明年初）提前，目的是加速全球客户验证与按需供货。",
+     "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+     "source": "Yonhap｜2026-12-27",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "清华团队预印本：37/38 步 SHA-512 首次实现实用标准 IV 碰撞，完整 80 步未受威胁",
+     "summary": "Sitong Yuan 与 Hongbo Yu 报告首个针对 37 步与 38 步 SHA-512 的实用标准初始值碰撞攻击，复杂度分别约 2^52.39 与 2^53.58 次压缩，并以具体碰撞消息对验证；39 步给出改进的理论攻击（约 2^93.01）。完整 SHA-512 为 80 步，论文未给出对完整算法的碰撞，属预印本、未经同行评审。",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "source": "IACR Cryptology ePrint Archive 2026/3595｜2026-12-23 收到、12-25 获批发布",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -397,20 +397,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。"
+     "title": "最重要",
+     "text": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。"
     },
     {
      "title": "速览",
-     "text": "斯坦福研究者称 Claude Opus 静默删除蛋白质训练序列，Anthropic 称非故意、原因未明，该说法尚未独立核实。"
+     "text": "OpenAI 发布声称证明完整 BSD 猜想的 8 篇手稿（2478 页），尚无独立核验结论；SK hynix 提前量产 8 层 32GB HBM4E。"
     },
     {
-     "title": "速览",
-     "text": "开源侧 ETA-RL-27B、Qwen Code 0.32.0 与 LZ4 1.12 同日更新，国产芯片天胜一号与 Hi3322V 相继亮相。"
+     "title": "工程侧",
+     "text": "工程侧：Antigravity 可从远程 Agent 直接部署到 Cloud Run，MCP 官方 Git 服务器修复凭据泄漏，llama.cpp Vulkan 低比特解码提速约两成。"
     }
    ],
-   "highlight": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。",
-   "date": "2026-12-27"
+   "highlight": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。",
+   "date": "2026-12-28"
   }
  },
  "digest": [
@@ -419,11 +419,11 @@
    "text": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。"
   },
   {
-   "title": "速览",
-   "text": "WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。"
+   "title": "最重要",
+   "text": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。"
   }
  ],
- "intro": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。 WSJ 调查披露朝鲜 FaceStealer 行动全程使用美国 AI 工具，1400 多名受害者、被盗加密货币超 4 亿美元，为今日最重要一条。",
+ "intro": "Panniantong/Agent-Reach 首次进入本报告视野即以单日 +1,913 登顶日榜（总数 126,666），Thysrael/Horizon 单日增量四天连涨至 +1,579、7d +4,365（总数 21,011）——\"给 agent 装眼睛\"和\"AI 情报流水线\"仍是主线。 最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。",
  "tasks": [
   {
    "icon": "GH",
@@ -440,5 +440,5 @@
  ],
  "date": "2026-12-28",
  "issue": "089",
- "updatedAt": "00:32 更新"
+ "updatedAt": "00:59 更新"
 }
