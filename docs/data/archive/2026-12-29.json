@@ -1,0 +1,454 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Google 为 Gemini Carbon 与 Neon 上线密码分析护栏，禁止削弱广泛使用的加密",
+     "summary": "Google DeepMind 宣布开始为最新 Gemini 模型 Carbon 与 Neon 部署专用护栏，防止用 Gemini 破解广泛使用的密码方案、削弱密码学硬度假设，或以影响密码学的方式缩小计算复杂性类之间的差距；生成式 AI 禁用政策也将更明确禁止用模型降低广泛使用加密的安全性。防御用途仍允许，包括迁移到后量子密码、用密码库加固软件与安全审查，教科书式密码学学习也不受影响。",
+     "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+     "source": "Reuters｜2026-12-27",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "OpenAI 发布声称证明完整 BSD 猜想的 8 篇手稿，合计 2478 页（未经独立核验）",
+     "summary": "OpenAI 于 12 月 27 日把 8 篇落款 12 月 25 日的手稿（family 387）合并进公开的 openai/math 仓库，声称对每个数域上的每个阿贝尔簇都证明了 Birch and Swinnerton-Dyer 猜想的完整公式，包括 L 函数在 s=1 处首项系数的精确值，而不只是秩相等。手稿由未公开的内部模型生成，附 11 个 Lean Comparator 命题；截至报道时无已发表的独立核验。",
+     "url": "https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/",
+     "source": "Neural Brew（据 openai/math 仓库）｜2026-12-27",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "03",
+     "title": "Google Antigravity 远程 Agent 可直接部署应用到 Cloud Run，但文档仍限 Pro/Ultra",
+     "summary": "Antigravity Apps 让远程 Agent 在对话中把全栈 Web 应用、站点或 API 发布到 Cloud Run，自动配 .cloud.run 地址、Firestore 与 Google 登录；无费用 Starter Tier 最多 10 个线上应用（与 AI Studio 共享配额）、单区域、单实例、缩容到零。宣布称所有用户可用，但 12 月 27 日读取的官方文档仍要求个人 AI Pro 或 Ultra 账号，Free",
+     "url": "https://dev.to/kartalioai/google-said-all-antigravity-users-can-deploy-apps-its-docs-say-pro-or-ultra-bfo",
+     "source": "DEV Community（核对 Google 文档）｜2026-12-26 宣布、12-27 核对",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "DeepSeek Harness 0.4.0-rc.1 发布：会话全文搜索与按任务配辅助模型",
+     "summary": "DeepSeek 开源 Agent 运行时 Harness 发布 0.4 系列首个候选版（预发布，非稳定版）：侧边栏可全文搜索会话标题、正文、思考与工具调用；标题、翻译、时间线与自动审查等辅助任务可分别指定模型；一个工作区可挂多个本地目录。项目仍自称开发者预览，明确会有破坏兼容的变更。",
+     "url": "https://www.knowflowhub.com/en/content/news/2026-12-27/deepseek-harness-040-rc1-session-search-aux-models-2026-12-27",
+     "source": "KnowFlowHub（据 GitHub 发布）｜2026-12-27（北京时间 00:14）",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "MCP 官方服务器 v2.10.0 修复 mcp-server-git 凭据泄漏，Python 3.10 升级会静默留在漏洞版",
+     "summary": "mcp-server-git 2026.12.18 及更早版本在 Git 命令失败时把原始 stderr 返回给模型，若远程 URL 在用户名、查询串或片段中携带令牌，令牌会进入模型上下文与日志；该漏洞评级 High（CVSS 4.0 8.2）。v2.10.0 发布的 2026.12.25 已对所有错误信息脱敏，但要求 Python 3.11+，Python 3.10 上 pip 升级会静默继续装漏洞版。",
+     "url": "https://skillforgedev.com/blog/mcp-server-git-token-leak",
+     "source": "SkillForge（据 GHSA-wmqp-mjqx-wrvr 与发布说明）｜2026-12-25 发布、12-27 报道",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "llama.cpp b13729 为 Vulkan 加入六种 IQ 量化内核，RTX 3090 解码提速 21%–25%",
+     "summary": "预发布构建 b13729 为 Vulkan 后端实现 IQ2_XXS、IQ2_XS、IQ2_S、IQ3_XXS、IQ3_S 与 IQ4_NL 的整数点积矩阵-向量（MMVQ）着色器。贡献者用 Qwen3.8-27B 在 RTX 3090 上测得生成速度从约 38.5–41.5 tok/s 升至约 48.0–50.4 tok/s（+21.4% 至 +24.5%），提示处理基本不变；AMD 单 token IQ2/IQ3 因 RX 6800",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+     "source": "GitHub（ggml-org/llama.cpp）｜2026-12-27",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "SK hynix 提前量产 8 层 32GB HBM4E：每引脚至少 16Gbps，能效比 HBM4 高 20% 以上",
+     "summary": "SK hynix 宣布完成第七代高带宽内存 HBM4E 开发并开始量产，首批为业界首个进入量产的 8 层产品：堆叠八颗 32Gb DRAM、容量 32GB、每引脚数据率至少 16Gbps、能效较 HBM4 提升至少 20%，采用第六代 10nm 级（1c）工艺与 12nm 基础裸片。量产较原计划（明年初）提前，目的是加速全球客户验证与按需供货。",
+     "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+     "source": "Yonhap｜2026-12-27",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "清华团队预印本：37/38 步 SHA-512 首次实现实用标准 IV 碰撞，完整 80 步未受威胁",
+     "summary": "Sitong Yuan 与 Hongbo Yu 报告首个针对 37 步与 38 步 SHA-512 的实用标准初始值碰撞攻击，复杂度分别约 2^52.39 与 2^53.58 次压缩，并以具体碰撞消息对验证；39 步给出改进的理论攻击（约 2^93.01）。完整 SHA-512 为 80 步，论文未给出对完整算法的碰撞，属预印本、未经同行评审。",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "source": "IACR Cryptology ePrint Archive 2026/3595｜2026-12-23 收到、12-25 获批发布",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Panniantong/Agent-Reach",
+     "summary": "解决了\"agent 读不到各平台真实内容、只能搜标题\"的问题；单日 +2,232 连续两天登顶日榜、总数 128,612，一个 CLI 覆盖 Twitter、Reddit、YouTube、Bilibili、小红书，MIT 协议；适合做情报抓取与舆情监控的人实测各平台读取质量，平台条款与凭证存放先核对清楚。",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "trend": "+2,232",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "Thysrael/Horizon",
+     "summary": "自建的 AI 新闻雷达：抓取多源信息，用 AI 生成中英双语每日简报。 README 已核实：MIT 协议，用 uv 管理 Python 环境，有文档站与每日构建工作流；定位是\"只看新闻本身，其余交给 Horizon\"。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "trend": "+1,853",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "面向红队的自主渗透/攻击 agent，把侦察到利用的链路交给模型驱动。 Python 实现，README 提供多语言版本；定位是红队场景的 autonomous hacking agent。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "trend": "+1,546",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "给 agent 的技能包：一句话需求生成 2D 游戏美术——角色、动作、地图，甚至浏览器里能玩的完整游戏。 README 已核实：面向 Claude Code、Codex、Grok、Antigravity，宣称一个 AI 订阅即可、无需 API key；含简体中文 README，Python 实现，MIT 协议。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "trend": "+1,492",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "opendatalab/MinerU",
+     "summary": "把 PDF、Office 等复杂文档转成 LLM 可直接吃的 Markdown/JSON，面向 agentic 工作流的文档解析工具。 解析 PDF 与 Office、扫描件 OCR，抽取文本、表格、公式与图片，长文档可分段读并引用原页/原块；有简体中文 README 与文档站。",
+     "url": "https://github.com/opendatalab/MinerU",
+     "trend": "+1,071",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "lusor-ai/lusor",
+     "summary": "把 agent 带到移动端：在云端规模化部署真实 iPhone 与 Android 设备供 agent 操作。 README 已核实：提供 SDK（npm 包 @lusor/sdk / lusor-ai）与文档站，MIT 协议，TypeScript 实现。",
+     "url": "https://github.com/lusor-ai/lusor",
+     "trend": "+920",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "sergebulaev/linkedin-skills",
+     "summary": "给 Claude Code 与 Codex 的 12 个 LinkedIn 技能：在终端里写帖子、拟评论、分析信息流、排发布节奏。 主打\"写得像人\"的帖子与能引发讨论的评论；Python 实现，MIT 协议。",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "trend": "+910",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "thisnick/agent-wechat",
+     "summary": "开源微信客户端替代品：桌面端、CLI、HTTP API 与 AI agent（OpenClaw）都能用，无需运行官方微信。 README 已核实：Rust 实现、直接与微信通信，不靠 GUI 点击/无障碍抓取/DLL hook；有简体中文 README、文档站与发布包。",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "trend": "+841",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "NVIDIA/warp",
+     "summary": "NVIDIA 的 Python 框架，用 GPU 加速仿真、机器人与机器学习计算。 Python 写内核、GPU 并行执行，面向物理仿真、机器人与可微计算场景。",
+     "url": "https://github.com/NVIDIA/warp",
+     "trend": "+680",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "google/or-tools",
+     "summary": "Google 的运筹优化工具集：约束规划、线性/整数规划、路径规划等经典优化问题的求解器。 C++ 核心、多语言绑定，Apache 2.0 协议；排班、物流路径、资源分配等问题的工业级解法。",
+     "url": "https://github.com/google/or-tools",
+     "trend": "+605",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Ray-lea/Argus",
+     "summary": "Rust 原生 Windows 任务管理器，周增继续居首，单日净增约 +1,849。",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars": "41.8k",
+     "trend": "+10,904",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "给 agent 的 UI/UX 设计智能技能，周增冲到第二，总数已达 17.5 万。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "stars": "174.8k",
+     "trend": "+8,272",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "周增较昨日（+7,331）继续扩大，单日净增约 +779，昨天仍在更新。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "14.7k",
+     "trend": "+7,825",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Leonxlnx/cinetic",
+     "summary": "用代码加 coding agent 做电影级发布片与动效设计，连续多日高位未退。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "15.2k",
+     "trend": "+6,968",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "Thysrael/Horizon",
+     "summary": "单日增量五天连涨，周增较昨日（+4,365）大幅扩大，日周双榜同进。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "stars": "22.6k",
+     "trend": "+6,163",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "google/GNM",
+     "summary": "参数化人体模型生态，周增较昨日（+6,797）回落，热度峰值已过但仍居周榜前列。",
+     "url": "https://github.com/google/GNM",
+     "stars": "11.0k",
+     "trend": "+5,340",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "HKUDS/Vibe-Trading",
+     "summary": "个人交易 agent，周增与昨日（+3,217）基本持平；涉及真金白银需谨慎，本报告不做推荐。",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "stars": "44.6k",
+     "trend": "+3,228",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "单日增量四天连跳，日周双榜同进，总数破万。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "stars": "10.7k",
+     "trend": "+3,153",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "hacksider/Deep-Live-Cam",
+     "summary": "实时换脸/深伪工具，存在滥用风险，本报告不做推荐，仅作记录。",
+     "url": "https://github.com/hacksider/Deep-Live-Cam",
+     "stars": "103.0k",
+     "trend": "+2,978",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "fastrepl/anarlog",
+     "summary": "本地优先 AI 会议记事本，周增较昨日（+3,474）回落，今天仍在更新。",
+     "url": "https://github.com/fastrepl/anarlog",
+     "stars": "15.2k",
+     "trend": "+2,923",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anomalyco/blood",
+     "summary": "一门宣称\"快得离谱\"的新编程语言，目标是用来构建任何东西。 C 实现；创建仅 17 天即冲到两万 Star，语言本身的规格与工具链完成度需看仓库实测。",
+     "url": "https://github.com/anomalyco/blood",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "fursonek/smooth",
+     "summary": "Windows 11 的替代外壳：一条玻璃岛浮动栏加一个会变形的药丸，替代任务栏、开始菜单、Alt+Tab 与快速设置。 README 已核实：单个原生 Rust 程序，用 Windows 自身的合成器绘制，无浏览器引擎、无后台服务、无账号；可用 --try 模式与原任务栏并行试用、不改系统。",
+     "url": "https://github.com/fursonek/smooth",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "yetone/alma",
+     "summary": "AI agent harness 加 GUI 客户端：把 Claude Code、Codex、pi 等 agent 都显示成聊天，告诉你哪个需要你，并能在桌面或手机上回复。 README 已核实：覆盖 macOS、Windows、Linux、iPhone、Android，有现成安装包；自带 agent，支持主流模型厂商、skills、MCP、内置浏览器与本地记忆；Go 实现。",
+     "url": "https://github.com/yetone/alma",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "walidboulanouar/freefall",
+     "summary": "macOS 上的语音加屏幕 agent：说话它就点击，宣称是 OpenAI Skydive 的开源替代品，兼容任意模型。 README 已核实：MIT 协议，要求 macOS 14+，有 CI 与发布包；Python 实现。",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "wrong-nebula/sculta",
+     "summary": "为 AI agent 设计的 3D 建模引擎：几行文本描述零件，得到校验过的 3D 模型、预览图与 CAD 文件，无需 Blender 与 GPU。 README 已核实：1.2 MB 纯 Rust 引擎，B-rep 建模、CLI 与 MCP server；脚本短、用名字选边而非编号，每步结果做间隙/破边校验，失败自动回滚并说明原因；MIT 协议。",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。"
+    },
+    {
+     "title": "速览",
+     "text": "BitterSecurity/Decepticon 单日 +1,546（总数 28,221）与 0x0funky/agent-sprite-forge 单日 +1,492、7d +3,153（总数 10,713）紧随；opendatalab/MinerU 单日增量再升至 +1,071（总数 88,311），文档解析回春未退。"
+    },
+    {
+     "title": "速览",
+     "text": "周榜仍是 Ray-lea/Argus 以 7d +10,904 居首，nextlevelbuilder/ui-ux-pro-max-skill +8,272、kalil0321/reverse-api-engineer +7,825 紧随；新项目里 anomalyco/blood 单日净增约 +3,655 至 20,046，fursonek/smooth 净增约 +1,908 至 10,629，继续加速。"
+    }
+   ],
+   "highlight": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。",
+   "date": "2026-12-29"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "最重要",
+     "text": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。"
+    },
+    {
+     "title": "速览",
+     "text": "OpenAI 发布声称证明完整 BSD 猜想的 8 篇手稿（2478 页），尚无独立核验结论；SK hynix 提前量产 8 层 32GB HBM4E。"
+    },
+    {
+     "title": "工程侧",
+     "text": "工程侧：Antigravity 可从远程 Agent 直接部署到 Cloud Run，MCP 官方 Git 服务器修复凭据泄漏，llama.cpp Vulkan 低比特解码提速约两成。"
+    }
+   ],
+   "highlight": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。",
+   "date": "2026-12-28"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。"
+  },
+  {
+   "title": "最重要",
+   "text": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。"
+  }
+ ],
+ "intro": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。 最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-29",
+ "issue": "090",
+ "updatedAt": "00:31 更新"
+}
