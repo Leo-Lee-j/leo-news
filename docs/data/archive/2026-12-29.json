@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Google 为 Gemini Carbon 与 Neon 上线密码分析护栏，禁止削弱广泛使用的加密",
-     "summary": "Google DeepMind 宣布开始为最新 Gemini 模型 Carbon 与 Neon 部署专用护栏，防止用 Gemini 破解广泛使用的密码方案、削弱密码学硬度假设，或以影响密码学的方式缩小计算复杂性类之间的差距；生成式 AI 禁用政策也将更明确禁止用模型降低广泛使用加密的安全性。防御用途仍允许，包括迁移到后量子密码、用密码库加固软件与安全审查，教科书式密码学学习也不受影响。",
-     "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
-     "source": "Reuters｜2026-12-27",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "OpenAI 发布声称证明完整 BSD 猜想的 8 篇手稿，合计 2478 页（未经独立核验）",
-     "summary": "OpenAI 于 12 月 27 日把 8 篇落款 12 月 25 日的手稿（family 387）合并进公开的 openai/math 仓库，声称对每个数域上的每个阿贝尔簇都证明了 Birch and Swinnerton-Dyer 猜想的完整公式，包括 L 函数在 s=1 处首项系数的精确值，而不只是秩相等。手稿由未公开的内部模型生成，附 11 个 Lean Comparator 命题；截至报道时无已发表的独立核验。",
-     "url": "https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/",
-     "source": "Neural Brew（据 openai/math 仓库）｜2026-12-27",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "03",
-     "title": "Google Antigravity 远程 Agent 可直接部署应用到 Cloud Run，但文档仍限 Pro/Ultra",
-     "summary": "Antigravity Apps 让远程 Agent 在对话中把全栈 Web 应用、站点或 API 发布到 Cloud Run，自动配 .cloud.run 地址、Firestore 与 Google 登录；无费用 Starter Tier 最多 10 个线上应用（与 AI Studio 共享配额）、单区域、单实例、缩容到零。宣布称所有用户可用，但 12 月 27 日读取的官方文档仍要求个人 AI Pro 或 Ultra 账号，Free",
-     "url": "https://dev.to/kartalioai/google-said-all-antigravity-users-can-deploy-apps-its-docs-say-pro-or-ultra-bfo",
-     "source": "DEV Community（核对 Google 文档）｜2026-12-26 宣布、12-27 核对",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "DeepSeek Harness 0.4.0-rc.1 发布：会话全文搜索与按任务配辅助模型",
-     "summary": "DeepSeek 开源 Agent 运行时 Harness 发布 0.4 系列首个候选版（预发布，非稳定版）：侧边栏可全文搜索会话标题、正文、思考与工具调用；标题、翻译、时间线与自动审查等辅助任务可分别指定模型；一个工作区可挂多个本地目录。项目仍自称开发者预览，明确会有破坏兼容的变更。",
-     "url": "https://www.knowflowhub.com/en/content/news/2026-12-27/deepseek-harness-040-rc1-session-search-aux-models-2026-12-27",
-     "source": "KnowFlowHub（据 GitHub 发布）｜2026-12-27（北京时间 00:14）",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "MCP 官方服务器 v2.10.0 修复 mcp-server-git 凭据泄漏，Python 3.10 升级会静默留在漏洞版",
-     "summary": "mcp-server-git 2026.12.18 及更早版本在 Git 命令失败时把原始 stderr 返回给模型，若远程 URL 在用户名、查询串或片段中携带令牌，令牌会进入模型上下文与日志；该漏洞评级 High（CVSS 4.0 8.2）。v2.10.0 发布的 2026.12.25 已对所有错误信息脱敏，但要求 Python 3.11+，Python 3.10 上 pip 升级会静默继续装漏洞版。",
-     "url": "https://skillforgedev.com/blog/mcp-server-git-token-leak",
-     "source": "SkillForge（据 GHSA-wmqp-mjqx-wrvr 与发布说明）｜2026-12-25 发布、12-27 报道",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "llama.cpp b13729 为 Vulkan 加入六种 IQ 量化内核，RTX 3090 解码提速 21%–25%",
-     "summary": "预发布构建 b13729 为 Vulkan 后端实现 IQ2_XXS、IQ2_XS、IQ2_S、IQ3_XXS、IQ3_S 与 IQ4_NL 的整数点积矩阵-向量（MMVQ）着色器。贡献者用 Qwen3.8-27B 在 RTX 3090 上测得生成速度从约 38.5–41.5 tok/s 升至约 48.0–50.4 tok/s（+21.4% 至 +24.5%），提示处理基本不变；AMD 单 token IQ2/IQ3 因 RX 6800",
-     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
-     "source": "GitHub（ggml-org/llama.cpp）｜2026-12-27",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "SK hynix 提前量产 8 层 32GB HBM4E：每引脚至少 16Gbps，能效比 HBM4 高 20% 以上",
-     "summary": "SK hynix 宣布完成第七代高带宽内存 HBM4E 开发并开始量产，首批为业界首个进入量产的 8 层产品：堆叠八颗 32Gb DRAM、容量 32GB、每引脚数据率至少 16Gbps、能效较 HBM4 提升至少 20%，采用第六代 10nm 级（1c）工艺与 12nm 基础裸片。量产较原计划（明年初）提前，目的是加速全球客户验证与按需供货。",
-     "url": "https://en.yna.co.kr/view/AEN20261227000500320",
-     "source": "Yonhap｜2026-12-27",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "清华团队预印本：37/38 步 SHA-512 首次实现实用标准 IV 碰撞，完整 80 步未受威胁",
-     "summary": "Sitong Yuan 与 Hongbo Yu 报告首个针对 37 步与 38 步 SHA-512 的实用标准初始值碰撞攻击，复杂度分别约 2^52.39 与 2^53.58 次压缩，并以具体碰撞消息对验证；39 步给出改进的理论攻击（约 2^93.01）。完整 SHA-512 为 80 步，论文未给出对完整算法的碰撞，属预印本、未经同行评审。",
-     "url": "https://eprint.iacr.org/2026/3595",
-     "source": "IACR Cryptology ePrint Archive 2026/3595｜2026-12-23 收到、12-25 获批发布",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -383,6 +279,130 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "Sand AI 开放 MAGI-2 权重：482B 音视频模型，非商业许可、需 8 张 240GB GPU",
+     "summary": "MAGI-2 总参数 482B、每 token 激活约 27B，单次前向同时生成视频与同步音频，开放权重版输出 540p/720p。权重约 965GB、组件合计约 1TB，推理需 8 张约 240GB 显存的 GPU，80GB/141GB 卡无法容纳。",
+     "url": "https://huggingface.co/sand-ai/MAGI-2",
+     "source": "Hugging Face 模型卡｜2026-12-28",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "蚂蚁 inclusionAI 发布 Duo 1.2 权重：全双工音视频世界模型，权重许可有地域限制",
+     "summary": "Duo 1.2 发布 causal base、四步蒸馏与 FP8 量化三种权重，模型可持续感知音视频输入并实时生成角色的视频与语音回应，支持打断与自然轮替。流式部署配置需 8 张 NVIDIA GPU，base 包约 154GB。",
+     "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+     "source": "Hugging Face / inclusionAI｜2026-12-28",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "腾讯混元公布 Hypa：复用编程 Agent 框架操控机器人，仿真成功率升至 64.7%",
+     "summary": "Hypa 不另造机器人智能，而是让 Claude Code、Codex 等成熟编程 Agent 框架通过 /spec、/status、/observe、/act、/finish 五个接口操控机器人。基于 Hy4 训练的 Hy4-Hypa 在双臂桌面仿真基准中平均成功率从 34.0% 升至 64.7%，token 消耗降约 66%、单任务成本从 1.28 美元降至 0.52 美元。",
+     "url": "https://tech.ifeng.com/c/8zEVbgVvwYy",
+     "source": "IT之家（凤凰网转载）｜2026-12-28",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "原力灵机开源 DM1-Flash：5B 机器人基础模型，Apache 2.0、单张 RTX 4090 可跑",
+     "summary": "DM1-Flash 约 5B 参数（Qwen3.5-4B 主干），权重与推理代码以 Apache 2.0 开源（Hugging Face：Dexmal/DM1-Flash，GitHub：dexmal/opendm），Thinking/Non-Thinking 双模式均可在单张 RTX 4090 24GB 运行。厂商自测 178 项真机任务零样本成功率 62.92%，单次成功平均 64.25 秒。",
+     "url": "https://feng.ifeng.com/c/8zE8uvQ3ybO",
+     "source": "凤凰网 / 原力灵机｜2026-12-28",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "Codex Cloud 新增 iPhone/iPad 应用实时预览：无需 Xcode，但原生安装仍需 Mac",
+     "summary": "ChatGPT Plus、Pro、Business 用户可在 Codex Cloud 中用自然语言描述 iOS 应用，在对话旁直接点按实时预览并迭代，无需配置 Xcode。预览在浏览器中运行、仅支持 SwiftUI 子集，打开链接不会安装应用。",
+     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+     "source": "9to5Mac / OpenAI Developers｜2026-12-28",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "vLLM Semantic Router 发布 MOBIUS-1 Flash：9B 开源决策模型，厂商自测 70ms",
+     "summary": "MOBIUS-1 Flash 为 9B Loop Transformer，Apache 2.0 开放权重，不生成文本，而是对文本、图像、视频、PDF 一次读取后批量回答结构化问题并附概率。厂商自测 Decision Bench 93.1%，FP8 在单张 AMD MI325X 上单问题中位延迟 70ms、64 问 222ms；INT4 版 6.4GiB，可装进 12GB 显卡。",
+     "url": "https://superobserver.ai/story/vllm-semantic-router-mobius-1-flash-9b-open-decision-model/",
+     "source": "SuperObserver / vLLM Semantic Router｜2026-12-28",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Anthropic 移除 Claude Desktop 隐藏设备检查模块 Umber Finch，称系反滥用测试",
+     "summary": "研究者拆解发现 Claude Desktop 内置加密模块 umber-finch.bin，服务器下发密钥后可执行 153 项系统查询、生成 136 字段设备报告，涵盖硬件标识、TPM、BitLocker、代理与虚拟机特征等，且无用户关闭开关。Anthropic 工程师 Addy Osmani 确认系针对账号农场与转售的有限测试、未读取对话，12 月 28 日的 20.3155.2 版已移除该模块。",
+     "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+     "source": "Gizmodo｜2026-12-28",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Ansible Galaxy 遭零日入侵后持续离线：12 月 7 日后下载的集合需核验完整性",
+     "summary": "Ansible 社区 12 月 28 日确认 Galaxy 安全事件：站点自 12 月 26 日起离线，已轮换凭证并失效全部会话，取证仍在进行。Lava Security 称攻击者 12 月 7 日以零日漏洞攻陷 Galaxy 生产基础设施，建议 12 月 7 日后下载过集合/角色的组织（含经镜像、缓存、CI 拉取）核验其完整性；目前无 CVE、也未确认是否有内容被篡改。",
+     "url": "https://tsnmedia.org/ansible-galaxy-security-incident/",
+     "source": "TSN / Ansible Community、Lava Security｜2026-12-28",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "09",
+     "title": "中国人工智能法草案提请全国人大常委会初次审议：6 章 81 条，全文尚未公布",
+     "summary": "国务院提交的人工智能法草案 12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，会期至 12 月 31 日。草案共 6 章 81 条，涵盖总体要求、促进发展、加强治理、国际合作与法律责任，包含国家协调机制、全生命周期安全风险防治与分级分类监管；全文尚未公布，无罚则与生效时间信息。",
+     "url": "https://growthengineer.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading",
+     "source": "新华社报道（Growth Engineer 整理）｜2026-12-28",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "特朗普称不签署对华 AI 芯片出口管制法案，但允许其自动生效",
+     "summary": "特朗普 12 月 27 日改口称不会签署《2026 年出口管制现代化法案》，理由是损害对华关系，但也不否决，法案将按程序自动成为法律；该法案此前参议院一致同意、众议院 331-0 通过，内容包括限制最先进 AI 芯片对华出口、芯片追踪防走私与盟友设备管制。中国外交部 12 月 28 日敦促美方不要实施。同日新加坡首次对 Megaspeed 提起刑事指控，指其共谋非法转移 576 台含英伟达芯片、价值约 1.618 亿美元的服务器。",
+     "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta",
+     "source": "CNN｜2026-12-27 声明，12-28 持续报道",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -407,20 +427,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "最重要",
-     "text": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。"
+     "title": "速览",
+     "text": "中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。"
     },
     {
      "title": "速览",
-     "text": "OpenAI 发布声称证明完整 BSD 猜想的 8 篇手稿（2478 页），尚无独立核验结论；SK hynix 提前量产 8 层 32GB HBM4E。"
+     "text": "特朗普称不签署对华 AI 芯片出口管制法案、但允许其自动生效；新加坡同日首次刑诉 Megaspeed。"
     },
     {
-     "title": "工程侧",
-     "text": "工程侧：Antigravity 可从远程 Agent 直接部署到 Cloud Run，MCP 官方 Git 服务器修复凭据泄漏，llama.cpp Vulkan 低比特解码提速约两成。"
+     "title": "速览",
+     "text": "Anthropic 移除 Claude Desktop 隐藏设备检查模块，Ansible Galaxy 零日入侵后仍离线，供应链与客户端信任成焦点。"
     }
    ],
-   "highlight": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。",
-   "date": "2026-12-28"
+   "highlight": "中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。",
+   "date": "2026-12-29"
   }
  },
  "digest": [
@@ -429,11 +449,11 @@
    "text": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。"
   },
   {
-   "title": "最重要",
-   "text": "最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。"
+   "title": "速览",
+   "text": "中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。"
   }
  ],
- "intro": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。 最重要：Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，继 Anthropic、OpenAI 后又一家前沿实验室限制 AI 攻破现行加密。",
+ "intro": "Panniantong/Agent-Reach 单日增量从昨日的 +1,913 再升至 +2,232 登顶日榜（总数 128,612），Thysrael/Horizon 单日五天连涨至 +1,853、7d +6,163（总数 22,637）——\"给 agent 装眼睛\"与\"AI 情报流水线\"继续领跑。 中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。",
  "tasks": [
   {
    "icon": "GH",
@@ -450,5 +470,5 @@
  ],
  "date": "2026-12-29",
  "issue": "090",
- "updatedAt": "00:31 更新"
+ "updatedAt": "00:59 更新"
 }
