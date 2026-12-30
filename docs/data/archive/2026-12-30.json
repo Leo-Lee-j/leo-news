@@ -1,130 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "Sand AI 开放 MAGI-2 权重：482B 音视频模型，非商业许可、需 8 张 240GB GPU",
-     "summary": "MAGI-2 总参数 482B、每 token 激活约 27B，单次前向同时生成视频与同步音频，开放权重版输出 540p/720p。权重约 965GB、组件合计约 1TB，推理需 8 张约 240GB 显存的 GPU，80GB/141GB 卡无法容纳。",
-     "url": "https://huggingface.co/sand-ai/MAGI-2",
-     "source": "Hugging Face 模型卡｜2026-12-28",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "蚂蚁 inclusionAI 发布 Duo 1.2 权重：全双工音视频世界模型，权重许可有地域限制",
-     "summary": "Duo 1.2 发布 causal base、四步蒸馏与 FP8 量化三种权重，模型可持续感知音视频输入并实时生成角色的视频与语音回应，支持打断与自然轮替。流式部署配置需 8 张 NVIDIA GPU，base 包约 154GB。",
-     "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
-     "source": "Hugging Face / inclusionAI｜2026-12-28",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "腾讯混元公布 Hypa：复用编程 Agent 框架操控机器人，仿真成功率升至 64.7%",
-     "summary": "Hypa 不另造机器人智能，而是让 Claude Code、Codex 等成熟编程 Agent 框架通过 /spec、/status、/observe、/act、/finish 五个接口操控机器人。基于 Hy4 训练的 Hy4-Hypa 在双臂桌面仿真基准中平均成功率从 34.0% 升至 64.7%，token 消耗降约 66%、单任务成本从 1.28 美元降至 0.52 美元。",
-     "url": "https://tech.ifeng.com/c/8zEVbgVvwYy",
-     "source": "IT之家（凤凰网转载）｜2026-12-28",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "原力灵机开源 DM1-Flash：5B 机器人基础模型，Apache 2.0、单张 RTX 4090 可跑",
-     "summary": "DM1-Flash 约 5B 参数（Qwen3.5-4B 主干），权重与推理代码以 Apache 2.0 开源（Hugging Face：Dexmal/DM1-Flash，GitHub：dexmal/opendm），Thinking/Non-Thinking 双模式均可在单张 RTX 4090 24GB 运行。厂商自测 178 项真机任务零样本成功率 62.92%，单次成功平均 64.25 秒。",
-     "url": "https://feng.ifeng.com/c/8zE8uvQ3ybO",
-     "source": "凤凰网 / 原力灵机｜2026-12-28",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "Codex Cloud 新增 iPhone/iPad 应用实时预览：无需 Xcode，但原生安装仍需 Mac",
-     "summary": "ChatGPT Plus、Pro、Business 用户可在 Codex Cloud 中用自然语言描述 iOS 应用，在对话旁直接点按实时预览并迭代，无需配置 Xcode。预览在浏览器中运行、仅支持 SwiftUI 子集，打开链接不会安装应用。",
-     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-     "source": "9to5Mac / OpenAI Developers｜2026-12-28",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "vLLM Semantic Router 发布 MOBIUS-1 Flash：9B 开源决策模型，厂商自测 70ms",
-     "summary": "MOBIUS-1 Flash 为 9B Loop Transformer，Apache 2.0 开放权重，不生成文本，而是对文本、图像、视频、PDF 一次读取后批量回答结构化问题并附概率。厂商自测 Decision Bench 93.1%，FP8 在单张 AMD MI325X 上单问题中位延迟 70ms、64 问 222ms；INT4 版 6.4GiB，可装进 12GB 显卡。",
-     "url": "https://superobserver.ai/story/vllm-semantic-router-mobius-1-flash-9b-open-decision-model/",
-     "source": "SuperObserver / vLLM Semantic Router｜2026-12-28",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "Anthropic 移除 Claude Desktop 隐藏设备检查模块 Umber Finch，称系反滥用测试",
-     "summary": "研究者拆解发现 Claude Desktop 内置加密模块 umber-finch.bin，服务器下发密钥后可执行 153 项系统查询、生成 136 字段设备报告，涵盖硬件标识、TPM、BitLocker、代理与虚拟机特征等，且无用户关闭开关。Anthropic 工程师 Addy Osmani 确认系针对账号农场与转售的有限测试、未读取对话，12 月 28 日的 20.3155.2 版已移除该模块。",
-     "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
-     "source": "Gizmodo｜2026-12-28",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "Ansible Galaxy 遭零日入侵后持续离线：12 月 7 日后下载的集合需核验完整性",
-     "summary": "Ansible 社区 12 月 28 日确认 Galaxy 安全事件：站点自 12 月 26 日起离线，已轮换凭证并失效全部会话，取证仍在进行。Lava Security 称攻击者 12 月 7 日以零日漏洞攻陷 Galaxy 生产基础设施，建议 12 月 7 日后下载过集合/角色的组织（含经镜像、缓存、CI 拉取）核验其完整性；目前无 CVE、也未确认是否有内容被篡改。",
-     "url": "https://tsnmedia.org/ansible-galaxy-security-incident/",
-     "source": "TSN / Ansible Community、Lava Security｜2026-12-28",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "09",
-     "title": "中国人工智能法草案提请全国人大常委会初次审议：6 章 81 条，全文尚未公布",
-     "summary": "国务院提交的人工智能法草案 12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，会期至 12 月 31 日。草案共 6 章 81 条，涵盖总体要求、促进发展、加强治理、国际合作与法律责任，包含国家协调机制、全生命周期安全风险防治与分级分类监管；全文尚未公布，无罚则与生效时间信息。",
-     "url": "https://growthengineer.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading",
-     "source": "新华社报道（Growth Engineer 整理）｜2026-12-28",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "10",
-     "title": "特朗普称不签署对华 AI 芯片出口管制法案，但允许其自动生效",
-     "summary": "特朗普 12 月 27 日改口称不会签署《2026 年出口管制现代化法案》，理由是损害对华关系，但也不否决，法案将按程序自动成为法律；该法案此前参议院一致同意、众议院 331-0 通过，内容包括限制最先进 AI 芯片对华出口、芯片追踪防走私与盟友设备管制。中国外交部 12 月 28 日敦促美方不要实施。同日新加坡首次对 Megaspeed 提起刑事指控，指其共谋非法转移 576 台含英伟达芯片、价值约 1.618 亿美元的服务器。",
-     "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta",
-     "source": "CNN｜2026-12-27 声明，12-28 持续报道",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -402,6 +278,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌披露 Gemini 代码被窃：攻击者复制 Hydrogen 与 Carbon 代码",
+     "summary": "谷歌称 12 月 24–25 日，攻击者利用涉及员工凭据的漏洞，闯入独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 某些版本的代码。谷歌称已封堵访问，无模型篡改、内鬼或客户/用户/训练数据被访问迹象，也无迹象波及未发布模型；Alphabet 已按重大网络安全事件向 SEC 提交 8-K。",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "source": "Google 官方博客｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "字节跳动发布 SeedWorld：可编程世界模型，1.0 Preview 邀测",
+     "summary": "SeedWorld 可精确控制空间布局、物体运动、相机视角与事件逻辑，支持文本、图像、视频、草图与三维几何输入，生成带原生音频的动态世界，并提供新视角生成与「子弹时间」。字节称其在五项公开世界模型基准上超过此前最佳公开结果（数据截至 12 月 15 日，厂商口径）；1.0 Preview 仅向受邀企业伙伴开放。",
+     "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+     "source": "ByteDance Seed 官方｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Grok 4.8 仅在 SpaceX、Tesla 与可信伙伴内测，无公开日期",
+     "summary": "马斯克澄清 Grok 4.8 只是「在 SpaceX、Tesla 和可信伙伴内 beta 测试」，未给公开日期、价格或 API 名称。此前他称该模型为 1.8T 循环模型，自报 Artificial Analysis 指数 56.8，并称因 v4 太容易新建了 Codebench v5，均无公开分数或独立核验。",
+     "url": "https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/",
+     "source": "Tested Intelligence（引马斯克 X 发帖）｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "OpenBMB 开源 MiniCPM-o 5.5 权重：35B 全双工音视频 Agent，Apache 2.0",
+     "summary": "MiniCPM-o 5.5 在 12 月 23 日 API 上线六天后开放权重，35B MoE、每 token 激活约 3B，能边听边看边说边调用工具。BF16 约 71.9GB，另有 GPTQ/AWQ 约 24.1GB 与 GGUF 构建，权重与代码均为 Apache 2.0，可商用。",
+     "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
+     "source": "GPUJournal（核验 OpenBMB 仓库）｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "蚂蚁开源 LLaDA3.0-Live：中英全双工语音模型，可边说边派活",
+     "summary": "LLaDA3.0-Live 支持中英双语全双工对话，Thinker 为 7.9B MoE、激活约 1.3B，可在说话时持续监听、处理打断，并把任务委派给外部 Agent。作者报告其对话动态评测 94.3 分、Full-Duplex-Bench v3 首次成功率 53.0%，为对比中开源模型第一；权重与代码已上 Hugging Face、ModelScope 与 GitHub。",
+     "url": "https://tech.ifeng.com/c/8zG3z9eNZQL",
+     "source": "凤凰网科技（智东西）｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "06",
+     "title": "OpenCode 2.7.0 发布：webfetch 并入 Code Mode，新增 opencode_api 权限",
+     "summary": "OpenCode 2.7.0 移除独立 webfetch 工具，网页抓取改走 Code Mode 的 fetch()，仍受 webfetch 权限控制；Code Mode 脚本可经 opencode:// 调用白名单 API 路由，由新权限 opencode_api 管控。Shell 命令默认 10 分钟超时，五个实验特性转为常开。",
+     "url": "https://aitamer.news/posts/opencode-2-7-0-code-mode-api-permissions-webfetch-removed/",
+     "source": "AITamer（引 OpenCode 官方 release notes）｜2026-12-29",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "UI-TARS MCP 服务器 CVSS 10.0 漏洞已被利用，npm 仍无修复版",
+     "summary": "字节 UI-TARS-desktop 的命令与文件系统 MCP 服务器在 HTTP 模式下监听所有网卡且无认证，CVE-2026-81735（CVSS 10.0）已被 VulnCheck 列入已知利用目录。修复只存在于 GitHub 源码、从未发布到 npm，仓库已于 11 月归档；截至 12 月 28 日 npm @latest 仍是漏洞版。",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+     "source": "Pluto Security｜2026-12-28",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "路透：英伟达客户转向替代芯片，谷歌 TPU 产量明年或追平英伟达",
+     "summary": "路透访谈十余名行业高管与政治策略人士称，谷歌正把自研 TPU 卖到自有数据中心之外，明年在台积电等代工厂的产量或大致追平英伟达；Meta 据称将租下谷歌与黑石合资 Crux AI 的大部分 2027 年 TPU 产能。英伟达则称需求仍超供给，预计下一财年收入增长 75%、或超 7000 亿美元。相关产能与租约说法未经涉事公司证实。",
+     "url": "https://www.globalbankingandfinance.com/nvidias-grip-ai-market-loosens-huangs-troubles-persist/",
+     "source": "Reuters（经 Global Banking & Finance 转载）｜2026-12-29",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "摩尔线程发布 MTT S6000 与「庐山工程」：全链条国产化，十万卡集群方案",
+     "summary": "摩尔线程在 MDC 2026 宣布全国产化「庐山工程」，贯穿设计、晶圆制造、封测到超节点与集群，并发布旗舰 GPU MTT S6000（原生 FP4–FP64，AI 算力为 S5000 的 3 倍，厂商口径）、256 卡超节点 C256 与 240 EFLOPS 的夸娥十万卡集群方案，称开发者规模突破 100 万。",
+     "url": "https://cj.sina.com.cn/articles/view/1227999877/4931ca8500101xyut",
+     "source": "新浪财经｜2026-12-29",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -427,19 +417,19 @@
    "digest": [
     {
      "title": "速览",
-     "text": "中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。"
+     "text": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。"
     },
     {
      "title": "速览",
-     "text": "特朗普称不签署对华 AI 芯片出口管制法案、但允许其自动生效；新加坡同日首次刑诉 Megaspeed。"
+     "text": "字节 SeedWorld、OpenBMB MiniCPM-o 5.5 与蚂蚁 LLaDA3.0-Live 同日发布，全双工与可编程世界模型扎堆。"
     },
     {
      "title": "速览",
-     "text": "Anthropic 移除 Claude Desktop 隐藏设备检查模块，Ansible Galaxy 零日入侵后仍离线，供应链与客户端信任成焦点。"
+     "text": "路透称谷歌 TPU 产量明年或追平英伟达，摩尔线程发布 MTT S6000，国产与自研芯片双线加速。"
     }
    ],
-   "highlight": "中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。",
-   "date": "2026-12-29"
+   "highlight": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。",
+   "date": "2026-12-30"
   }
  },
  "digest": [
@@ -449,10 +439,10 @@
   },
   {
    "title": "速览",
-   "text": "中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。"
+   "text": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。"
   }
  ],
- "intro": "BitterSecurity/Decepticon 单日增量从昨日的 +1,546 跳到 +2,508 登顶日榜（总数 30,385，7d +7,201），0x0funky/agent-sprite-forge 单日再升至 +2,086（总数 13,003，7d +5,225），thisnick/agent-wechat 单日从 +841 跳到 +1,877（总数 5,121）——红队 agent、游戏资产技能、微信 API 三条线同日加速。 中国人工智能法草案（6 章 81 条）提请全国人大常委会初次审议，全文尚未公布，这是今天最重要的一条。",
+ "intro": "BitterSecurity/Decepticon 单日增量从昨日的 +1,546 跳到 +2,508 登顶日榜（总数 30,385，7d +7,201），0x0funky/agent-sprite-forge 单日再升至 +2,086（总数 13,003，7d +5,225），thisnick/agent-wechat 单日从 +841 跳到 +1,877（总数 5,121）——红队 agent、游戏资产技能、微信 API 三条线同日加速。 谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。",
  "tasks": [
   {
    "icon": "GH",
@@ -469,5 +459,5 @@
  ],
  "date": "2026-12-30",
  "issue": "091",
- "updatedAt": "00:32 更新"
+ "updatedAt": "00:59 更新"
 }
