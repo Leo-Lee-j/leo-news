@@ -1,0 +1,454 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "谷歌披露 Gemini 代码被窃：攻击者复制 Hydrogen 与 Carbon 代码",
+     "summary": "谷歌称 12 月 24–25 日，攻击者利用涉及员工凭据的漏洞，闯入独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 某些版本的代码。谷歌称已封堵访问，无模型篡改、内鬼或客户/用户/训练数据被访问迹象，也无迹象波及未发布模型；Alphabet 已按重大网络安全事件向 SEC 提交 8-K。",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "source": "Google 官方博客｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "字节跳动发布 SeedWorld：可编程世界模型，1.0 Preview 邀测",
+     "summary": "SeedWorld 可精确控制空间布局、物体运动、相机视角与事件逻辑，支持文本、图像、视频、草图与三维几何输入，生成带原生音频的动态世界，并提供新视角生成与「子弹时间」。字节称其在五项公开世界模型基准上超过此前最佳公开结果（数据截至 12 月 15 日，厂商口径）；1.0 Preview 仅向受邀企业伙伴开放。",
+     "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+     "source": "ByteDance Seed 官方｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Grok 4.8 仅在 SpaceX、Tesla 与可信伙伴内测，无公开日期",
+     "summary": "马斯克澄清 Grok 4.8 只是「在 SpaceX、Tesla 和可信伙伴内 beta 测试」，未给公开日期、价格或 API 名称。此前他称该模型为 1.8T 循环模型，自报 Artificial Analysis 指数 56.8，并称因 v4 太容易新建了 Codebench v5，均无公开分数或独立核验。",
+     "url": "https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/",
+     "source": "Tested Intelligence（引马斯克 X 发帖）｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "OpenBMB 开源 MiniCPM-o 5.5 权重：35B 全双工音视频 Agent，Apache 2.0",
+     "summary": "MiniCPM-o 5.5 在 12 月 23 日 API 上线六天后开放权重，35B MoE、每 token 激活约 3B，能边听边看边说边调用工具。BF16 约 71.9GB，另有 GPTQ/AWQ 约 24.1GB 与 GGUF 构建，权重与代码均为 Apache 2.0，可商用。",
+     "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
+     "source": "GPUJournal（核验 OpenBMB 仓库）｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "蚂蚁开源 LLaDA3.0-Live：中英全双工语音模型，可边说边派活",
+     "summary": "LLaDA3.0-Live 支持中英双语全双工对话，Thinker 为 7.9B MoE、激活约 1.3B，可在说话时持续监听、处理打断，并把任务委派给外部 Agent。作者报告其对话动态评测 94.3 分、Full-Duplex-Bench v3 首次成功率 53.0%，为对比中开源模型第一；权重与代码已上 Hugging Face、ModelScope 与 GitHub。",
+     "url": "https://tech.ifeng.com/c/8zG3z9eNZQL",
+     "source": "凤凰网科技（智东西）｜2026-12-29",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "06",
+     "title": "OpenCode 2.7.0 发布：webfetch 并入 Code Mode，新增 opencode_api 权限",
+     "summary": "OpenCode 2.7.0 移除独立 webfetch 工具，网页抓取改走 Code Mode 的 fetch()，仍受 webfetch 权限控制；Code Mode 脚本可经 opencode:// 调用白名单 API 路由，由新权限 opencode_api 管控。Shell 命令默认 10 分钟超时，五个实验特性转为常开。",
+     "url": "https://aitamer.news/posts/opencode-2-7-0-code-mode-api-permissions-webfetch-removed/",
+     "source": "AITamer（引 OpenCode 官方 release notes）｜2026-12-29",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "UI-TARS MCP 服务器 CVSS 10.0 漏洞已被利用，npm 仍无修复版",
+     "summary": "字节 UI-TARS-desktop 的命令与文件系统 MCP 服务器在 HTTP 模式下监听所有网卡且无认证，CVE-2026-81735（CVSS 10.0）已被 VulnCheck 列入已知利用目录。修复只存在于 GitHub 源码、从未发布到 npm，仓库已于 11 月归档；截至 12 月 28 日 npm @latest 仍是漏洞版。",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+     "source": "Pluto Security｜2026-12-28",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "路透：英伟达客户转向替代芯片，谷歌 TPU 产量明年或追平英伟达",
+     "summary": "路透访谈十余名行业高管与政治策略人士称，谷歌正把自研 TPU 卖到自有数据中心之外，明年在台积电等代工厂的产量或大致追平英伟达；Meta 据称将租下谷歌与黑石合资 Crux AI 的大部分 2027 年 TPU 产能。英伟达则称需求仍超供给，预计下一财年收入增长 75%、或超 7000 亿美元。相关产能与租约说法未经涉事公司证实。",
+     "url": "https://www.globalbankingandfinance.com/nvidias-grip-ai-market-loosens-huangs-troubles-persist/",
+     "source": "Reuters（经 Global Banking & Finance 转载）｜2026-12-29",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "摩尔线程发布 MTT S6000 与「庐山工程」：全链条国产化，十万卡集群方案",
+     "summary": "摩尔线程在 MDC 2026 宣布全国产化「庐山工程」，贯穿设计、晶圆制造、封测到超节点与集群，并发布旗舰 GPU MTT S6000（原生 FP4–FP64，AI 算力为 S5000 的 3 倍，厂商口径）、256 卡超节点 C256 与 240 EFLOPS 的夸娥十万卡集群方案，称开发者规模突破 100 万。",
+     "url": "https://cj.sina.com.cn/articles/view/1227999877/4931ca8500101xyut",
+     "source": "新浪财经｜2026-12-29",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "cursor/plugins",
+     "summary": "解决了\"agent 插件各家格式不一、无法分发\"的问题；首次入视野即单日 +2,574 登顶日榜、总数 32,645，官方规范加官方插件同仓；适合做 agent 工具的人精读其 plugin.json 规范与 create-plugin 校验逻辑，Cursor 用户可直接挑插件实测。",
+     "url": "https://github.com/cursor/plugins",
+     "tags": [
+      "值得关注"
+     ],
+     "featured": true
+    },
+    {
+     "rank": "02",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "一套 agent 技能，把一句话需求变成 2D 游戏美术资产，甚至能在浏览器里直接玩的完整游戏。 生成角色、动作、地图等精灵资产；技能化流程可被 coding agent 调用；已扩展到整款浏览器游戏的生成。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "面向红队的自主渗透 agent，把侦察到利用的攻击链交给 agent 编排执行。 自主规划与执行红队任务；Python 实现、Apache 2.0；最近仍在高频更新。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "mattpocock/skills",
+     "summary": "来自作者本人 .agents 目录的\"给真实工程师用的\"小而可组合的 agent 技能集。 技能粒度小、不接管整个流程；适配任意模型与主流 coding agent；MIT 协议。",
+     "url": "https://github.com/mattpocock/skills",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "physicsdolphin/nv-uefi-unlocker",
+     "summary": "Rust 写的 UEFI 预驱动工具，在驱动加载前解除 GeForce 显卡的 Tensor 计算性能限制。 README 已核实：覆盖 GTX 16 与 RTX 20/30/40 系列，支持 Windows / Linux / Hackintosh 等 EFI 可启动系统；从 U 盘启动、解锁后自动进系统；GPL-2.0。",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "pbakaus/impeccable",
+     "summary": "给 coding agent 的设计词汇表，用 polish、bolder、critique、audit 等指令词 steer 界面质量，拦截 AI 味设计。 把设计评审语言技能化；Rust 实现、Apache 2.0；与 ui-ux-pro-max-skill 同属\"设计智能\"赛道。",
+     "url": "https://github.com/pbakaus/impeccable",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "thisnick/agent-wechat",
+     "summary": "原为微信 agent API 项目，今天的头条是它已暂停：作者移除了发布版下载，Issue 与 PR 一并暂停。 README 已核实暂停公告：作者称没有更多可分享的信息，并提醒仍在使用者注意，12 月 27 日有用户反馈账号受到限制。",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "Thysrael/Horizon",
+     "summary": "个人 AI 新闻雷达：自建信息源抓取、AI 筛选打分，生成中英双语简报。 多源抓取与去噪；AI 评分筛选；双语简报输出，MIT 协议。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "Panniantong/Agent-Reach",
+     "summary": "给 agent 装\"眼睛\"：一个 CLI 读取与搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台内容。 多平台真实内容读取而非只搜标题；零 API 费用定位；MIT 协议。",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "OpenBMB/VoxCPM",
+     "summary": "无分词器的多语言 TTS 模型 VoxCPM2，支持创意音色设计与高保真声音克隆。 README 已核实：多语言语音生成、音色设计、声音克隆三合一；Apache 2.0，模型在 Hugging Face 与 ModelScope 均有发布，附技术报告与在线 Demo。",
+     "url": "https://github.com/OpenBMB/VoxCPM",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "给 agent 的 UI/UX 设计智能技能，周增连续两日居首（昨日 +8,920）。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "stars": "176.6k",
+     "trend": "+8,594",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "红队自主 agent，周增冲到第二；仅限授权测试场景。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "32.1k",
+     "trend": "+8,483",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Thysrael/Horizon",
+     "summary": "AI 新闻雷达周增继续扩大，今天仍在更新。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "stars": "24.6k",
+     "trend": "+8,288",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Panniantong/Agent-Reach",
+     "summary": "agent 多平台内容读取，周增与总数同步走高。",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "stars": "131.2k",
+     "trend": "+8,092",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "把任意网站逆向成类型化 API 客户端，周增较昨日 +8,120 回落但仍居前列。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "16.1k",
+     "trend": "+7,506",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "游戏资产技能单日与周增双高，连续多日加速。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "stars": "14.8k",
+     "trend": "+7,338",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "Leonxlnx/cinetic",
+     "summary": "用代码加 coding agent 做电影级发布片与动效设计，周增较昨日 +5,743 继续回落。",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars": "16.4k",
+     "trend": "+5,078",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "NVIDIA/NOCA",
+     "summary": "NVIDIA 电脑操作 agent，周增较昨日 +7,007 明显回落，热度峰值已过。",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "stars": "15.0k",
+     "trend": "+4,788",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "opendatalab/MinerU",
+     "summary": "文档解析老项目周增继续扩大，昨天仍在更新。",
+     "url": "https://github.com/opendatalab/MinerU",
+     "stars": "89.7k",
+     "trend": "+3,770",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "sergebulaev/linkedin-skills",
+     "summary": "12 个 LinkedIn 内容技能，周增较昨日 +2,594 小幅扩大。",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "stars": "9.6k",
+     "trend": "+2,790",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anomalyco/blood",
+     "summary": "一门主打极速的新编程语言，定位\"用它构建一切\"。 C 实现、MIT 协议；生态在快速扩张，姊妹项目 bloodshot 已用它写成完整的代码优先电影工作室。",
+     "url": "https://github.com/anomalyco/blood",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "anomalyco/bloodshot",
+     "summary": "用 Blood 语言写的\"代码优先\"电影工作室：写代码做电影，替代在五个应用之间来回点击。 README 已核实（master 分支）：3D 建模、路径追踪、模拟、2D 动效、合成、剪辑、混音合一；每部电影编译成约 5 MB 原生二进制，逐帧确定性渲染，可拆到多机并行；当前 0.1.0 早期版、无向后兼容承诺。",
+     "url": "https://github.com/anomalyco/bloodshot",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "fursonek/smooth",
+     "summary": "Rust 写的 Windows 11 任务栏、主面板、开始菜单与窗口切换器替代品。 原生 Rust 实现、GPL-3.0；把系统外壳组件整体重做，追求流畅与可定制。",
+     "url": "https://github.com/fursonek/smooth",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "mxhm11cr/WSM",
+     "summary": "\"Windows Subsystem for macOS\"：像 WSL 之于 Linux 那样，在 Windows 桌面上以独立窗口运行 Mac 应用。 README 已核实：处理 macOS 安装、启动与后台服务；Mac 应用可从开始菜单启动、与 Windows 任务栏集成，共享剪贴板并可访问 Windows 驱动器；宣称 macOS Tahoe 下日常使用基本稳定，Apache 2.0。",
+     "url": "https://github.com/mxhm11cr/WSM",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "ACE-Music/ACE-Music-V1-Flash",
+     "summary": "本地文本生成整首歌曲的开源音乐模型，宣称生成速度快于播放速度。 2B 循环语言模型加 DiT 与音频解码器；支持 MLX、PyTorch/vLLM 与 C++ 多种推理路径；Apache 2.0，附论文与在线 Space。",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。"
+    },
+    {
+     "title": "skills 赛道继续扩",
+     "text": "skills 赛道继续扩容：mattpocock/skills 单日从昨日的 +1,134 升至 +1,689（总数 362,372），pbakaus/impeccable 单日从 +561 跳到 +1,065（总数 133,995）；周榜前四被 nextlevelbuilder/ui-ux-pro-max-skill（7d +8,594）、Decepticon、Thysrael/Horizon（+8,288）、Panniantong/Agent-Reach（+8,092）占据。"
+    },
+    {
+     "title": "重要变化",
+     "text": "重要变化：thisnick/agent-wechat 已宣布暂停开发并移除发布版下载，README 称 12 月 27 日有用户反馈账号受限——昨日还在加速的微信 agent 通道今天应降温看待；新项目里 anomalyco/blood 单日净增约 +5,515 至 28,833，其姊妹项目 anomalyco/bloodshot（总数 7,720）首次进入详细介绍。"
+    }
+   ],
+   "highlight": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。",
+   "date": "2026-12-31"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "速览",
+     "text": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。"
+    },
+    {
+     "title": "速览",
+     "text": "字节 SeedWorld、OpenBMB MiniCPM-o 5.5 与蚂蚁 LLaDA3.0-Live 同日发布，全双工与可编程世界模型扎堆。"
+    },
+    {
+     "title": "速览",
+     "text": "路透称谷歌 TPU 产量明年或追平英伟达，摩尔线程发布 MTT S6000，国产与自研芯片双线加速。"
+    }
+   ],
+   "highlight": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。",
+   "date": "2026-12-30"
+  }
+ },
+ "digest": [
+  {
+   "title": "速览",
+   "text": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。"
+  },
+  {
+   "title": "速览",
+   "text": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。"
+  }
+ ],
+ "intro": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。 谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2026-12-31",
+ "issue": "092",
+ "updatedAt": "00:31 更新"
+}
