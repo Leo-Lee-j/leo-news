@@ -1,120 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "谷歌披露 Gemini 代码被窃：攻击者复制 Hydrogen 与 Carbon 代码",
-     "summary": "谷歌称 12 月 24–25 日，攻击者利用涉及员工凭据的漏洞，闯入独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 某些版本的代码。谷歌称已封堵访问，无模型篡改、内鬼或客户/用户/训练数据被访问迹象，也无迹象波及未发布模型；Alphabet 已按重大网络安全事件向 SEC 提交 8-K。",
-     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-     "source": "Google 官方博客｜2026-12-29",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "字节跳动发布 SeedWorld：可编程世界模型，1.0 Preview 邀测",
-     "summary": "SeedWorld 可精确控制空间布局、物体运动、相机视角与事件逻辑，支持文本、图像、视频、草图与三维几何输入，生成带原生音频的动态世界，并提供新视角生成与「子弹时间」。字节称其在五项公开世界模型基准上超过此前最佳公开结果（数据截至 12 月 15 日，厂商口径）；1.0 Preview 仅向受邀企业伙伴开放。",
-     "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
-     "source": "ByteDance Seed 官方｜2026-12-29",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Grok 4.8 仅在 SpaceX、Tesla 与可信伙伴内测，无公开日期",
-     "summary": "马斯克澄清 Grok 4.8 只是「在 SpaceX、Tesla 和可信伙伴内 beta 测试」，未给公开日期、价格或 API 名称。此前他称该模型为 1.8T 循环模型，自报 Artificial Analysis 指数 56.8，并称因 v4 太容易新建了 Codebench v5，均无公开分数或独立核验。",
-     "url": "https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/",
-     "source": "Tested Intelligence（引马斯克 X 发帖）｜2026-12-29",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "OpenBMB 开源 MiniCPM-o 5.5 权重：35B 全双工音视频 Agent，Apache 2.0",
-     "summary": "MiniCPM-o 5.5 在 12 月 23 日 API 上线六天后开放权重，35B MoE、每 token 激活约 3B，能边听边看边说边调用工具。BF16 约 71.9GB，另有 GPTQ/AWQ 约 24.1GB 与 GGUF 构建，权重与代码均为 Apache 2.0，可商用。",
-     "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
-     "source": "GPUJournal（核验 OpenBMB 仓库）｜2026-12-29",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "05",
-     "title": "蚂蚁开源 LLaDA3.0-Live：中英全双工语音模型，可边说边派活",
-     "summary": "LLaDA3.0-Live 支持中英双语全双工对话，Thinker 为 7.9B MoE、激活约 1.3B，可在说话时持续监听、处理打断，并把任务委派给外部 Agent。作者报告其对话动态评测 94.3 分、Full-Duplex-Bench v3 首次成功率 53.0%，为对比中开源模型第一；权重与代码已上 Hugging Face、ModelScope 与 GitHub。",
-     "url": "https://tech.ifeng.com/c/8zG3z9eNZQL",
-     "source": "凤凰网科技（智东西）｜2026-12-29",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "06",
-     "title": "OpenCode 2.7.0 发布：webfetch 并入 Code Mode，新增 opencode_api 权限",
-     "summary": "OpenCode 2.7.0 移除独立 webfetch 工具，网页抓取改走 Code Mode 的 fetch()，仍受 webfetch 权限控制；Code Mode 脚本可经 opencode:// 调用白名单 API 路由，由新权限 opencode_api 管控。Shell 命令默认 10 分钟超时，五个实验特性转为常开。",
-     "url": "https://aitamer.news/posts/opencode-2-7-0-code-mode-api-permissions-webfetch-removed/",
-     "source": "AITamer（引 OpenCode 官方 release notes）｜2026-12-29",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "07",
-     "title": "UI-TARS MCP 服务器 CVSS 10.0 漏洞已被利用，npm 仍无修复版",
-     "summary": "字节 UI-TARS-desktop 的命令与文件系统 MCP 服务器在 HTTP 模式下监听所有网卡且无认证，CVE-2026-81735（CVSS 10.0）已被 VulnCheck 列入已知利用目录。修复只存在于 GitHub 源码、从未发布到 npm，仓库已于 11 月归档；截至 12 月 28 日 npm @latest 仍是漏洞版。",
-     "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
-     "source": "Pluto Security｜2026-12-28",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "08",
-     "title": "路透：英伟达客户转向替代芯片，谷歌 TPU 产量明年或追平英伟达",
-     "summary": "路透访谈十余名行业高管与政治策略人士称，谷歌正把自研 TPU 卖到自有数据中心之外，明年在台积电等代工厂的产量或大致追平英伟达；Meta 据称将租下谷歌与黑石合资 Crux AI 的大部分 2027 年 TPU 产能。英伟达则称需求仍超供给，预计下一财年收入增长 75%、或超 7000 亿美元。相关产能与租约说法未经涉事公司证实。",
-     "url": "https://www.globalbankingandfinance.com/nvidias-grip-ai-market-loosens-huangs-troubles-persist/",
-     "source": "Reuters（经 Global Banking & Finance 转载）｜2026-12-29",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "09",
-     "title": "摩尔线程发布 MTT S6000 与「庐山工程」：全链条国产化，十万卡集群方案",
-     "summary": "摩尔线程在 MDC 2026 宣布全国产化「庐山工程」，贯穿设计、晶圆制造、封测到超节点与集群，并发布旗舰 GPU MTT S6000（原生 FP4–FP64，AI 算力为 S5000 的 3 倍，厂商口径）、256 卡超节点 C256 与 240 EFLOPS 的夸娥十万卡集群方案，称开发者规模突破 100 万。",
-     "url": "https://cj.sina.com.cn/articles/view/1227999877/4931ca8500101xyut",
-     "source": "新浪财经｜2026-12-29",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -383,6 +269,110 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "纽约时报：SpaceX 工程师秘密用 Anthropic 模型蒸馏训练 Grok，投诉后项目被叫停",
+     "summary": "报道称 SpaceX 工程师用蒸馏（以一个模型的回答训练另一个模型）方式秘密使用 Anthropic 模型训练 Grok，该做法为 Anthropic 等多数公司服务条款所禁止。Anthropic 高层投诉后，SpaceX 与 Tesla 员工的访问权限上月被立即禁用，涉及数百名员工的 Grok 训练项目被关停；今年 1 月一次封堵后，仍有工程师改用个人账号和 Blackbox AI 等第三方服务。Anthropic 与 SpaceX ",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+     "source": "Reuters（转述《纽约时报》）｜2026-12-30",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "路透：Anthropic 挫败与谷歌 Gemini 代码被窃手法相似的入侵尝试",
+     "summary": "知情人士称，Anthropic 检测并挫败了与谷歌本周披露事件相似的入侵尝试，没有迹象表明有任何资料被盗，源代码、客户与员工数据、模型及权重均未受影响。谷歌此前披露攻击者在 12 月 24–25 日窃取了 Gemini 4 Hydrogen 与 Carbon 的软件代码，并称已知有针对其他 AI 公司的类似尝试；路透无法确认两起事件是否为同一攻击者。Mistral 两天前也披露了影响其测试环境的安全事件。",
+     "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+     "source": "Reuters｜2026-12-30",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "阿里发布 Qwen-Image-3.5：生成与编辑合一，宣称 100+ 轮迭代编辑保持像素一致",
+     "summary": "Qwen-Image-3.5（模型 ID `qwen-image-3.5`）已在阿里云 Model Studio 六个区域与 QwenCloud 上线 API，文生图、图生图与多轮编辑合一，单次最多 10 张参考图，支持区域选择、蒙版与画笔标注，四通道 RGBA 输出可直接生成透明背景图，并支持数十种语言的文字渲染。国际版定价为输入 $0.008/张、1K 输出 $0.012/张、2K 输出 $0.024/张；未发布权重，属托管 API",
+     "url": "https://docs.qwencloud.com/changelog/models",
+     "source": "QwenCloud 官方更新日志｜2026-12-30",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview：124B 视觉语言模型自带 Self-Spec 解码，MIT 协议",
+     "summary": "该模型基于 Ling-3.2-Air，总参数 124B、激活 5.5B，原生上下文 262K，权重约 233GiB 以 MIT 协议开放下载。核心卖点是自推测解码：用块扩散并行起草一整块 token，再用一次自回归前向验证，无需单独的草稿模型；厂商自测通用任务端到端加速 3.27 倍、视觉语言任务 2.58 倍。官方部署路径需 4 张支持 BF16 与 FlashAttention-3 的 GPU 加专用 SGLang 分支，且预设为单",
+     "url": "https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30",
+     "source": "GPUJournal（核对 inclusionAI 的 Hugging Face 仓库）｜2026-12-30",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "小米发布 Xiaomi-Robotics-2：未见环境完成 200+ 开放任务，两台机器人连续作业 20 小时",
+     "summary": "小米称该通用机器人基座模型在训练未见过的环境中、仅凭自然语言指令、用同一套权重完成了 200 多个开放任务（柔性物体操作、铰链开合、工具使用等），RoboCasa365 基准平均任务成功率 69.2%，列 Non-agentic 组第一。在小米汽车超级工厂，两台机器人连续 20 小时自主折叠 3294 个料箱；家庭场景完成超过 25 分钟的衣物送洗与收纳全流程。小米计划开源该模型并提供 API，但未给出日期。",
+     "url": "https://www.ithome.com/1/049/685.htm",
+     "source": "IT之家（小米官方发布）｜2026-12-30",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "06",
+     "title": "Qwen Code 0.35.0 发布：实验性 Swarm 多会话编排与回合中途 Send now",
+     "summary": "Qwen Code v0.35.0 于 12 月 30 日 05:02 UTC 在 GitHub 发布，含 60 项功能、40 个修复与 8 项性能改进，无已知破坏性变更。头条是守护进程优先的多会话 Swarm 编排与 Web Shell 实时面板，由默认关闭的 `experimental.swarm` 开关控制、开启无需重启守护进程；Managed Agent 会话新增 Send now / Send all now，可打断正在生成的",
+     "url": "https://azmuth.tech/posts/qwen-code-v0-35-0-swarm-panel-skill-rollback-december-2026",
+     "source": "Azmuth Tech（基于 GitHub 官方发布说明）｜2026-12-30",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "glibc 26 年老漏洞 CVE-2026-136270 完整细节公开：本地用户可免密提权至 root，补丁 12 月 8 日已出",
+     "summary": "漏洞源于 glibc 自 2000 年起未将 `OUTPUT_CHARSET` 列入 setuid 程序启动时清除的环境变量名单，叠加 UTF-7 编码与 2020 年两处解析改动，本地普通用户可经 `su` 等 setuid 程序在输入密码前获得 root，CVSS 7.8，影响 glibc 2.2–2.44。修复已于 12 月 8 日随上游提交与各发行版更新发布，截至 12 月 29 日未见在野利用报告，也未列入 CISA 已知利用",
+     "url": "https://linuxupdates.org/article/glibc-flaw-gives-local-users-root-cve-2026-136270",
+     "source": "Linux Updates（研究方 Wakefield 12 月 29 日公开完整 write-up）｜2026-12-30 报道",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "据报道 Oracle 向 Broadcom 借款最高 157 亿美元购买 OpenAI 的 Jalapeño 芯片再回租",
+     "summary": "据知情人士，Broadcom 同意向 Oracle 提供最高 157 亿美元贷款，用于购买 OpenAI 与 Broadcom 共同设计的推理芯片 Jalapeño，Oracle 可拥有芯片并回租给 OpenAI，采购总额可能超过贷款额；这被描述为 OpenAI 首个此类融资安排。Oracle 此前已在文件中披露一笔最高 157 亿美元的供应商贷款但未指明对方，路透称无法立即核实该报道，Oracle 拒绝置评。",
+     "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+     "source": "CNA / Reuters（转述 The Information 12 月 29 日报道）｜2026-12-30",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -407,20 +397,20 @@
   "tech-news": {
    "digest": [
     {
-     "title": "速览",
-     "text": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。"
+     "title": "最重要",
+     "text": "最重要：纽约时报称 SpaceX 工程师曾秘密用 Anthropic 模型蒸馏训练 Grok，Anthropic 投诉后相关项目被叫停（路透转述，双方未回应）。"
     },
     {
      "title": "速览",
-     "text": "字节 SeedWorld、OpenBMB MiniCPM-o 5.5 与蚂蚁 LLaDA3.0-Live 同日发布，全双工与可编程世界模型扎堆。"
+     "text": "Anthropic 同期挫败了与谷歌 Gemini 代码被窃手法相似的入侵尝试，称无证据显示有资料被盗。"
     },
     {
      "title": "速览",
-     "text": "路透称谷歌 TPU 产量明年或追平英伟达，摩尔线程发布 MTT S6000，国产与自研芯片双线加速。"
+     "text": "阿里 Qwen-Image-3.5、蚂蚁 LLaDA3.0-Air-Preview、小米 Xiaomi-Robotics-2 同日发布，Qwen Code 0.35.0 加入实验性 Swarm 多 Agent 编排。"
     }
    ],
-   "highlight": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。",
-   "date": "2026-12-30"
+   "highlight": "最重要：纽约时报称 SpaceX 工程师曾秘密用 Anthropic 模型蒸馏训练 Grok，Anthropic 投诉后相关项目被叫停（路透转述，双方未回应）。",
+   "date": "2026-12-31"
   }
  },
  "digest": [
@@ -429,11 +419,11 @@
    "text": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。"
   },
   {
-   "title": "速览",
-   "text": "谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。"
+   "title": "最重要",
+   "text": "最重要：纽约时报称 SpaceX 工程师曾秘密用 Anthropic 模型蒸馏训练 Grok，Anthropic 投诉后相关项目被叫停（路透转述，双方未回应）。"
   }
  ],
- "intro": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。 谷歌披露 Gemini 4 Hydrogen 与 Carbon 代码在圣诞期间被窃，为今日最重要事件，是否含权重未说明。",
+ "intro": "cursor/plugins 首次进入本报告即以单日 +2,574 登顶日榜（总数 32,645），0x0funky/agent-sprite-forge 单日再升至 +2,326、7d +7,338（总数 14,756），BitterSecurity/Decepticon 单日 +2,052、7d +8,483（总数 32,081）——官方插件生态、游戏资产技能与红队 agent 领跑年末榜单。 最重要：纽约时报称 SpaceX 工程师曾秘密用 Anthropic 模型蒸馏训练 Grok，Anthropic 投诉后相关项目被叫停（路透转述，双方未回应）。",
  "tasks": [
   {
    "icon": "GH",
@@ -450,5 +440,5 @@
  ],
  "date": "2026-12-31",
  "issue": "092",
- "updatedAt": "00:31 更新"
+ "updatedAt": "00:59 更新"
 }
