@@ -1,0 +1,444 @@
+{
+ "sections": [
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "ChatGPT 桌面端关闭分析后仍上传本地代码，OpenAI 确认 Bug 并删除误收数据",
+     "summary": "安全公司 Mooth 在隔离虚拟机中实测 ChatGPT macOS 版 26.1218.102019：账号训练与本地 analytics 均关闭时，每回合仍向 OpenAI 分析端点发送 `codex_turn_diff_event`，含未提交改动与未被 .gitignore 排除的新文件，每回合上限约 1 MiB、256 个文件，合成密钥未脱敏。OpenAI 的 Tibo Sottiaux 确认这是 6 月引入的 Bug，Git d",
+     "url": "https://maccus.fr/en/chatgpt-desktop-local-code/",
+     "source": "Mooth 研究报告与 OpenAI 回应（多家媒体转引）｜2026-12-31",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "阿里发布 Qwen-Audio-4：全双工 Live、153 语言 ASR 与 138 语言 TTS",
+     "summary": "Qwen-Audio-4 家族含三款托管 API 模型：Live 为原生全双工实时语音，前台对话与后台推理/工具调用并行，任务可中途增删；ASR 支持 153 种语言与实时说话人分离；TTS 支持 138 种语言，音色与说话风格可独立控制。国际站定价：Live 活跃 $0.00065/秒、待机半价，ASR $0.00003/秒，TTS $0.2/万字符；无开放权重，部分后训练在平头哥真武 810 芯片上完成。",
+     "url": "https://aicoder.com/news/news-20261231-alibaba-qwen-audio-4-live-asr-tts-153-languages",
+     "source": "AICoder（引 Qwen 官方账号与 Qwen Cloud）｜2026-12-31",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Gemini Flash 介绍价今日结束：3.6/3.7/3.8 Flash API 价格翻倍",
+     "summary": "Gemini 3.8、3.7、3.6 Flash 的介绍价于 2026 年 12 月 31 日到期，今日起标准档从 $0.75/$3.75（输入/输出，每百万 tokens）涨至 $1.50/$7.50，缓存输入、Batch/Flex、Priority 与缓存存储同步翻倍，3.8 Flash TTS 亦然；免费档不变。这与新年无关，是发布时即写明的预定调价，涨后与 Gemini Helium、Gemini 4 Hydrogen 同价。",
+     "url": "https://www.whatdoesaicost.com/guides/gemini-3-8-flash-price-increase/",
+     "source": "Google 定价页（多家价格站 12 月 31 日核读）｜2027-01-01 生效",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Anthropic 因 Claude Desktop 隐藏设备检查遭集体诉讼",
+     "summary": "两名用户 12 月 30 日在加州北区联邦法院提起拟议集体诉讼 Boswell v. Anthropic（3:26-cv-17205），56 页诉状提出 11 项诉求，指控 Claude Desktop 未经告知通过 Umber Finch 模块检查用户电脑。Anthropic 称该测试于 12 月 15–27 日覆盖不到 10% 的个人账号、属反欺诈测试、已关闭并删除数据；目前无集体认证、无法院认定，Anthropic 尚未公开回应诉",
+     "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+     "source": "Notebookcheck（引诉状与律所公告）｜2026-12-31",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "05",
+     "title": "llama.cpp 1.3.0 发布：磁盘 MoE 缓存、持久化 prompt 缓存与大批新模型支持",
+     "summary": "llama.cpp 1.3.0 新增 Microsoft Aion Instruct、Quark、Mistral NemoChonk Nano/Flash、GLM-5.4（文本）、MiniCPM-o 5.5、Muse Glimmer 1.5、Granite Docling V2 等模型支持；MoE 缓存增加磁盘宿主层与自动拟合（`--moe-cache-fit`），llama-server 新增持久化磁盘 prompt 缓存（文件权限 ",
+     "url": "https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache",
+     "source": "ByteOrbital（引 GitHub 发布说明）｜2026-12-31",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "Qwen Code 0.35.1 发布：SDK 默认先问权限，自动模式只读操作不再逐个弹窗",
+     "summary": "阿里开源编程 Agent Qwen Code 在 0.35.0 次日发布 0.35.1：TypeScript/Python SDK 流式会话默认改为先请求审批（显式配置优先）；自动模式对读文件、搜索、列目录与可识别的只读命令直接放行，不再逐个弹窗或调用分类模型；本地守护进程可定时将加密备份存至阿里云 OSS；新增跨工作区派活与工作流运行前预览。官方称无已知破坏性变更。",
+     "url": "https://kuai123.top/news/qwen-code-0351-20261231",
+     "source": "kuai123（引 Qwen Code 官方 GitHub 发布说明）｜2026-12-31",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "07",
+     "title": "FCC 批准 Starcloud 最多 8.8 万颗轨道数据中心卫星",
+     "summary": "美国 FCC 批准英伟达支持的 Starcloud 部署最多 8.8 万颗低轨卫星作为分布式 AI 数据中心，这是继 11 月 SpaceX Starmind（最多 100 万个计算模块）后第二张同类牌照。里程碑为 2033 年 12 月 30 日前首星运行、2040 年底完成全星座；公司称大规模星座算力超 20 GW，Starcloud-2 演示星计划 2027 年 1 月搭乘 Falcon 9 发射。天文学界对卫星寿命与轨道拥挤的担",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+     "source": "Al Jazeera / GeekWire（引 FCC 令 DA 26-1400）｜2026-12-31",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "独立浏览器 Ladybird 登陆 Windows：首个原生 Alpha 版发布",
+     "summary": "自研引擎浏览器 Ladybird 发布 2026.53.0，首次提供原生 Windows 版（此前仅 macOS/Linux Alpha），因用户呼声提前；使用 Direct3D 渲染、GPU 视频解码与沙箱，仅支持 x64，同版新增屏幕共享与扩展能力。团队明确表示 Alpha 阶段不作安全承诺，Windows 版为最年轻平台、预期有独有 Bug。",
+     "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+     "source": "The Register｜2026-12-31",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-hot",
+   "title": "GitHub 今日热门",
+   "shortTitle": "GitHub 热榜",
+   "description": "综合热度、活跃度与实用价值排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "面向红队的自主渗透 agent，把侦察到利用的攻击链交给 agent 编排执行。 README 已核实其定位为 autonomous red team agent，附基准测试结果与已确认利用覆盖；Python 实现、Apache 2.0。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "一套 agent 技能，把一句话需求变成 2D 游戏美术资产，甚至能在浏览器里直接玩的完整游戏。 README 已核实：生成角色、动作、地图等精灵资产并导出到 Godot、Unity、Tiled；`npx skills add` 一行安装，适配 Claude Code、Codex、Grok 与 Antigravity；MIT 协议。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "physicsdolphin/nv-uefi-unlocker",
+     "summary": "Rust 写的 UEFI 预驱动工具，在驱动加载前解除 GeForce 显卡的 Tensor 计算性能限制。 覆盖 GTX 16 与 RTX 20/30/40 系列，支持 Windows / Linux / Hackintosh 等 EFI 可启动系统；从 U 盘启动、解锁后自动进系统；GPL-2.0。",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "mattpocock/skills",
+     "summary": "来自作者本人 .agents 目录的\"给真实工程师用的\"小而可组合的 agent 技能集。 技能粒度小、不接管整个流程；适配任意模型与主流 coding agent；MIT 协议。",
+     "url": "https://github.com/mattpocock/skills",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "firecrawl/firecrawl",
+     "summary": "给 agent 用的网页抓取与知识基础设施，把网页转成 agent 能直接消费的结构化内容。 网页抓取、搜索与内容提取一体化；TypeScript 实现、AGPL-3.0；定位为\"让 agent 更聪明的知识基础设施\"。",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "opendatalab/MinerU",
+     "summary": "把 PDF、Office 等复杂文档转成 LLM 就绪的 Markdown/JSON，供 agent 工作流直接使用。 复杂版式文档解析；输出结构化 Markdown/JSON；Python 实现，昨天仍在更新。",
+     "url": "https://github.com/opendatalab/MinerU",
+     "tags": [
+      "强烈推荐"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "KeygraphHQ/shannon",
+     "summary": "面向 Web 应用与 API 的 AI 渗透测试 agent，读源码找攻击路径并真实执行利用来证明漏洞。 \"没有利用就没有报告\"；本地命令行运行，`npx @keygraph/shannon@latest` 交互式启动；TypeScript 实现、AGPL-3.0。",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "hatchet-dev/hatchet",
+     "summary": "Go 写的后台任务、AI agent 与持久化工作流编排引擎。 后台任务与长程工作流编排；面向 AI agent 的持久执行；Go 实现、MIT 协议，今天仍在更新。",
+     "url": "https://github.com/hatchet-dev/hatchet",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "t8y2/motty",
+     "summary": "把 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 装进一个原生窗口的远程连接工具。 README 已核实：Go 桌面应用、无 webview；另有 Docker 浏览器版（Docker Hub: t8y2/motty-web）；Apache 2.0。",
+     "url": "https://github.com/t8y2/motty",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "NVIDIA/SkillEvaluator",
+     "summary": "解决了\"第三方 agent 技能装之前没人验质量与安全\"的问题；单日 +177 进入日榜、总数 5,864，多层评估含质量门禁、安全扫描与真实效果测量并附 CI 模板；适合维护技能库或引入第三方技能的人先拿在用技能跑一遍，值得纳入技能管理流程。",
+     "url": "https://github.com/NVIDIA/SkillEvaluator",
+     "tags": [
+      "强烈推荐"
+     ],
+     "featured": true
+    }
+   ]
+  },
+  {
+   "id": "github-rising",
+   "title": "Star 增长最快",
+   "shortTitle": "增长最快",
+   "description": "按实际 Star 增量排序",
+   "items": [
+    {
+     "rank": "01",
+     "title": "BitterSecurity/Decepticon",
+     "summary": "红队自主 agent 周增继续扩大并登顶周榜；仅限授权场景。",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars": "34.2k",
+     "trend": "+9,949",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "0x0funky/agent-sprite-forge",
+     "summary": "游戏资产技能周增扩大，但已退出日榜、单日明显降温。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "stars": "16.7k",
+     "trend": "+9,273",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Panniantong/Agent-Reach",
+     "summary": "agent 多平台内容读取，周增较昨日 +8,475 继续扩大。",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "stars": "132.2k",
+     "trend": "+8,655",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Thysrael/Horizon",
+     "summary": "AI 新闻雷达周增较昨日 +8,402 回落，今天仍在更新。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "stars": "25.3k",
+     "trend": "+7,767",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "kalil0321/reverse-api-engineer",
+     "summary": "把任意网站逆向成类型化 API 客户端，周增较昨日 +7,424 小幅回落。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars": "18.4k",
+     "trend": "+7,012",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "06",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "给 agent 的 UI/UX 设计智能技能，周增较昨日 +8,164 明显回落。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "stars": "178.0k",
+     "trend": "+6,816",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "opendatalab/MinerU",
+     "summary": "文档解析老项目周增继续扩大，总数突破 9.1 万。",
+     "url": "https://github.com/opendatalab/MinerU",
+     "stars": "91.0k",
+     "trend": "+5,320",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "08",
+     "title": "shinyobjectz/raea",
+     "summary": "本地 GPU 渲染视频与动效的 TypeScript 引擎，周增较昨日 +2,488 明显扩大。",
+     "url": "https://github.com/shinyobjectz/raea",
+     "stars": "10.3k",
+     "trend": "+3,557",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "sergebulaev/linkedin-skills",
+     "summary": "12 个 LinkedIn 内容技能，周增较昨日 +2,947 小幅扩大。",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "stars": "10.0k",
+     "trend": "+3,072",
+     "tags": [
+      "高增长"
+     ]
+    },
+    {
+     "rank": "10",
+     "title": "anhao/ai-pose-gallery-zh",
+     "summary": "AI 角色参考工作台与 ComfyUI 插件，周增较昨日 +2,643 小幅扩大。",
+     "url": "https://github.com/anhao/ai-pose-gallery-zh",
+     "stars": "14.0k",
+     "trend": "+2,851",
+     "tags": [
+      "高增长"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-new",
+   "title": "值得关注的新项目",
+   "shortTitle": "新项目",
+   "description": "近期创建、增长迅速的有潜力项目",
+   "items": [
+    {
+     "rank": "01",
+     "title": "anomalyco/blood",
+     "summary": "一门主打极速的新编程语言，定位\"用它构建一切\"。 C 实现、MIT 协议；生态在快速扩张，姊妹项目 bloodshot 已用它写成代码优先的电影工作室。",
+     "url": "https://github.com/anomalyco/blood",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "tiann/iDroid",
+     "summary": "在 Android 上以普通应用形态原生运行未修改的 iOS，也能跑 iPadOS、macOS、watchOS 与 tvOS。 README 已核实：无需刷机、无需 root、无 CPU 模拟，用名为 ikernel 的小内核替代 Apple 的 XNU；固件由应用直接从 Apple 服务器下载到设备，仓库本身不含 Apple 软件。",
+     "url": "https://github.com/tiann/iDroid",
+     "tags": [
+      "了解即可"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "fursonek/smooth",
+     "summary": "Rust 写的 Windows 11 任务栏、主面板、开始菜单与窗口切换器替代品。 原生 Rust 实现、GPL-3.0；把系统外壳组件整体重做，追求流畅与可定制。",
+     "url": "https://github.com/fursonek/smooth",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "walidboulanouar/freefall",
+     "summary": "macOS 上的语音加屏幕 agent：你说话，它替你点，自称 OpenAI Skydive 的开源替代。 语音与屏幕感知结合的桌面操作；Python 实现、MIT 协议；宣称可与任意模型配合。",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "tags": [
+      "值得关注"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "yetone/alma",
+     "summary": "AI agent harness 与 herdr 的 GUI 客户端，在桌面和手机上统一管理 Claude Code、Codex 等多个 agent。 README 已核实：每个 agent 以聊天形态呈现、提示哪个需要你介入、可在桌面或手机上回复；自带 agent 支持主流模型供应商、技能、MCP、内置浏览器与本地记忆；Go 实现、MIT 协议。",
+     "url": "https://github.com/yetone/alma",
+     "tags": [
+      "值得关注"
+     ]
+    }
+   ]
+  }
+ ],
+ "_pipelines": {
+  "github": {
+   "digest": [
+    {
+     "title": "周榜榜首易主",
+     "text": "周榜榜首易主：BitterSecurity/Decepticon 以 7d +9,949 登顶（总数 34,227），0x0funky/agent-sprite-forge 7d +9,273 紧随其后；昨日登顶周榜的 ccch1mneyyy/dsh-Go 今日未进日榜与周榜，但总数仍净增约 +1,426 至 88,768。"
+    },
+    {
+     "title": "速览",
+     "text": "日榜仍由 physicsdolphin/nv-uefi-unlocker 领跑（24h +1,564，总数 9,574），mattpocock/skills +1,051、firecrawl/firecrawl +909 次之；sprite-forge 与 opendatalab/MinerU 今日均未进日榜，单日热度继续降温，但周增仍在扩大。"
+    },
+    {
+     "title": "新方向冒头",
+     "text": "新方向冒头：NVIDIA/SkillEvaluator 把\"给 agent 技能做质检与安全扫描\"做成框架进入日榜，t8y2/motty 把 SSH/SFTP/VNC/RDP 与 AI 助手塞进一个原生窗口；新项目里 anomalyco/blood 单日净增约 +3,172 至 35,718，tiann/iDroid 首次进入详细介绍。"
+    }
+   ],
+   "highlight": "周榜榜首易主：BitterSecurity/Decepticon 以 7d +9,949 登顶（总数 34,227），0x0funky/agent-sprite-forge 7d +9,273 紧随其后；昨日登顶周榜的 ccch1mneyyy/dsh-Go 今日未进日榜与周榜，但总数仍净增约 +1,426 至 88,768。",
+   "date": "2027-01-02"
+  },
+  "tech-news": {
+   "digest": [
+    {
+     "title": "最重要",
+     "text": "最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。"
+    },
+    {
+     "title": "速览",
+     "text": "阿里发布 Qwen-Audio-4 语音家族（全双工 Live、153 语言 ASR、138 语言 TTS）；Gemini 3.6/3.7/3.8 Flash 介绍价今日结束，API 价格翻倍。"
+    },
+    {
+     "title": "速览",
+     "text": "llama.cpp 1.3.0 与 Qwen Code 0.35.1 发布；FCC 批准 Starcloud 最多 8.8 万颗轨道数据中心卫星。"
+    }
+   ],
+   "highlight": "最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。",
+   "date": "2027-01-01"
+  }
+ },
+ "digest": [
+  {
+   "title": "周榜榜首易主",
+   "text": "周榜榜首易主：BitterSecurity/Decepticon 以 7d +9,949 登顶（总数 34,227），0x0funky/agent-sprite-forge 7d +9,273 紧随其后；昨日登顶周榜的 ccch1mneyyy/dsh-Go 今日未进日榜与周榜，但总数仍净增约 +1,426 至 88,768。"
+  },
+  {
+   "title": "最重要",
+   "text": "最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。"
+  }
+ ],
+ "intro": "周榜榜首易主：BitterSecurity/Decepticon 以 7d +9,949 登顶（总数 34,227），0x0funky/agent-sprite-forge 7d +9,273 紧随其后；昨日登顶周榜的 ccch1mneyyy/dsh-Go 今日未进日榜与周榜，但总数仍净增约 +1,426 至 88,768。 最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。",
+ "tasks": [
+  {
+   "icon": "GH",
+   "name": "GitHub 开源情报",
+   "detail": "Trending · Star 增速 · 新项目",
+   "time": "08:30"
+  },
+  {
+   "icon": "NW",
+   "name": "科技新闻日报",
+   "detail": "新闻聚合 · 中文简报",
+   "time": "09:00"
+  }
+ ],
+ "date": "2027-01-02",
+ "issue": "094",
+ "updatedAt": "00:31 更新"
+}
