@@ -1,110 +1,6 @@
 {
  "sections": [
   {
-   "id": "tech-ai",
-   "title": "AI 与大模型",
-   "shortTitle": "AI 大模型",
-   "description": "大模型发布与更新",
-   "items": [
-    {
-     "rank": "01",
-     "title": "ChatGPT 桌面端关闭分析后仍上传本地代码，OpenAI 确认 Bug 并删除误收数据",
-     "summary": "安全公司 Mooth 在隔离虚拟机中实测 ChatGPT macOS 版 26.1218.102019：账号训练与本地 analytics 均关闭时，每回合仍向 OpenAI 分析端点发送 `codex_turn_diff_event`，含未提交改动与未被 .gitignore 排除的新文件，每回合上限约 1 MiB、256 个文件，合成密钥未脱敏。OpenAI 的 Tibo Sottiaux 确认这是 6 月引入的 Bug，Git d",
-     "url": "https://maccus.fr/en/chatgpt-desktop-local-code/",
-     "source": "Mooth 研究报告与 OpenAI 回应（多家媒体转引）｜2026-12-31",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "02",
-     "title": "阿里发布 Qwen-Audio-4：全双工 Live、153 语言 ASR 与 138 语言 TTS",
-     "summary": "Qwen-Audio-4 家族含三款托管 API 模型：Live 为原生全双工实时语音，前台对话与后台推理/工具调用并行，任务可中途增删；ASR 支持 153 种语言与实时说话人分离；TTS 支持 138 种语言，音色与说话风格可独立控制。国际站定价：Live 活跃 $0.00065/秒、待机半价，ASR $0.00003/秒，TTS $0.2/万字符；无开放权重，部分后训练在平头哥真武 810 芯片上完成。",
-     "url": "https://aicoder.com/news/news-20261231-alibaba-qwen-audio-4-live-asr-tts-153-languages",
-     "source": "AICoder（引 Qwen 官方账号与 Qwen Cloud）｜2026-12-31",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "03",
-     "title": "Gemini Flash 介绍价今日结束：3.6/3.7/3.8 Flash API 价格翻倍",
-     "summary": "Gemini 3.8、3.7、3.6 Flash 的介绍价于 2026 年 12 月 31 日到期，今日起标准档从 $0.75/$3.75（输入/输出，每百万 tokens）涨至 $1.50/$7.50，缓存输入、Batch/Flex、Priority 与缓存存储同步翻倍，3.8 Flash TTS 亦然；免费档不变。这与新年无关，是发布时即写明的预定调价，涨后与 Gemini Helium、Gemini 4 Hydrogen 同价。",
-     "url": "https://www.whatdoesaicost.com/guides/gemini-3-8-flash-price-increase/",
-     "source": "Google 定价页（多家价格站 12 月 31 日核读）｜2027-01-01 生效",
-     "tags": [
-      "AI 大模型"
-     ]
-    },
-    {
-     "rank": "04",
-     "title": "Anthropic 因 Claude Desktop 隐藏设备检查遭集体诉讼",
-     "summary": "两名用户 12 月 30 日在加州北区联邦法院提起拟议集体诉讼 Boswell v. Anthropic（3:26-cv-17205），56 页诉状提出 11 项诉求，指控 Claude Desktop 未经告知通过 Umber Finch 模块检查用户电脑。Anthropic 称该测试于 12 月 15–27 日覆盖不到 10% 的个人账号、属反欺诈测试、已关闭并删除数据；目前无集体认证、无法院认定，Anthropic 尚未公开回应诉",
-     "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
-     "source": "Notebookcheck（引诉状与律所公告）｜2026-12-31",
-     "tags": [
-      "AI 大模型"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-dev",
-   "title": "AI 工程与开发工具",
-   "shortTitle": "开发工具",
-   "description": "模型部署 · AI 编程 · Agent",
-   "items": [
-    {
-     "rank": "05",
-     "title": "llama.cpp 1.3.0 发布：磁盘 MoE 缓存、持久化 prompt 缓存与大批新模型支持",
-     "summary": "llama.cpp 1.3.0 新增 Microsoft Aion Instruct、Quark、Mistral NemoChonk Nano/Flash、GLM-5.4（文本）、MiniCPM-o 5.5、Muse Glimmer 1.5、Granite Docling V2 等模型支持；MoE 缓存增加磁盘宿主层与自动拟合（`--moe-cache-fit`），llama-server 新增持久化磁盘 prompt 缓存（文件权限 ",
-     "url": "https://www.byteorbital.com/local-ai/llama-cpp-1-3-0-adds-new-models-and-a-persistent-disk-prompt-cache",
-     "source": "ByteOrbital（引 GitHub 发布说明）｜2026-12-31",
-     "tags": [
-      "开发工具"
-     ]
-    },
-    {
-     "rank": "06",
-     "title": "Qwen Code 0.35.1 发布：SDK 默认先问权限，自动模式只读操作不再逐个弹窗",
-     "summary": "阿里开源编程 Agent Qwen Code 在 0.35.0 次日发布 0.35.1：TypeScript/Python SDK 流式会话默认改为先请求审批（显式配置优先）；自动模式对读文件、搜索、列目录与可识别的只读命令直接放行，不再逐个弹窗或调用分类模型；本地守护进程可定时将加密备份存至阿里云 OSS；新增跨工作区派活与工作流运行前预览。官方称无已知破坏性变更。",
-     "url": "https://kuai123.top/news/qwen-code-0351-20261231",
-     "source": "kuai123（引 Qwen Code 官方 GitHub 发布说明）｜2026-12-31",
-     "tags": [
-      "开发工具"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tech-industry",
-   "title": "科技行业动态",
-   "shortTitle": "行业动态",
-   "description": "公司动态 · 产品发布 · 芯片与云",
-   "items": [
-    {
-     "rank": "07",
-     "title": "FCC 批准 Starcloud 最多 8.8 万颗轨道数据中心卫星",
-     "summary": "美国 FCC 批准英伟达支持的 Starcloud 部署最多 8.8 万颗低轨卫星作为分布式 AI 数据中心，这是继 11 月 SpaceX Starmind（最多 100 万个计算模块）后第二张同类牌照。里程碑为 2033 年 12 月 30 日前首星运行、2040 年底完成全星座；公司称大规模星座算力超 20 GW，Starcloud-2 演示星计划 2027 年 1 月搭乘 Falcon 9 发射。天文学界对卫星寿命与轨道拥挤的担",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
-     "source": "Al Jazeera / GeekWire（引 FCC 令 DA 26-1400）｜2026-12-31",
-     "tags": [
-      "行业动态"
-     ]
-    },
-    {
-     "rank": "08",
-     "title": "独立浏览器 Ladybird 登陆 Windows：首个原生 Alpha 版发布",
-     "summary": "自研引擎浏览器 Ladybird 发布 2026.53.0，首次提供原生 Windows 版（此前仅 macOS/Linux Alpha），因用户呼声提前；使用 Direct3D 渲染、GPU 视频解码与沙箱，仅支持 x64，同版新增屏幕共享与扩展能力。团队明确表示 Alpha 阶段不作安全承诺，Windows 版为最年轻平台、预期有独有 Bug。",
-     "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-     "source": "The Register｜2026-12-31",
-     "tags": [
-      "行业动态"
-     ]
-    }
-   ]
-  },
-  {
    "id": "github-hot",
    "title": "GitHub 今日热门",
    "shortTitle": "GitHub 热榜",
@@ -373,6 +269,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tech-ai",
+   "title": "AI 与大模型",
+   "shortTitle": "AI 大模型",
+   "description": "大模型发布与更新",
+   "items": [
+    {
+     "rank": "01",
+     "title": "SpaceXSI 发布 Grok 5 Beta：1.8 万亿参数，11 天训练完成",
+     "summary": "Grok 5 为 1.8 万亿参数的循环（looped）Transformer，用 100 万亿 token、22 万张英伟达 GPU 在新 C++ 训练栈上 11 天训完，面向编程、工程与知识工作。现为限量 Beta，Ultra 订阅用户已可用，企业 API 限选定团队；API 标价每百万 token 输入 $2、输出 $6、缓存 $0.2，Beta 期五折。Artificial Analysis 智能指数为 60 分。",
+     "url": "https://economictimes.indiatimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms",
+     "source": "The Economic Times｜2027-01-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "02",
+     "title": "River AI 开放 River-1-Base 权重：2.66T 参数、52.8B 激活、1M 上下文",
+     "summary": "River AI（xAI 联合创始人 Igor Babuschkin 创办）发布开源权重基础模型 River-1-Base：总参数 2.66T、每 token 激活 52.8B、原生 1M 上下文，用 15.42 万亿 token 预训练。权重约 5.32TB（254 个 BF16 分片），需约 1.88TB GPU 显存；无指令微调与聊天模板，许可允许商用与微调，但衍生模型须保留 River 名称。",
+     "url": "https://agentscamp.com/news/2027-01-01-river-ai-river-1-base-open-weight-moe",
+     "source": "AgentsCamp｜2027-01-01（权重 2026-12-31 发布）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "03",
+     "title": "Agnes AI 开放 Agnes 3.1 Pro 与 Flash 权重：147B 与 42B 多模态 MoE",
+     "summary": "Agnes 3.1 Pro 语言模型约 147B、激活 8.3B，Flash 约 42B、激活 4.4B，均支持文本/图像/视频输入、约 1M 上下文与原生工具调用。Flash 为 Apache 2.0，BF16 需约 84GB GPU 显存；Pro 采用 Qwen Community License，托管与 AI 助手业务需另行授权。厂商自测 Pro 在 DeepSWE 1.1 得 79.6 分，尚无独立验证。",
+     "url": "https://opentools.ai/news/agnes-3-1-pro-flash-open-weights-1m-context-license-gpu",
+     "source": "OpenTools｜2027-01-01（权重 2026-12-31 上架 Hugging Face）",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "04",
+     "title": "Anthropic 就 Claude 聊天标题误传 Sift 道歉：将审计全部供应商与数据收集",
+     "summary": "Anthropic 承认 2024 年 6 月至 2026 年 12 月间，Claude 网页与桌面端曾把聊天、项目与 Artifact 标题及页面地址误传给反欺诈供应商 Sift，少数情况下含移动端位置数据；完整对话未共享，Sift 称未用于训练并正在删除。工程负责人 Rahul Patil 公开道歉，承诺公布隐私原则、审计全部供应商与自身数据收集。",
+     "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+     "source": "Gizmodo｜2027-01-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    },
+    {
+     "rank": "05",
+     "title": "微软 MAI Cyber 2 Flash 进入 MDASH：以约 11% 推理成本逼近 GPT-6 Cyber 检出率",
+     "summary": "微软把专用安全模型 MAI Cyber 2 Flash 放入智能体漏洞发现服务 MDASH，先在 Japan East、France Central、West US 三个 Azure 区域向预览客户开放，MAI 档用户自动升级。微软内部评测称其已知漏洞发现成功率 85.14%，接近 GPT-6 Cyber 的 90.70%，模型推理成本约为后者 11%；定价每百万 token 输入 $0.10、输出 $0.50。",
+     "url": "https://news.sulat.com/2027/01/01/mai-cyber-2-flash/",
+     "source": "Sulat AI & Tech News（引微软官方）｜2027-01-01",
+     "tags": [
+      "AI 大模型"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-dev",
+   "title": "AI 工程与开发工具",
+   "shortTitle": "开发工具",
+   "description": "模型部署 · AI 编程 · Agent",
+   "items": [
+    {
+     "rank": "06",
+     "title": "Qwen Code 0.36.0 发布：只读 Shell 审批收紧，托管会话新增推理强度控制",
+     "summary": "阿里开源终端编程 Agent Qwen Code 发布 0.36.0：只读 Shell 命令若使用未识别选项或读取工作区外路径，须经审批；无审批模式的一次性运行默认进入 Ask Permissions；托管会话可在编辑器中预览并切换推理强度。官方称无已知破坏性变更，npm `latest` 已指向该版本。",
+     "url": "https://agentradar.cc/launch/qwen-code-0-36-0",
+     "source": "Agent Radar（引官方发布说明）｜2027-01-01",
+     "tags": [
+      "开发工具"
+     ]
+    },
+    {
+     "rank": "07",
+     "title": "是石科技开源推理引擎 Meta-Infer 与 559 处生产补丁：主打无 NVLink 的 PCIe 集群",
+     "summary": "是石科技（META-STONE）以 Apache 2.0 开源生产推理引擎 Meta-Infer 及 559 处生产级补丁，与 SGLang 深度兼容。针对纯 PCIe 集群跨卡带宽瓶颈，通信前压缩使跨卡传输字节减少 50%–75%，KV 缓存压缩使每 token 显存开销降低 43% 以上，长上下文可由 256K 扩至 512K 乃至 1M。GitHub 仓库为 Meta-Stone-AI/Meta-Infer。",
+     "url": "https://www.ai007.site/news/797239",
+     "source": "量子位（经 ai007 转载）｜2027-01-01",
+     "tags": [
+      "开发工具"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech-industry",
+   "title": "科技行业动态",
+   "shortTitle": "行业动态",
+   "description": "公司动态 · 产品发布 · 芯片与云",
+   "items": [
+    {
+     "rank": "08",
+     "title": "中国移动拟集采 1.1 万张阿里平头哥加速卡：1375 台真武 M890 服务器",
+     "summary": "中国移动发布 2027–2028 年人工智能服务器（类 CUDA 生态）集中采购资格预审公告，拟采购 1375 台搭载平头哥 PPU 1.5（真武 M890）的 AI 服务器，每台 8 卡、共 1.1 万张，其中 144GB 显存版 3000 张、96GB 版 8000 张；资金自筹，资格预审申请截止 2027 年 1 月 11 日 9 时。",
+     "url": "https://www.ithome.com/1/050/796.htm",
+     "source": "IT之家｜2027-01-01（公告 2026-12-30 发布）",
+     "tags": [
+      "行业动态"
+     ]
+    },
+    {
+     "rank": "09",
+     "title": "中国人工智能法草案全文公布：最高罚 1000 万元，含对外反制条款",
+     "summary": "81 条的人工智能法草案全文公布并公开征求意见至 2027 年 1 月 29 日，施行日期仍为空白。草案要求 AI 始终处于人类控制之下，覆盖境外向中国提供 AI 的组织与个人；第 71 条授权对歧视性 AI 限制采取阻断与反制措施；情节特别严重者最高罚款 1000 万元，并可责令关停或销毁 AI 系统。",
+     "url": "https://onthewire.ai/article/china-s-draft-ai-law-open-for-comment-until-29-january-would-require-human-contr",
+     "source": "On The Wire（引草案全文）｜2027-01-01（草案 2026-12-31 公布）",
+     "tags": [
+      "行业动态"
+     ]
+    }
+   ]
   }
  ],
  "_pipelines": {
@@ -398,19 +408,19 @@
    "digest": [
     {
      "title": "最重要",
-     "text": "最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。"
+     "text": "最重要：SpaceXSI 发布 Grok 5 Beta，1.8 万亿参数循环 Transformer 进入限量测试，API 定价 $2/$6、Beta 期半价。"
     },
     {
      "title": "速览",
-     "text": "阿里发布 Qwen-Audio-4 语音家族（全双工 Live、153 语言 ASR、138 语言 TTS）；Gemini 3.6/3.7/3.8 Flash 介绍价今日结束，API 价格翻倍。"
+     "text": "开源侧同日涌现 River-1-Base（2.66T 基础模型）与 Agnes 3.1 系列，权重规模再上台阶，但部署门槛与许可差异明显。"
     },
     {
      "title": "速览",
-     "text": "llama.cpp 1.3.0 与 Qwen Code 0.35.1 发布；FCC 批准 Starcloud 最多 8.8 万颗轨道数据中心卫星。"
+     "text": "Anthropic 就 Claude 聊天标题误传第三方 Sift 公开道歉；中国人工智能法草案全文公布，征求意见至 1 月 29 日。"
     }
    ],
-   "highlight": "最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。",
-   "date": "2027-01-01"
+   "highlight": "最重要：SpaceXSI 发布 Grok 5 Beta，1.8 万亿参数循环 Transformer 进入限量测试，API 定价 $2/$6、Beta 期半价。",
+   "date": "2027-01-02"
   }
  },
  "digest": [
@@ -420,10 +430,10 @@
   },
   {
    "title": "最重要",
-   "text": "最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。"
+   "text": "最重要：SpaceXSI 发布 Grok 5 Beta，1.8 万亿参数循环 Transformer 进入限量测试，API 定价 $2/$6、Beta 期半价。"
   }
  ],
- "intro": "周榜榜首易主：BitterSecurity/Decepticon 以 7d +9,949 登顶（总数 34,227），0x0funky/agent-sprite-forge 7d +9,273 紧随其后；昨日登顶周榜的 ccch1mneyyy/dsh-Go 今日未进日榜与周榜，但总数仍净增约 +1,426 至 88,768。 最重要：ChatGPT 桌面端被曝在关闭分析与训练后仍上传本地未提交代码，OpenAI 已确认系 6 月引入的 Bug 并停用该功能、删除误收数据。",
+ "intro": "周榜榜首易主：BitterSecurity/Decepticon 以 7d +9,949 登顶（总数 34,227），0x0funky/agent-sprite-forge 7d +9,273 紧随其后；昨日登顶周榜的 ccch1mneyyy/dsh-Go 今日未进日榜与周榜，但总数仍净增约 +1,426 至 88,768。 最重要：SpaceXSI 发布 Grok 5 Beta，1.8 万亿参数循环 Transformer 进入限量测试，API 定价 $2/$6、Beta 期半价。",
  "tasks": [
   {
    "icon": "GH",
@@ -440,5 +450,5 @@
  ],
  "date": "2027-01-02",
  "issue": "094",
- "updatedAt": "00:31 更新"
+ "updatedAt": "00:59 更新"
 }
